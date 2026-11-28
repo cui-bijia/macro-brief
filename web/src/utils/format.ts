@@ -1,0 +1,75 @@
+import type { Camp, Stance } from '../types/brief';
+
+export function formatShortDate(iso: string): string {
+  if (!iso) return '';
+  const d = new Date(iso);
+  if (Number.isNaN(d.getTime())) return iso.slice(0, 10);
+  const y = d.getFullYear();
+  const m = String(d.getMonth() + 1).padStart(2, '0');
+  const day = String(d.getDate()).padStart(2, '0');
+  return `${y}-${m}-${day}`;
+}
+
+export function formatDateTimeCN(iso: string): string {
+  if (!iso) return '未知时间';
+  const d = new Date(iso);
+  if (Number.isNaN(d.getTime())) return iso;
+  return new Intl.DateTimeFormat('zh-CN', {
+    month: '2-digit',
+    day: '2-digit',
+    hour: '2-digit',
+    minute: '2-digit',
+    hour12: false,
+  }).format(d);
+}
+
+export function getCampMeta(camp: Camp): {
+  label: string;
+  accentVar: string;
+  softVar: string;
+} {
+  if (camp === 'wall_street') {
+    return { label: '华尔街', accentVar: 'var(--accent-ws)', softVar: 'var(--accent-ws-soft)' };
+  }
+  if (camp === 'china_official') {
+    return { label: '央视/权威', accentVar: 'var(--accent-cn)', softVar: 'var(--accent-cn-soft)' };
+  }
+  return { label: '个人研报', accentVar: 'var(--accent-personal)', softVar: 'var(--accent-personal-soft)' };
+}
+
+export function getStanceLabel(stance: Stance): string {
+  const map: Record<Stance, string> = {
+    bullish: '偏积极',
+    cautious: '提示风险',
+    policy: '官方/政策',
+    neutral: '中性跟踪',
+  };
+  return map[stance] ?? '中性跟踪';
+}
+
+export interface MarkdownBlock {
+  type: 'h2' | 'h3' | 'quote' | 'li' | 'p';
+  text: string;
+}
+
+/** Lightweight, XSS-safe Markdown block parser for curated special reports. */
+export function parseSimpleMarkdown(md: string): MarkdownBlock[] {
+  const lines = md.split(/\r?\n/);
+  const blocks: MarkdownBlock[] = [];
+  for (const raw of lines) {
+    const line = raw.trim();
+    if (!line || line.startsWith('# ')) continue;
+    if (line.startsWith('## ')) {
+      blocks.push({ type: 'h2', text: line.slice(3).trim() });
+    } else if (line.startsWith('### ')) {
+      blocks.push({ type: 'h3', text: line.slice(4).trim() });
+    } else if (line.startsWith('> ')) {
+      blocks.push({ type: 'quote', text: line.slice(2).trim() });
+    } else if (line.startsWith('- ') || /^\d+\.\s+/.test(line)) {
+      blocks.push({ type: 'li', text: line.replace(/^(-|\d+\.)\s+/, '').trim() });
+    } else {
+      blocks.push({ type: 'p', text: line });
+    }
+  }
+  return blocks;
+}

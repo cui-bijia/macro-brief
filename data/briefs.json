@@ -1,0 +1,149 @@
+[
+  {
+    "id": "3cd8e70171d1007f",
+    "topic": "宏观与增长",
+    "headline": "宏观与增长：摩根士丹利、高盛 vs 央视财经 双视角聚焦",
+    "updated_at": "2026-11-28T14:00:14Z",
+    "wall_street_angle": "摩根士丹利、高盛近期在「宏观与增长」方向重点讨论：《What Should I Do With My Money?》；《European Stocks Are Forecast to Rise in 2027 Even as Earnings Growth Slows》。核心偏重全球资产定价、市场波动应对与跨区配置风险。",
+    "china_official_angle": "央视财经同期围绕「宏观与增长」重点释放：《城尾乡头，搬不走的好产业》；《从1至10月物流运行数据透视中国经济发展亮点 微观主体经营总体稳定》。核心偏重宏观基本面韧性、政策落地节奏与实体产业数据。",
+    "divergence_note": "外资机构侧重市场预期交易与全球传导链条，国内权威口径侧重中长期政策落地与实体经济指标；建议结合下方两方一手原文交叉核对时间差与数据基数。",
+    "watch_points": [
+      "重点跟踪「宏观与增长」后续官方月度数据与投行下一次展望修正",
+      "对比 摩根士丹利 原文假设与 央视财经 政策表述是否存在预期差",
+      "如需深度研判，可将相关原文导出 Google Docs 后由本地 Antigravity 生成深度专刊"
+    ],
+    "wall_street_item_ids": [
+      "15d988450ff2807c",
+      "3ba73ccfc48572c0",
+      "7f8f8f4f311dfb66"
+    ],
+    "china_official_item_ids": [
+      "630bfc7524d22a54",
+      "989767db9d76ee4b",
+      "51aae314a3ccf0de"
+    ],
+    "is_ai_generated": false
+  },
+  {
+    "id": "ddb95aaf68fb8803",
+    "topic": "能源与大宗",
+    "headline": "能源与大宗：高盛 vs 央视经济、统计局/央行 双视角聚焦",
+    "updated_at": "2026-11-28T14:00:14Z",
+    "wall_street_angle": "高盛近期在「能源与大宗」方向重点讨论：《How Hedge Funds Are Navigating Stock Market Volatility》；《Is the AI Investment Cycle Durable?》。核心偏重全球资产定价、市场波动应对与跨区配置风险。",
+    "china_official_angle": "央视经济、统计局/央行同期围绕「能源与大宗」重点释放：《国家统计局：1—10月份规模以上工业企业利润保持较快增长》；《2026年11月中旬流通领域重要生产资料市场价格变动情况》。核心偏重宏观基本面韧性、政策落地节奏与实体产业数据。",
+    "divergence_note": "外资机构侧重市场预期交易与全球传导链条，国内权威口径侧重中长期政策落地与实体经济指标；建议结合下方两方一手原文交叉核对时间差与数据基数。",
+    "watch_points": [
+      "核对双方最新引用的量化指标：16.0%, 0.5个百分点, 38.8%, 17.5%",
+      "对比 高盛 原文假设与 央视经济 政策表述是否存在预期差",
+      "如需深度研判，可将相关原文导出 Google Docs 后由本地 Antigravity 生成深度专刊"
+    ],
+    "wall_street_item_ids": [
+      "59ece10ed2e6bdab",
+      "15a9a982c90d9c76",
+      "3ba73ccfc48572c0"
+    ],
+    "china_official_item_ids": [
+      "8fb48445031f5cea",
+      "e2021b3c0a930ed6"
+    ],
+    "is_ai_generated": false
+  },
+  {
+    "id": "6cef72fec3cd54c0",
+    "topic": "AI与科技",
+    "headline": "AI与科技：高盛、桥水、摩根大通 vs 央视经济、央视财经 双视角聚焦",
+    "updated_at": "2026-11-28T14:00:14Z",
+    "wall_street_angle": "高盛、桥水、摩根大通近期在「AI与科技」方向重点讨论：《Is the AI Investment Cycle Durable?》；《Current Efforts Aren’t Enough to Slow the AI Cyber Virus - Bridgewater Associates》。核心偏重全球资产定价、市场波动应对与跨区配置风险。",
+    "china_official_angle": "央视经济、央视财经同期围绕「AI与科技」重点释放：《从手工取样到智能智造 仿真花“开”出亿级大市场》；《冬菜上市“蔬”写乡村新“途”景 科技支撑成为蔬菜产业提质增效“新引擎”》。核心偏重宏观基本面韧性、政策落地节奏与实体产业数据。",
+    "divergence_note": "外资机构侧重市场预期交易与全球传导链条，国内权威口径侧重中长期政策落地与实体经济指标；建议结合下方两方一手原文交叉核对时间差与数据基数。",
+    "watch_points": [
+      "核对双方最新引用的量化指标：86亿元",
+      "对比 高盛 原文假设与 央视经济 政策表述是否存在预期差",
+      "如需深度研判，可将相关原文导出 Google Docs 后由本地 Antigravity 生成深度专刊"
+    ],
+    "wall_street_item_ids": [
+      "15a9a982c90d9c76",
+      "8afe760791136746",
+      "c87dd66bdfb12f58"
+    ],
+    "china_official_item_ids": [
+      "bbee87d58392897f",
+      "500c152cf06b3068",
+      "239e1d96c781a03b"
+    ],
+    "is_ai_generated": false
+  },
+  {
+    "id": "7ca321248b23afce",
+    "topic": "股市与资产配置",
+    "headline": "股市与资产配置：高盛 vs 央视财经 双视角聚焦",
+    "updated_at": "2026-11-28T14:00:14Z",
+    "wall_street_angle": "高盛近期在「股市与资产配置」方向重点讨论：《How Hedge Funds Are Navigating Stock Market Volatility》；《European Stocks Are Forecast to Rise in 2027 Even as Earnings Growth Slows》。核心偏重全球资产定价、市场波动应对与跨区配置风险。",
+    "china_official_angle": "央视财经同期围绕「股市与资产配置」重点释放：《[天下财经]记者观察：稳股市“国家队”和长钱怎么发力？》；《[新闻直播间]财经老王 稳股市 “国家队”和长钱怎么发力？》。核心偏重宏观基本面韧性、政策落地节奏与实体产业数据。",
+    "divergence_note": "外资机构侧重市场预期交易与全球传导链条，国内权威口径侧重中长期政策落地与实体经济指标；建议结合下方两方一手原文交叉核对时间差与数据基数。",
+    "watch_points": [
+      "重点跟踪「股市与资产配置」后续官方月度数据与投行下一次展望修正",
+      "对比 高盛 原文假设与 央视财经 政策表述是否存在预期差",
+      "如需深度研判，可将相关原文导出 Google Docs 后由本地 Antigravity 生成深度专刊"
+    ],
+    "wall_street_item_ids": [
+      "59ece10ed2e6bdab",
+      "3ba73ccfc48572c0",
+      "3eb845cba1b2f1fe"
+    ],
+    "china_official_item_ids": [
+      "4a2b7fdbdbb48247",
+      "d3dd31d46a300974",
+      "500c152cf06b3068"
+    ],
+    "is_ai_generated": false
+  },
+  {
+    "id": "560b57953c1de9e5",
+    "topic": "地缘与贸易",
+    "headline": "地缘与贸易：高盛、贝莱德 vs 央视经济、央视财经 双视角聚焦",
+    "updated_at": "2026-11-28T14:00:14Z",
+    "wall_street_angle": "高盛、贝莱德近期在「地缘与贸易」方向重点讨论：《The US Midterms: Reshaping the Stock Market》；《U.S. midterms: what they mean for investors》。核心偏重全球资产定价、市场波动应对与跨区配置风险。",
+    "china_official_angle": "央视经济、央视财经同期围绕「地缘与贸易」重点释放：《黄河流域9省区进出口总值连续20个月超5000亿元》；《第十二届中国国际老龄产业博览会：养老供给迈向场景落地与产业融合》。核心偏重宏观基本面韧性、政策落地节奏与实体产业数据。",
+    "divergence_note": "外资机构侧重市场预期交易与全球传导链条，国内权威口径侧重中长期政策落地与实体经济指标；建议结合下方两方一手原文交叉核对时间差与数据基数。",
+    "watch_points": [
+      "核对双方最新引用的量化指标：20个月, 5000亿元, 10个月, 6.26万亿元",
+      "对比 高盛 原文假设与 央视经济 政策表述是否存在预期差",
+      "如需深度研判，可将相关原文导出 Google Docs 后由本地 Antigravity 生成深度专刊"
+    ],
+    "wall_street_item_ids": [
+      "cf1bef09ec714cbc",
+      "af55d53b6e85ce38",
+      "b2880dd5bad36927"
+    ],
+    "china_official_item_ids": [
+      "62e4a4a26aac39e6",
+      "07112a4e36d36f09",
+      "9564fb4d488725f4"
+    ],
+    "is_ai_generated": false
+  },
+  {
+    "id": "44d383bb145b989b",
+    "topic": "利率与央行",
+    "headline": "利率与央行：高盛、摩根大通 vs 央视经济 双视角聚焦",
+    "updated_at": "2026-11-28T14:00:14Z",
+    "wall_street_angle": "高盛、摩根大通近期在「利率与央行」方向重点讨论：《US Economics Outlook: The End of the Inflation Shocks》；《US Stocks Are Predicted to Extend Their Historic Rally as Gains Moderate》。核心偏重全球资产定价、市场波动应对与跨区配置风险。",
+    "china_official_angle": "央视经济同期围绕「利率与央行」重点释放：《事关存贷款利率，央行最新发布！》。核心偏重宏观基本面韧性、政策落地节奏与实体产业数据。",
+    "divergence_note": "外资机构侧重市场预期交易与全球传导链条，国内权威口径侧重中长期政策落地与实体经济指标；建议结合下方两方一手原文交叉核对时间差与数据基数。",
+    "watch_points": [
+      "重点跟踪「利率与央行」后续官方月度数据与投行下一次展望修正",
+      "对比 高盛 原文假设与 央视经济 政策表述是否存在预期差",
+      "如需深度研判，可将相关原文导出 Google Docs 后由本地 Antigravity 生成深度专刊"
+    ],
+    "wall_street_item_ids": [
+      "7f8f8f4f311dfb66",
+      "575f43898d1c5f98",
+      "9a2e4a791dcb301d"
+    ],
+    "china_official_item_ids": [
+      "ef2bf7f8fa54d5bb"
+    ],
+    "is_ai_generated": false
+  }
+]

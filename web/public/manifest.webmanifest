@@ -1,0 +1,17 @@
+{
+  "name": "MacroBrief · 双视角财经情报站",
+  "short_name": "MacroBrief",
+  "description": "私人华尔街巨头 vs 央视权威双视角宏观情报与研报分析站",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#FAF7F2",
+  "theme_color": "#1E40AF",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

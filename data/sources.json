@@ -1,0 +1,93 @@
+{
+  "sources": [
+    {
+      "id": "goldman_sachs",
+      "name": "高盛 Goldman Sachs",
+      "short_name": "高盛",
+      "camp": "wall_street",
+      "kind": "rss",
+      "url": "https://news.google.com/rss/search?q=site:goldmansachs.com/insights+when:30d&hl=en-US&gl=US&ceid=US:en",
+      "homepage": "https://www.goldmansachs.com/insights",
+      "max_items": 15,
+      "enabled": true
+    },
+    {
+      "id": "jp_morgan",
+      "name": "摩根大通 J.P. Morgan",
+      "short_name": "摩根大通",
+      "camp": "wall_street",
+      "kind": "rss",
+      "url": "https://news.google.com/rss/search?q=site:jpmorgan.com/insights+when:30d&hl=en-US&gl=US&ceid=US:en",
+      "homepage": "https://www.jpmorgan.com/insights",
+      "max_items": 15,
+      "enabled": true
+    },
+    {
+      "id": "morgan_stanley",
+      "name": "摩根士丹利 Morgan Stanley",
+      "short_name": "摩根士丹利",
+      "camp": "wall_street",
+      "kind": "ms_html",
+      "url": "https://www.morganstanley.com/ideas",
+      "fallback_rss": "https://news.google.com/rss/search?q=(site:morganstanley.com/insights+OR+site:morganstanley.com/ideas)+when:60d&hl=en-US&gl=US&ceid=US:en",
+      "homepage": "https://www.morganstanley.com/ideas",
+      "max_items": 12,
+      "enabled": true
+    },
+    {
+      "id": "blackrock_bii",
+      "name": "贝莱德智库 BlackRock BII",
+      "short_name": "贝莱德",
+      "camp": "wall_street",
+      "kind": "rss",
+      "url": "https://news.google.com/rss/search?q=site:blackrock.com/corporate/insights/blackrock-investment-institute&hl=en-US&gl=US&ceid=US:en",
+      "homepage": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute",
+      "max_items": 12,
+      "enabled": true
+    },
+    {
+      "id": "bridgewater",
+      "name": "桥水 Bridgewater",
+      "short_name": "桥水",
+      "camp": "wall_street",
+      "kind": "rss",
+      "url": "https://news.google.com/rss/search?q=site:bridgewater.com/research-and-insights&hl=en-US&gl=US&ceid=US:en",
+      "homepage": "https://www.bridgewater.com/research-and-insights",
+      "max_items": 10,
+      "enabled": true
+    },
+    {
+      "id": "cctv_economy_jsonp",
+      "name": "央视网经济频道",
+      "short_name": "央视经济",
+      "camp": "china_official",
+      "kind": "cctv_jsonp",
+      "url": "https://news.cctv.com/2019/07/gaiban/cmsdatainterface/page/economy_zixun_1.jsonp?cb=economy_zixun",
+      "homepage": "https://jingji.cctv.com/",
+      "max_items": 20,
+      "enabled": true
+    },
+    {
+      "id": "cctv_finance_rss",
+      "name": "央视财经宏观",
+      "short_name": "央视财经",
+      "camp": "china_official",
+      "kind": "rss",
+      "url": "https://news.google.com/rss/search?q=(site:cctv.com+OR+site:jingji.cctv.com)+(%E7%BB%8F%E6%B5%8E+OR+%E8%B4%A2%E7%BB%8F+OR+%E5%AE%8F%E8%A7%82+OR+%E5%A4%AE%E8%A1%8C+OR+%E6%8A%A5%E5%91%8A+OR+%E4%BA%A7%E4%B8%9A)+when:14d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans",
+      "homepage": "https://jingji.cctv.com/",
+      "max_items": 18,
+      "enabled": true
+    },
+    {
+      "id": "china_stats_pboc",
+      "name": "国家统计局 / 央行",
+      "short_name": "统计局/央行",
+      "camp": "china_official",
+      "kind": "rss",
+      "url": "https://news.google.com/rss/search?q=(site:stats.gov.cn+OR+site:pbc.gov.cn)+when:30d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans",
+      "homepage": "https://www.stats.gov.cn/",
+      "max_items": 18,
+      "enabled": true
+    }
+  ]
+}

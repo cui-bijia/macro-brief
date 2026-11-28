@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+:root {
+  --bg-page: #faf7f2;
+  --bg-surface: #ffffff;
+  --bg-subtle: #f2ede4;
+  --border-hairline: #e5dfd3;
+  --border-strong: #cfc6b6;
+  --text-primary: #1a1918;
+  --text-secondary: #58534b;
+  --text-muted: #787268;
+  --accent-ws: #1e40af;
+  --accent-ws-soft: #eff4ff;
+  --accent-cn: #b91c1c;
+  --accent-cn-soft: #fef2f2;
+  --accent-personal: #047857;
+  --accent-personal-soft: #ecfdf5;
+}
+
+.dark {
+  --bg-page: #111317;
+  --bg-surface: #181b21;
+  --bg-subtle: #20242c;
+  --border-hairline: #292f3a;
+  --border-strong: #3b4352;
+  --text-primary: #f2efe9;
+  --text-secondary: #b7bcc6;
+  --text-muted: #8a909d;
+  --accent-ws: #60a5fa;
+  --accent-ws-soft: #172544;
+  --accent-cn: #f87171;
+  --accent-cn-soft: #3a191c;
+  --accent-personal: #34d399;
+  --accent-personal-soft: #113027;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg-page);
+  color: var(--text-primary);
+  font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+.font-editorial {
+  font-family: "Noto Serif SC", "Source Han Serif SC", "Songti SC", Georgia, "Times New Roman", serif;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

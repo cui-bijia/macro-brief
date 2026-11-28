@@ -1,0 +1,66 @@
+[
+  {
+    "source_id": "goldman_sachs",
+    "source_name": "高盛 Goldman Sachs",
+    "camp": "wall_street",
+    "status": "ok",
+    "fetched_count": 15,
+    "error_message": ""
+  },
+  {
+    "source_id": "jp_morgan",
+    "source_name": "摩根大通 J.P. Morgan",
+    "camp": "wall_street",
+    "status": "ok",
+    "fetched_count": 15,
+    "error_message": ""
+  },
+  {
+    "source_id": "morgan_stanley",
+    "source_name": "摩根士丹利 Morgan Stanley",
+    "camp": "wall_street",
+    "status": "ok",
+    "fetched_count": 1,
+    "error_message": ""
+  },
+  {
+    "source_id": "blackrock_bii",
+    "source_name": "贝莱德智库 BlackRock BII",
+    "camp": "wall_street",
+    "status": "ok",
+    "fetched_count": 12,
+    "error_message": ""
+  },
+  {
+    "source_id": "bridgewater",
+    "source_name": "桥水 Bridgewater",
+    "camp": "wall_street",
+    "status": "ok",
+    "fetched_count": 10,
+    "error_message": ""
+  },
+  {
+    "source_id": "cctv_economy_jsonp",
+    "source_name": "央视网经济频道",
+    "camp": "china_official",
+    "status": "ok",
+    "fetched_count": 20,
+    "error_message": ""
+  },
+  {
+    "source_id": "cctv_finance_rss",
+    "source_name": "央视财经宏观",
+    "camp": "china_official",
+    "status": "ok",
+    "fetched_count": 18,
+    "error_message": ""
+  },
+  {
+    "source_id": "china_stats_pboc",
+    "source_name": "国家统计局 / 央行",
+    "camp": "china_official",
+    "status": "ok",
+    "fetched_count": 18,
+    "error_message": ""
+  }
+]

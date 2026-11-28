@@ -1,0 +1,2684 @@
+[
+  {
+    "id": "15d988450ff2807c",
+    "camp": "wall_street",
+    "source_id": "morgan_stanley",
+    "source_name": "摩根士丹利 Morgan Stanley",
+    "short_name": "摩根士丹利",
+    "title": "What Should I Do With My Money?",
+    "title_zh": "[摩根士丹利] What Should I Do With My Money?",
+    "url": "https://www.morganstanley.com/ideas/what-should-I-do-with-my-money-podcast",
+    "published_at": "2026-11-28T13:50:25Z",
+    "raw_snippet": "Morgan Stanley Ideas 公开研究文章（点击原文查看完整报告）。",
+    "topics": [
+      "宏观与增长"
+    ],
+    "summary_zh": "摩根士丹利 Morgan Stanley聚焦「宏观与增长」，倾向中性跟踪观察。原文摘要：Morgan Stanley Ideas 公开研究文章（点击原文查看完整报告）。",
+    "key_points": [
+      "机构与主题：摩根士丹利 Morgan Stanley · 宏观与增长",
+      "核心立场：中性跟踪观察",
+      "原文核心线索：Morgan Stanley Ideas 公开研究文章（点击原文查看完整报告）。"
+    ],
+    "metrics_cited": [],
+    "stance": "neutral",
+    "is_ai_summarized": false
+  },
+  {
+    "id": "630bfc7524d22a54",
+    "camp": "china_official",
+    "source_id": "cctv_finance_rss",
+    "source_name": "央视财经宏观",
+    "short_name": "央视财经",
+    "title": "城尾乡头，搬不走的好产业",
+    "title_zh": "城尾乡头，搬不走的好产业",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBGelVoRGFuRHdRUEFMMDFweThuclN4SDNOUDliWHZ6c3BScUEzbEF6WVpmVVZaVWJZUGxOc0ZjNGVwRElzUkEwQWhnck91ZWZfRFJXU2p5NTVWOG5SMEpkVHJKbm5VdklpWTA5VGZmcjRoMG1pdWdybQ",
+    "published_at": "2026-11-28T09:03:11Z",
+    "raw_snippet": "央视网",
+    "topics": [
+      "宏观与增长"
+    ],
+    "summary_zh": "央视网",
+    "key_points": [
+      "来源口径：央视财经宏观 · 宏观与增长",
+      "信号属性：中性跟踪观察",
+      "核心要点：央视网"
+    ],
+    "metrics_cited": [],
+    "stance": "neutral",
+    "is_ai_summarized": false
+  },
+  {
+    "id": "cdbbf2f74d2f57c8",
+    "camp": "china_official",
+    "source_id": "cctv_finance_rss",
+    "source_name": "央视财经宏观",
+    "short_name": "央视财经",
+    "title": "[正点财经]广东惠州：赛事拉动滨海旅游热度 消费持续升温",
+    "title_zh": "[正点财经]广东惠州：赛事拉动滨海旅游热度 消费持续升温",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5kaFBKLTNXbDhSLXJid2lGWWVPUnhNLWVoV3BDcXlieExPelEzNy11UTFUb0t6NXUzVDhkcDJZQlJIVW50WjlxNFNXZTJDWkJuSTg4ZzZXT2UzWmJVQ3Nxc2F2dXJHNUNLT3JVWU55OVlJeUhUUFE",
+    "published_at": "2026-11-28T06:28:00Z",
+    "raw_snippet": "央视网",
+    "topics": [
+      "宏观与增长"
+    ],
+    "summary_zh": "央视网",
+    "key_points": [
+      "来源口径：央视财经宏观 · 宏观与增长",
+      "信号属性：中性跟踪观察",
+      "核心要点：央视网"
+    ],
+    "metrics_cited": [],
+    "stance": "neutral",
+    "is_ai_summarized": false
+  },
+  {
+    "id": "6473b198cd82af2e",
+    "camp": "china_official",
+    "source_id": "cctv_finance_rss",
+    "source_name": "央视财经宏观",
+    "short_name": "央视财经",
+    "title": "波兰报告新增高致病性禽流感疫情",
+    "title_zh": "波兰报告新增高致病性禽流感疫情",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE80SU1pd045RzdkakE3dE0zY256Y0Z3THNiTlptcHBpRXl3YVB5cGZfNjlNdVNOVTVLNmV6TEgzUE1vaVNnOXJhdTY4NE9wME1ya2RxQ3NwQ1NSZFNqcnd5dnRkX1J1Q2xKR01FWWp0eFA3SGhleTRXVg",
+    "published_at": "2026-11-28T05:31:15Z",
+    "raw_snippet": "央视网",
+    "topics": [
+      "宏观与增长"
+    ],
+    "summary_zh": "央视网",
+    "key_points": [
+      "来源口径：央视财经宏观 · 宏观与增长",
+      "信号属性：中性跟踪观察",
+      "核心要点：央视网"
+    ],
+    "metrics_cited": [],
+    "stance": "neutral",
+    "is_ai_summarized": false
+  },
+  {
+    "id": "4a2b7fdbdbb48247",
+    "camp": "china_official",
+    "source_id": "cctv_finance_rss",
+    "source_name": "央视财经宏观",
+    "short_name": "央视财经",
+    "title": "[天下财经]记者观察：稳股市“国家队”和长钱怎么发力？",
+    "title_zh": "[天下财经]记者观察：稳股市“国家队”和长钱怎么发力？",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1EcWotYm1SakFwcUhNYXgzakhDbjlPUWxfTWhfRVUtS3c5WTZqeGNUcFNDZ0tvOTZZaXJVRWFFTVBTTDE1Q1dDQ2hQTy1YQVVfVjlqRk1kX2ZjWkh4RTVOc2pTWVdlcXdWMkJnRkNtb2RzYTM5NVE",
+    "published_at": "2026-11-28T04:28:00Z",
+    "raw_snippet": "央视网",
+    "topics": [
+      "股市与资产配置"
+    ],
+    "summary_zh": "央视网",
+    "key_points": [
+      "来源口径：央视财经宏观 · 股市与资产配置",
+      "信号属性：中性跟踪观察",
+      "核心要点：央视网"
+    ],
+    "metrics_cited": [],
+    "stance": "neutral",
+    "is_ai_summarized": false
+  },
+  {
+    "id": "bbee87d58392897f",
+    "camp": "china_official",
+    "source_id": "cctv_economy_jsonp",
+    "source_name": "央视网经济频道",
+    "short_name": "央视经济",
+    "title": "从手工取样到智能智造 仿真花“开”出亿级大市场",
+    "title_zh": "从手工取样到智能智造 仿真花“开”出亿级大市场",
+    "url": "https://news.cctv.com/2026/11/28/ARTIbZqiSPqZv9sdTM3SrGZN261128.shtml",
+    "published_at": "2026-11-28T03:50:39Z",
+    "raw_snippet": "鲜花受季节影响较大，但有一种花不用浇水，也不会凋零，它就是仿真花。",
+    "topics": [
+      "AI与科技"
+    ],
+    "summary_zh": "鲜花受季节影响较大，但有一种花不用浇水，也不会凋零，它就是仿真花。",
+    "key_points": [
+      "来源口径：央视网经济频道 · AI与科技",
+      "信号属性：中性跟踪观察",
+      "核心要点：鲜花受季节影响较大，但有一种花不用浇水，也不会凋零，它就是仿真花。"
+    ],
+    "metrics_cited": [],
+    "stance": "neutral",
+    "is_ai_summarized": false
+  },
+  {
+    "id": "989767db9d76ee4b",
+    "camp": "china_official",
+    "source_id": "cctv_finance_rss",
+    "source_name": "央视财经宏观",
+    "short_name": "央视财经",
+    "title": "从1至10月物流运行数据透视中国经济发展亮点 微观主体经营总体稳定",
+    "title_zh": "从1至10月物流运行数据透视中国经济发展亮点 微观主体经营总体稳定",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5IeHpHNGdfSHF4cGFXRm4xZkx3aGZ5a2tIYVBqSDU0UHJ1X1g5SmViaEo2TEhsaUxGeVJOTDA2Znc4d3RvUmtTd0R5S1BIS01DYm9xaUdBNDRyWFYtYlRPcHhrTjBDc3p0djNjVWgxWVJYeUoyVFhRUw",
+    "published_at": "2026-11-28T03:30:50Z",
+    "raw_snippet": "央视网",
+    "topics": [
+      "宏观与增长"
+    ],
+    "summary_zh": "央视网",
+    "key_points": [
+      "来源口径：央视财经宏观 · 宏观与增长",
+      "信号属性：中性跟踪观察",
+      "核心要点：央视网"
+    ],
+    "metrics_cited": [],
+    "stance": "neutral",
+    "is_ai_summarized": false
+  },
+  {
+    "id": "d3dd31d46a300974",
+    "camp": "china_official",
+    "source_id": "cctv_finance_rss",
+    "source_name": "央视财经宏观",
+    "short_name": "央视财经",
+    "title": "[新闻直播间]财经老王 稳股市 “国家队”和长钱怎么发力？",
+    "title_zh": "[新闻直播间]财经老王 稳股市 “国家队”和长钱怎么发力？",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9vN3ozclNKc3NnWWdBbmlLMnA3eVFQcEVmY1pReU5KcGM1NFdGalhPSVlmTnlmeDc2bDlfaG5TUHItMmdDVGdibHdNVGJFeDNYckRRV2V6a3g2dEtRc3Jvb3BvYmI4aWpLVkZGNDVDcG03LW9TY1E",
+    "published_at": "2026-11-28T03:26:00Z",
+    "raw_snippet": "央视网",
+    "topics": [
+      "股市与资产配置"
+    ],
+    "summary_zh": "央视网",
+    "key_points": [
+      "来源口径：央视财经宏观 · 股市与资产配置",
+      "信号属性：中性跟踪观察",
+      "核心要点：央视网"
+    ],
+    "metrics_cited": [],
+    "stance": "neutral",
+    "is_ai_summarized": false
+  },
+  {
+    "id": "51aae314a3ccf0de",
+    "camp": "china_official",
+    "source_id": "cctv_finance_rss",
+    "source_name": "央视财经宏观",
+    "short_name": "央视财经",
+    "title": "全国一盘棋里的巨大潜能（经济新方位·八大重点任务看落实）",
+    "title_zh": "全国一盘棋里的巨大潜能（经济新方位·八大重点任务看落实）",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5heldTNUI4eXliY0phVkhFaGJHX0pIWEltWFl0YkpQZGFFdnd6blNDWnBfYmZubUgyS2t6UEJmR1oxMXJWRUJmdFZsNzZ4dEpING02cDBMTVZRREtBb2FYemRRNU43UVhlN2VLbkRCWWF2QnpReEZNMg",
+    "published_at": "2026-11-28T02:48:05Z",
+    "raw_snippet": "央视网",
+    "topics": [
+      "宏观与增长"
+    ],
+    "summary_zh": "央视网",
+    "key_points": [
+      "来源口径：央视财经宏观 · 宏观与增长",
+      "信号属性：政策与官方数据口径",
+      "核心要点：央视网"
+    ],
+    "metrics_cited": [],
+    "stance": "policy",
+    "is_ai_summarized": false
+  },
+  {
+    "id": "500c152cf06b3068",
+    "camp": "china_official",
+    "source_id": "cctv_finance_rss",
+    "source_name": "央视财经宏观",
+    "short_name": "央视财经",
+    "title": "冬菜上市“蔬”写乡村新“途”景 科技支撑成为蔬菜产业提质增效“新引擎”",
+    "title_zh": "冬菜上市“蔬”写乡村新“途”景 科技支撑成为蔬菜产业提质增效“新引擎”",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1uem13Sm1rWEh1MGNNMVhHQURlLS1Qbi00QmN5TU5MWTF1bXlZUWZqaDIzeExpdlNDMlEtbVY2TVdoUk9vUmpZTFE5NXM3QVktdGkyMDhoay1ma2xWYktZR3pCZlNHajJhR0owU2R0V2NDQXhLajJtZw",
+    "published_at": "2026-11-28T02:45:36Z",
+    "raw_snippet": "央视网",
+    "topics": [
+      "AI与科技",
+      "股市与资产配置"
+    ],
+    "summary_zh": "央视网",
+    "key_points": [
+      "来源口径：央视财经宏观 · AI与科技、股市与资产配置",
+      "信号属性：中性跟踪观察",
+      "核心要点：央视网"
+    ],
+    "metrics_cited": [],
+    "stance": "neutral",
+    "is_ai_summarized": false
+  },
+  {
+    "id": "62e4a4a26aac39e6",
+    "camp": "china_official",
+    "source_id": "cctv_economy_jsonp",
+    "source_name": "央视网经济频道",
+    "short_name": "央视经济",
+    "title": "黄河流域9省区进出口总值连续20个月超5000亿元",
+    "title_zh": "黄河流域9省区进出口总值连续20个月超5000亿元",
+    "url": "https://jingji.cctv.com/2026/11/28/ARTIfKyjCmehyvVIFwcffysa261127.shtml",
+    "published_at": "2026-11-28T02:44:25Z",
+    "raw_snippet": "今年前10个月，黄河流域9省区进出口总值达到6.26万亿元，同比增长18.7%，已连续20个月超过5000亿元。",
+    "topics": [
+      "宏观与增长",
+      "地缘与贸易"
+    ],
+    "summary_zh": "今年前10个月，黄河流域9省区进出口总值达到6.26万亿元，同比增长18.7%，已连续20个月超过5000亿元。 披露关键数据：20个月, 5000亿元, 10个月, 6.26万亿元。",
+    "key_points": [
+      "来源口径：央视网经济频道 · 宏观与增长、地缘与贸易",
+      "信号属性：偏积极/关注机会",
+      "核心要点：今年前10个月，黄河流域9省区进出口总值达到6.26万亿元，同比增长18.7%，已连续20个月超过5000亿元。",
+      "文中明确数字：20个月, 5000亿元, 10个月, 6.26万亿元"
+    ],
+    "metrics_cited": [
+      "20个月",
+      "5000亿元",
+      "10个月",
+      "6.26万亿元"
+    ],
+    "stance": "bullish",
+    "is_ai_summarized": false
+  },
+  {
+    "id": "43d5d99298e5b3ac",
+    "camp": "china_official",
+    "source_id": "cctv_finance_rss",
+    "source_name": "央视财经宏观",
+    "short_name": "央视财经",
+    "title": "[正点财经]西班牙一艘载有近百人的移民船获救",
+    "title_zh": "[正点财经]西班牙一艘载有近百人的移民船获救",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5jbk5WTWg2c2RpNVlaR1J2OGJkTGdzSm1fdjZuellQVmdjVkpNekFES3dnM3d5TXpldDh4dTlvVlpGTjlsWnVMNXVqbWtKWDlTeW1FRnBSNkxRaXlYdzNqWm5NMUtGcGl5eFVxT3ZxUFh6WEZXdEE",
+    "published_at": "2026-11-28T02:44:00Z",
+    "raw_snippet": "央视网",
+    "topics": [
+      "宏观与增长"
+    ],
+    "summary_zh": "央视网",
+    "key_points": [
+      "来源口径：央视财经宏观 · 宏观与增长",
+      "信号属性：中性跟踪观察",
+      "核心要点：央视网"
+    ],
+    "metrics_cited": [],
+    "stance": "neutral",
+    "is_ai_summarized": false
+  },
+  {
+    "id": "380b71694829ba61",
+    "camp": "china_official",
+    "source_id": "cctv_finance_rss",
+    "source_name": "央视财经宏观",
+    "short_name": "央视财经",
+    "title": "[正点财经]京津冀医疗信息互通 统一数据标准 打通医疗信息壁垒",
+    "title_zh": "[正点财经]京津冀医疗信息互通 统一数据标准 打通医疗信息壁垒",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB0NUVPYzFMOGF1WDRjWFE3WnFhOE9JWjRDN2o5OWVuTEZyODNVVzRxNEFxTzRpV01KNk0zMlloY1dwVEJDZnA5c2NXekVFLU9DNXRYZzZfd0NydUZ3UFFpZEtEMldQQnBjbE9uWTRTSmdtM2RER0E",
+    "published_at": "2026-11-28T02:36:00Z",
+    "raw_snippet": "央视网",
+    "topics": [
+      "宏观与增长"
+    ],
+    "summary_zh": "央视网",
+    "key_points": [
+      "来源口径：央视财经宏观 · 宏观与增长",
+      "信号属性：中性跟踪观察",
+      "核心要点：央视网"
+    ],
+    "metrics_cited": [],
+    "stance": "neutral",
+    "is_ai_summarized": false
+  },
+  {
+    "id": "56e73608aab89b49",
+    "camp": "china_official",
+    "source_id": "cctv_finance_rss",
+    "source_name": "央视财经宏观",
+    "short_name": "央视财经",
+    "title": "[正点财经]电影修复行业观察 电影修复人才需求增加 从业者需具备多元能力",
+    "title_zh": "[正点财经]电影修复行业观察 电影修复人才需求增加 从业者需具备多元能力",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBITzYzcEhMREZyX0NTeVRrWTc4WXlyWEEzLWJlTHVVR3o1Z09OT3pnOU1ZUUtVNWxOZ3RJOFE2a1ZmZmhDSnQ0SnAtWVRQajhZcFJRUE1UTUNHMVhJbUhHRzlCWldGTVZIQlU0b3JfMXVhUnVDYVE",
+    "published_at": "2026-11-28T02:34:00Z",
+    "raw_snippet": "央视网",
+    "topics": [
+      "宏观与增长"
+    ],
+    "summary_zh": "央视网",
+    "key_points": [
+      "来源口径：央视财经宏观 · 宏观与增长",
+      "信号属性：中性跟踪观察",
+      "核心要点：央视网"
+    ],
+    "metrics_cited": [],
+    "stance": "neutral",
+    "is_ai_summarized": false
+  },
+  {
+    "id": "ef2bf7f8fa54d5bb",
+    "camp": "china_official",
+    "source_id": "cctv_economy_jsonp",
+    "source_name": "央视网经济频道",
+    "short_name": "央视经济",
+    "title": "事关存贷款利率，央行最新发布！",
+    "title_zh": "事关存贷款利率，央行最新发布！",
+    "url": "https://jingji.cctv.com/2026/11/28/ARTIkxXX9pTrQBZ4HdVhPBEJ261127.shtml",
+    "published_at": "2026-11-28T01:10:07Z",
+    "raw_snippet": "27日，中国人民银行发布《人民币存贷款利率管理规定》，自2027年3月21日起施行。",
+    "topics": [
+      "利率与央行"
+    ],
+    "summary_zh": "27日，中国人民银行发布《人民币存贷款利率管理规定》，自2027年3月21日起施行。",
+    "key_points": [
+      "来源口径：央视网经济频道 · 利率与央行",
+      "信号属性：政策与官方数据口径",
+      "核心要点：27日，中国人民银行发布《人民币存贷款利率管理规定》，自2027年3月21日起施行。"
+    ],
+    "metrics_cited": [],
+    "stance": "policy",
+    "is_ai_summarized": false
+  },
+  {
+    "id": "3b2873a7d7050e48",
+    "camp": "china_official",
+    "source_id": "cctv_economy_jsonp",
+    "source_name": "央视网经济频道",
+    "short_name": "央视经济",
+    "title": "国家税务总局公布新修订的《税务行政复议规则》",
+    "title_zh": "国家税务总局公布新修订的《税务行政复议规则》",
+    "url": "https://news.cctv.com/2026/11/27/ARTImpHvjWnMz0QPHrpF8wLq261127.shtml",
+    "published_at": "2026-11-27T19:55:01Z",
+    "raw_snippet": "日前，国家税务总局公布修订后的《税务行政复议规则》（国家税务总局令第63号，以下简称《复议规则》），自2027年1月1日起施行。",
+    "topics": [
+      "宏观与增长"
+    ],
+    "summary_zh": "日前，国家税务总局公布修订后的《税务行政复议规则》（国家税务总局令第63号，以下简称《复议规则》），自2027年1月1日起施行。",
+    "key_points": [
+      "来源口径：央视网经济频道 · 宏观与增长",
+      "信号属性：中性跟踪观察",
+      "核心要点：日前，国家税务总局公布修订后的《税务行政复议规则》（国家税务总局令第63号，以下简称《复议规则》），自2027年1月1日起施行。"
+    ],
+    "metrics_cited": [],
+    "stance": "neutral",
+    "is_ai_summarized": false
+  },
+  {
+    "id": "69177cc407693112",
+    "camp": "china_official",
+    "source_id": "cctv_economy_jsonp",
+    "source_name": "央视网经济频道",
+    "short_name": "央视经济",
+    "title": "财政部：前10个月全国发行新增地方政府债券45777亿元",
+    "title_zh": "财政部：前10个月全国发行新增地方政府债券45777亿元",
+    "url": "https://jingji.cctv.com/2026/11/27/ARTIqFZlfoOkyQR6KefUa0bx261127.shtml",
+    "published_at": "2026-11-27T18:13:15Z",
+    "raw_snippet": "2026年10月，全国发行新增地方政府债券3484亿元，其中一般债券204亿元、专项债券3280亿元。全国发行再融资债券3154亿元，其中一般债券1401亿元、专项债券1753亿元。全国发行地方政府债券合计6638亿元，其中一般债券1605亿元、专项债券5033亿元。",
+    "topics": [
+      "宏观与增长"
+    ],
+    "summary_zh": "2026年10月，全国发行新增地方政府债券3484亿元，其中一般债券204亿元、专项债券3280亿元。全国发行再融资债券3154亿元，其中一般债券1401亿元、专项债券1753亿元。全国发行地方政府债券合计6638亿元，其中一般债券1605亿元、专项债券5033亿元。 披露关键数据：10个月, 45777亿元, 3484亿元, 204亿元。",
+    "key_points": [
+      "来源口径：央视网经济频道 · 宏观与增长",
+      "信号属性：中性跟踪观察",
+      "核心要点：2026年10月，全国发行新增地方政府债券3484亿元，其中一般债券204亿元、专项债券3280亿元。全国发行再融资债券3154亿元，其中一般债券1401亿元、专项债券1753亿元。全国发行地方政府债券合计6638亿元，其中一般债券1605亿元、专项债券5033亿元。",
+      "文中明确数字：10个月, 45777亿元, 3484亿元, 204亿元"
+    ],
+    "metrics_cited": [
+      "10个月",
+      "45777亿元",
+      "3484亿元",
+      "204亿元"
+    ],
+    "stance": "neutral",
+    "is_ai_summarized": false
+  },
+  {
+    "id": "576029f9b3bbead5",
+    "camp": "china_official",
+    "source_id": "cctv_finance_rss",
+    "source_name": "央视财经宏观",
+    "short_name": "央视财经",
+    "title": "《央视财经评论》 20261127 企业利润较快增长 推动工业经济高质量发展",
+    "title_zh": "《央视财经评论》 20261127 企业利润较快增长 推动工业经济高质量发展",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBLYUpLbk80cXZVN3NFbkR5M0MxWUNyUWhFV2U4WThsZ3hQQmdFVGpwenZHUGVwU2FNaFdDVHN3Y1ZuU1BKZTdiOVM1QkZYQTQ1NXlKM2FJNEVFQWx4bUpLRlA5cGJkVHRRbnktM2pWTTRIMHhEVUE",
+    "published_at": "2026-11-27T14:56:00Z",
+    "raw_snippet": "央视网",
+    "topics": [
+      "宏观与增长"
+    ],
+    "summary_zh": "央视网",
+    "key_points": [
+      "来源口径：央视财经宏观 · 宏观与增长",
+      "信号属性：偏积极/关注机会",
+      "核心要点：央视网"
+    ],
+    "metrics_cited": [],
+    "stance": "bullish",
+    "is_ai_summarized": false
+  },
+  {
+    "id": "357529fb2afafb40",
+    "camp": "china_official",
+    "source_id": "cctv_finance_rss",
+    "source_name": "央视财经宏观",
+    "short_name": "央视财经",
+    "title": "关注历史经典产业丨景德镇：千年窑火“烧”出千亿级陶瓷产业",
+    "title_zh": "关注历史经典产业丨景德镇：千年窑火“烧”出千亿级陶瓷产业",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9wWnVNdkQwd09jb3NwdHdEUmtkdEtaQTRyS0FlYUNJRFMza1VJVV9IRi1qYWk2WUxrT1AtNmFHZWY3YVBwZGU2WlVuRDFieGNkQ2RIeVJPVVBvc3NpazRzYnRhOEZOcldrVF9ueVlBdk1kYXRzeGRvVQ",
+    "published_at": "2026-11-27T12:33:56Z",
+    "raw_snippet": "央视网",
+    "topics": [
+      "宏观与增长"
+    ],
+    "summary_zh": "央视网",
+    "key_points": [
+      "来源口径：央视财经宏观 · 宏观与增长",
+      "信号属性：中性跟踪观察",
+      "核心要点：央视网"
+    ],
+    "metrics_cited": [],
+    "stance": "neutral",
+    "is_ai_summarized": false
+  },
+  {
+    "id": "ce7c6131292b7f59",
+    "camp": "china_official",
+    "source_id": "cctv_economy_jsonp",
+    "source_name": "央视网经济频道",
+    "short_name": "央视经济",
+    "title": "工信部：前10个月电信业务收入累计完成1.43万亿元",
+    "title_zh": "工信部：前10个月电信业务收入累计完成1.43万亿元",
+    "url": "https://jingji.cctv.com/2026/11/27/ARTIgIpCih6SpAOpJA0yLLcE261127.shtml",
+    "published_at": "2026-11-27T10:10:09Z",
+    "raw_snippet": "前10个月，通信业运行基本平稳。电信业务总量稳步增长，移动互联网接入流量延续较快增势，5G、千兆、物联网等新型基础设施建设持续推进。",
+    "topics": [
+      "宏观与增长"
+    ],
+    "summary_zh": "前10个月，通信业运行基本平稳。电信业务总量稳步增长，移动互联网接入流量延续较快增势，5G、千兆、物联网等新型基础设施建设持续推进。 披露关键数据：10个月, 1.43万亿元。",
+    "key_points": [
+      "来源口径：央视网经济频道 · 宏观与增长",
+      "信号属性：偏积极/关注机会",
+      "核心要点：前10个月，通信业运行基本平稳。电信业务总量稳步增长，移动互联网接入流量延续较快增势，5G、千兆、物联网等新型基础设施建设持续推进。",
+      "文中明确数字：10个月, 1.43万亿元"
+    ],
+    "metrics_cited": [
+      "10个月",
+      "1.43万亿元"
+    ],
+    "stance": "bullish",
+    "is_ai_summarized": false
+  },
+  {
+    "id": "8fb48445031f5cea",
+    "camp": "china_official",
+    "source_id": "cctv_economy_jsonp",
+    "source_name": "央视网经济频道",
+    "short_name": "央视经济",
+    "title": "国家统计局：1—10月份规模以上工业企业利润保持较快增长",
+    "title_zh": "国家统计局：1—10月份规模以上工业企业利润保持较快增长",
+    "url": "https://jingji.cctv.com/2026/11/27/ARTIlOf2Dwk7OMoNXGKFZuF9261127.shtml",
+    "published_at": "2026-11-27T10:00:51Z",
+    "raw_snippet": "国家统计局工业司首席统计师于卫宁解读2026年1—10月份工业企业利润数据。1—10月份，全国工业生产总体平稳，新动能快速成长，带动规模以上工业企业利润同比增长16.0%，较1—9月份加快0.5个百分点，今年以来继续保持两位数增长。从三大门类看，采矿业利润增长38.8%，制造业利润增长17.5%，电力、热力、燃气及水生产和供应业利润下降14.8%。10月份，全国规模以上工业企业利润同比增长20.1%，较9月份加快5.7个百分点。",
+    "topics": [
+      "宏观与增长",
+      "能源与大宗"
+    ],
+    "summary_zh": "国家统计局工业司首席统计师于卫宁解读2026年1—10月份工业企业利润数据。1—10月份，全国工业生产总体平稳，新动能快速成长，带动规模以上工业企业利润同比增长16.0%，较1—9月份加快0.5个百分点，今年以来继续保持两位数增长。从三大门类看，采矿业利润增长38.8%，制造业利润增长17.5%，电力、热力、燃气及水生产和供应业利润下降14.8%。10月份，全国规模以上工业企业… 披露关键数据：16.0%, 0.5个百分点, 38.8%, 17.5%。",
+    "key_points": [
+      "来源口径：央视网经济频道 · 宏观与增长、能源与大宗",
+      "信号属性：政策与官方数据口径",
+      "核心要点：国家统计局工业司首席统计师于卫宁解读2026年1—10月份工业企业利润数据。1—10月份，全国工业生产总体平稳，新动能快速成长，带动规模以上工业企业利润同比增长16.0%，较1—9月份加快0.5个百分点，今年以来继续保持两位数增长。从三大门类看，采矿业利润增长38.8%，制造业利",
+      "文中明确数字：16.0%, 0.5个百分点, 38.8%, 17.5%"
+    ],
+    "metrics_cited": [
+      "16.0%",
+      "0.5个百分点",
+      "38.8%",
+      "17.5%"
+    ],
+    "stance": "policy",
+    "is_ai_summarized": false
+  },
+  {
+    "id": "c46f5bb916313a07",
+    "camp": "china_official",
+    "source_id": "cctv_economy_jsonp",
+    "source_name": "央视网经济频道",
+    "short_name": "央视经济",
+    "title": "国家统计局：1—10月份全国规模以上工业企业利润增长16.0%",
+    "title_zh": "国家统计局：1—10月份全国规模以上工业企业利润增长16.0%",
+    "url": "https://jingji.cctv.com/2026/11/27/ARTI8M7mRvz3Brk3vHFPNNdE261127.shtml",
+    "published_at": "2026-11-27T09:57:05Z",
+    "raw_snippet": "1—10月份，全国规模以上工业企业实现利润总额67373.6亿元，同比增长16.0%。",
+    "topics": [
+      "宏观与增长"
+    ],
+    "summary_zh": "1—10月份，全国规模以上工业企业实现利润总额67373.6亿元，同比增长16.0%。 披露关键数据：16.0%, 67373.6亿元。",
+    "key_points": [
+      "来源口径：央视网经济频道 · 宏观与增长",
+      "信号属性：政策与官方数据口径",
+      "核心要点：1—10月份，全国规模以上工业企业实现利润总额67373.6亿元，同比增长16.0%。",
+      "文中明确数字：16.0%, 67373.6亿元"
+    ],
+    "metrics_cited": [
+      "16.0%",
+      "67373.6亿元"
+    ],
+    "stance": "policy",
+    "is_ai_summarized": false
+  },
+  {
+    "id": "07112a4e36d36f09",
+    "camp": "china_official",
+    "source_id": "cctv_finance_rss",
+    "source_name": "央视财经宏观",
+    "short_name": "央视财经",
+    "title": "第十二届中国国际老龄产业博览会：养老供给迈向场景落地与产业融合",
+    "title_zh": "第十二届中国国际老龄产业博览会：养老供给迈向场景落地与产业融合",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB4R0k5LTE2RjJLZFB0bmNBQjcwN1B4cklzd2wwV0ljQlFianJkWmdUU1d1OGxnYlotVzVLSi1teG5WMHdXVmFjYkhVeGwydHF0b1pLV0lrdkJBMGx2Tm5FTC1ERlViQWVPeTZ3VDZIWUxiNGxpN0hEbzNB",
+    "published_at": "2026-11-27T09:50:00Z",
+    "raw_snippet": "央视网",
+    "topics": [
+      "地缘与贸易"
+    ],
+    "summary_zh": "央视网",
+    "key_points": [
+      "来源口径：央视财经宏观 · 地缘与贸易",
+      "信号属性：中性跟踪观察",
+      "核心要点：央视网"
+    ],
+    "metrics_cited": [],
+    "stance": "neutral",
+    "is_ai_summarized": false
+  },
+  {
+    "id": "f4222c7582b63b01",
+    "camp": "china_official",
+    "source_id": "cctv_finance_rss",
+    "source_name": "央视财经宏观",
+    "short_name": "央视财经",
+    "title": "[正点财经]安徽黄山：秋色引客来 入境游持续升温",
+    "title_zh": "[正点财经]安徽黄山：秋色引客来 入境游持续升温",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5TNW94OUdnVEhReXA1VE95dWVRcnhDd0MyUGI4M0cyaWl4ajJDQ3d4b1dzZ2RUZWxJa2NENFZMMS16LTl6X3Fsal9FUUtBLUxlUEprR0hlRnRaRDB6cXpQVnZCUU1GUWszdEtnSnNhS21vWmVXU2c",
+    "published_at": "2026-11-27T07:26:00Z",
+    "raw_snippet": "央视网",
+    "topics": [
+      "宏观与增长"
+    ],
+    "summary_zh": "央视网",
+    "key_points": [
+      "来源口径：央视财经宏观 · 宏观与增长",
+      "信号属性：中性跟踪观察",
+      "核心要点：央视网"
+    ],
+    "metrics_cited": [],
+    "stance": "neutral",
+    "is_ai_summarized": false
+  },
+  {
+    "id": "9564fb4d488725f4",
+    "camp": "china_official",
+    "source_id": "cctv_finance_rss",
+    "source_name": "央视财经宏观",
+    "short_name": "央视财经",
+    "title": "85.9%、681万台，出口量质齐升！3D打印产业“加速跑”开辟应用新空间",
+    "title_zh": "85.9%、681万台，出口量质齐升！3D打印产业“加速跑”开辟应用新空间",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5tenB1T3pacm5xRlVPNzNjMDY4TWJzejB2M0JTTm9rOWFWb2hxdm02cVpDclcybkgxT0M5b0FhdUpnY08tNzJkOUxKaWQ4N2hEQzNyMXhDVEJ3MGFuMXlIS3FNNW9uSURXa2FSdEMwRVBia3otN09JRA",
+    "published_at": "2026-11-27T06:12:56Z",
+    "raw_snippet": "央视网",
+    "topics": [
+      "宏观与增长",
+      "地缘与贸易"
+    ],
+    "summary_zh": "央视网 披露关键数据：85.9%。",
+    "key_points": [
+      "来源口径：央视财经宏观 · 宏观与增长、地缘与贸易",
+      "信号属性：中性跟踪观察",
+      "核心要点：央视网",
+      "文中明确数字：85.9%"
+    ],
+    "metrics_cited": [
+      "85.9%"
+    ],
+    "stance": "neutral",
+    "is_ai_summarized": false
+  },
+  {
+    "id": "2bfc59d89cf0eedd",
+    "camp": "china_official",
+    "source_id": "cctv_economy_jsonp",
+    "source_name": "央视网经济频道",
+    "short_name": "央视经济",
+    "title": "中企在海外建设的首个大型海上风电项目正式移交",
+    "title_zh": "中企在海外建设的首个大型海上风电项目正式移交",
+    "url": "https://jingji.cctv.com/2026/11/27/ARTIc2G03KKvY8OEgl0UXB3t261126.shtml",
+    "published_at": "2026-11-27T03:37:51Z",
+    "raw_snippet": "当地时间11月26日，由中国企业承建的越南薄寮三期海上风电项目在试运行一个多月后正式完成移交。",
+    "topics": [
+      "宏观与增长"
+    ],
+    "summary_zh": "当地时间11月26日，由中国企业承建的越南薄寮三期海上风电项目在试运行一个多月后正式完成移交。",
+    "key_points": [
+      "来源口径：央视网经济频道 · 宏观与增长",
+      "信号属性：中性跟踪观察",
+      "核心要点：当地时间11月26日，由中国企业承建的越南薄寮三期海上风电项目在试运行一个多月后正式完成移交。"
+    ],
+    "metrics_cited": [],
+    "stance": "neutral",
+    "is_ai_summarized": false
+  },
+  {
+    "id": "239e1d96c781a03b",
+    "camp": "china_official",
+    "source_id": "cctv_finance_rss",
+    "source_name": "央视财经宏观",
+    "short_name": "央视财经",
+    "title": "86亿元，创新高！人工智能加速渗透文化产业全链条成为增长新引擎",
+    "title_zh": "86亿元，创新高！人工智能加速渗透文化产业全链条成为增长新引擎",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1pNmV5M0h5NFdxNWRJT1lVUDdBSGtmaFZGOWEwYjB2RmsxSndLZUtVZmlGakFDNktDTFpXTkpVSjVzeDBxNHlleHVyQXV0Unh6MW9HWU9vWGxEd0Yyb1NpOFlRUGdiYzREM3NUMDZ5b2lfZjNQa0dEUg",
+    "published_at": "2026-11-27T03:28:18Z",
+    "raw_snippet": "央视网",
+    "topics": [
+      "宏观与增长",
+      "AI与科技"
+    ],
+    "summary_zh": "央视网 披露关键数据：86亿元。",
+    "key_points": [
+      "来源口径：央视财经宏观 · 宏观与增长、AI与科技",
+      "信号属性：偏积极/关注机会",
+      "核心要点：央视网",
+      "文中明确数字：86亿元"
+    ],
+    "metrics_cited": [
+      "86亿元"
+    ],
+    "stance": "bullish",
+    "is_ai_summarized": false
+  },
+  {
+    "id": "78a11682d7cb52aa",
+    "camp": "china_official",
+    "source_id": "cctv_economy_jsonp",
+    "source_name": "央视网经济频道",
+    "short_name": "央视经济",
+    "title": "国际科技创新中心指数2026发布 北京首次跃升全球第二",
+    "title_zh": "国际科技创新中心指数2026发布 北京首次跃升全球第二",
+    "url": "https://jingji.cctv.com/2026/11/27/ARTI5Mkj1EQJG6l0apVdT9ih261126.shtml",
+    "published_at": "2026-11-27T02:46:01Z",
+    "raw_snippet": "记者从2026科技创新中心与科研城市论坛获悉，《国际科技创新中心指数2026》（GIHI2026）正式发布，旧金山—圣何塞蝉联第一，北京首次跃升全球第二。",
+    "topics": [
+      "AI与科技",
+      "地缘与贸易"
+    ],
+    "summary_zh": "记者从2026科技创新中心与科研城市论坛获悉，《国际科技创新中心指数2026》（GIHI2026）正式发布，旧金山—圣何塞蝉联第一，北京首次跃升全球第二。",
+    "key_points": [
+      "来源口径：央视网经济频道 · AI与科技、地缘与贸易",
+      "信号属性：政策与官方数据口径",
+      "核心要点：记者从2026科技创新中心与科研城市论坛获悉，《国际科技创新中心指数2026》（GIHI2026）正式发布，旧金山—圣何塞蝉联第一，北京首次跃升全球第二。"
+    ],
+    "metrics_cited": [],
+    "stance": "policy",
+    "is_ai_summarized": false
+  },
+  {
+    "id": "79195f46ca23f00b",
+    "camp": "china_official",
+    "source_id": "china_stats_pboc",
+    "source_name": "国家统计局 / 央行",
+    "short_name": "统计局/央行",
+    "title": "2026年1—10月份全国规模以上工业企业利润增长16.0%",
+    "title_zh": "2026年1—10月份全国规模以上工业企业利润增长16.0%",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE42dTZsSlcyNlppdk16UlR2cmxMcS1oYi12TDR2TFZyWnNqWGl6bHRHWkxnVEhYWjNBRXVJMGxsZ0Jfa0VORlJGbmRRdnprS2dCZlR0NjhCbGtXdjAxemd5YUV1amJ1ellFUm02bFlsOA",
+    "published_at": "2026-11-27T01:30:00Z",
+    "raw_snippet": "国家统计局",
+    "topics": [
+      "宏观与增长"
+    ],
+    "summary_zh": "国家统计局 披露关键数据：16.0%。",
+    "key_points": [
+      "来源口径：国家统计局 / 央行 · 宏观与增长",
+      "信号属性：政策与官方数据口径",
+      "核心要点：国家统计局",
+      "文中明确数字：16.0%"
+    ],
+    "metrics_cited": [
+      "16.0%"
+    ],
+    "stance": "policy",
+    "is_ai_summarized": false
+  },
+  {
+    "id": "317cab41cc4bb673",
+    "camp": "china_official",
+    "source_id": "china_stats_pboc",
+    "source_name": "国家统计局 / 央行",
+    "short_name": "统计局/央行",
+    "title": "国家统计局工业司首席统计师于卫宁解读2026年1—10月份工业企业利润数据",
+    "title_zh": "国家统计局工业司首席统计师于卫宁解读2026年1—10月份工业企业利润数据",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA5VmZSVjYzRWxmVGV3MFVFZWVMZTRYMzlQb2lWOXVmZm95S1ZmWDN4U3V0eTgyU3lCdkVYQVBmc2NOMVdsYzRBQTdCcHFzMUdjQUlwQ2xCUVVoVnBuYmo2em4tUkxuSHp2ZmxTc21BMA",
+    "published_at": "2026-11-27T01:30:00Z",
+    "raw_snippet": "国家统计局",
+    "topics": [
+      "宏观与增长"
+    ],
+    "summary_zh": "国家统计局",
+    "key_points": [
+      "来源口径：国家统计局 / 央行 · 宏观与增长",
+      "信号属性：政策与官方数据口径",
+      "核心要点：国家统计局"
+    ],
+    "metrics_cited": [],
+    "stance": "policy",
+    "is_ai_summarized": false
+  },
+  {
+    "id": "0c09e9cfd4093698",
+    "camp": "china_official",
+    "source_id": "cctv_economy_jsonp",
+    "source_name": "央视网经济频道",
+    "short_name": "央视经济",
+    "title": "中国经济看“新”丨人工智能训练师走俏，具身智能产业“解锁”新图景",
+    "title_zh": "中国经济看“新”丨人工智能训练师走俏，具身智能产业“解锁”新图景",
+    "url": "https://jingji.cctv.com/2026/11/26/ARTIswj2zeAST5w42HPqcXWF261126.shtml",
+    "published_at": "2026-11-26T21:38:21Z",
+    "raw_snippet": "机器人缓缓抬起手臂，一点点伸向货架上的目标商品，手指灵活开合、稳稳捏住，最后收回手臂、打开手指，将货物放入购物篮中……记者见到22岁的李必修时，他正通过手柄遥控一台人形机器人做动作，两“人”十分默契。",
+    "topics": [
+      "宏观与增长",
+      "AI与科技"
+    ],
+    "summary_zh": "机器人缓缓抬起手臂，一点点伸向货架上的目标商品，手指灵活开合、稳稳捏住，最后收回手臂、打开手指，将货物放入购物篮中……记者见到22岁的李必修时，他正通过手柄遥控一台人形机器人做动作，两“人”十分默契。",
+    "key_points": [
+      "来源口径：央视网经济频道 · 宏观与增长、AI与科技",
+      "信号属性：中性跟踪观察",
+      "核心要点：机器人缓缓抬起手臂，一点点伸向货架上的目标商品，手指灵活开合、稳稳捏住，最后收回手臂、打开手指，将货物放入购物篮中……记者见到22岁的李必修时，他正通过手柄遥控一台人形机器人做动作，两“人”十分默契。"
+    ],
+    "metrics_cited": [],
+    "stance": "neutral",
+    "is_ai_summarized": false
+  },
+  {
+    "id": "d7a8486e3872be1c",
+    "camp": "china_official",
+    "source_id": "china_stats_pboc",
+    "source_name": "国家统计局 / 央行",
+    "short_name": "统计局/央行",
+    "title": "商品住宅销售价格指数月度报告",
+    "title_zh": "商品住宅销售价格指数月度报告",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5oSDV2c0xNdWpUcXNvUnR0YVM0UU84SjlmTTFPVEZRZEZrUkZoZWJQZjEwWS1pNmhMZDhjSV80Z3J2bWlNZGxRV0p0SHZsS1RGWklJSDdOVWVWcnNkZmI2TFpucmtxd1IyQjNJMnFPUQ",
+    "published_at": "2026-11-26T19:15:52Z",
+    "raw_snippet": "国家统计局",
+    "topics": [
+      "宏观与增长"
+    ],
+    "summary_zh": "国家统计局",
+    "key_points": [
+      "来源口径：国家统计局 / 央行 · 宏观与增长",
+      "信号属性：政策与官方数据口径",
+      "核心要点：国家统计局"
+    ],
+    "metrics_cited": [],
+    "stance": "policy",
+    "is_ai_summarized": false
+  },
+  {
+    "id": "d13b7ec508bcdc68",
+    "camp": "china_official",
+    "source_id": "china_stats_pboc",
+    "source_name": "国家统计局 / 央行",
+    "short_name": "统计局/央行",
+    "title": "国家统计局举办学习贯彻党的二十届五中全会精神宣讲报告会",
+    "title_zh": "国家统计局举办学习贯彻党的二十届五中全会精神宣讲报告会",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB2eGVrMVFPbXR2bTdIeG5nN3pHQmxfdXZKQ0pzSjg0bkRpTjRCNTJVczIyck5JcDl4YS0tWkJLam5SZFB2MDdXRXVLNk0wUGk5RlhLS2FDblRFLV9fRWhmLXhnRGhaTFJ2Vl9DUTdUR1M3UmVsOEE",
+    "published_at": "2026-11-26T11:09:00Z",
+    "raw_snippet": "国家统计局",
+    "topics": [
+      "宏观与增长"
+    ],
+    "summary_zh": "国家统计局",
+    "key_points": [
+      "来源口径：国家统计局 / 央行 · 宏观与增长",
+      "信号属性：政策与官方数据口径",
+      "核心要点：国家统计局"
+    ],
+    "metrics_cited": [],
+    "stance": "policy",
+    "is_ai_summarized": false
+  },
+  {
+    "id": "85bc0c7e4defa7c0",
+    "camp": "china_official",
+    "source_id": "cctv_economy_jsonp",
+    "source_name": "央视网经济频道",
+    "short_name": "央视经济",
+    "title": "商务部等8部门印发《服务贸易发展“十五五”规划》",
+    "title_zh": "商务部等8部门印发《服务贸易发展“十五五”规划》",
+    "url": "https://jingji.cctv.com/2026/11/26/ARTIMzm1WLvujFO3bSWoNnI1261126.shtml",
+    "published_at": "2026-11-26T10:17:20Z",
+    "raw_snippet": "到2035年，全面形成服务贸易高质量发展格局，创新能力和开放水平大幅提升，我国服务贸易发展规模和国际竞争力稳居全球前列，对建成贸易强国和社会主义现代化建设的战略支撑和综合贡献进一步增强。",
+    "topics": [
+      "地缘与贸易"
+    ],
+    "summary_zh": "到2035年，全面形成服务贸易高质量发展格局，创新能力和开放水平大幅提升，我国服务贸易发展规模和国际竞争力稳居全球前列，对建成贸易强国和社会主义现代化建设的战略支撑和综合贡献进一步增强。",
+    "key_points": [
+      "来源口径：央视网经济频道 · 地缘与贸易",
+      "信号属性：中性跟踪观察",
+      "核心要点：到2035年，全面形成服务贸易高质量发展格局，创新能力和开放水平大幅提升，我国服务贸易发展规模和国际竞争力稳居全球前列，对建成贸易强国和社会主义现代化建设的战略支撑和综合贡献进一步增强。"
+    ],
+    "metrics_cited": [],
+    "stance": "neutral",
+    "is_ai_summarized": false
+  },
+  {
+    "id": "c8287b7ebab769ff",
+    "camp": "china_official",
+    "source_id": "cctv_economy_jsonp",
+    "source_name": "央视网经济频道",
+    "short_name": "央视经济",
+    "title": "中国消费者协会发布25款儿童书包比较试验结果",
+    "title_zh": "中国消费者协会发布25款儿童书包比较试验结果",
+    "url": "https://jingji.cctv.com/2026/11/26/ARTIwdJNY17VmY88uL8Lhjpn261126.shtml",
+    "published_at": "2026-11-26T10:14:43Z",
+    "raw_snippet": "儿童书包是中小学生日常上学必备用品，其质量安全、结构设计、背负性能、材质环保性直接关系儿童骨骼健康发育、身体舒适感与使用安全。当前儿童书包市场品牌繁多、款式丰富、价格跨度大，产品质量参差不齐，存在一定安全与使用隐患。为给家长提供科学选购参考，推动行业规范提质，中国消费者协会开展了25款儿童书包比较试验。测试工作委托中联品检（北京）检验技术有限公司完成。",
+    "topics": [
+      "宏观与增长"
+    ],
+    "summary_zh": "儿童书包是中小学生日常上学必备用品，其质量安全、结构设计、背负性能、材质环保性直接关系儿童骨骼健康发育、身体舒适感与使用安全。当前儿童书包市场品牌繁多、款式丰富、价格跨度大，产品质量参差不齐，存在一定安全与使用隐患。为给家长提供科学选购参考，推动行业规范提质，中国消费者协会开展了25款儿童书包比较试验。测试工作委托中联品检（北京）检验技术有限公司完成。",
+    "key_points": [
+      "来源口径：央视网经济频道 · 宏观与增长",
+      "信号属性：政策与官方数据口径",
+      "核心要点：儿童书包是中小学生日常上学必备用品，其质量安全、结构设计、背负性能、材质环保性直接关系儿童骨骼健康发育、身体舒适感与使用安全。当前儿童书包市场品牌繁多、款式丰富、价格跨度大，产品质量参差不齐，存在一定安全与使用隐患。为给家长提供科学选购参考，推动行业规范提质，中国消费者协会开展了"
+    ],
+    "metrics_cited": [],
+    "stance": "policy",
+    "is_ai_summarized": false
+  },
+  {
+    "id": "bbf41f40a743d9bf",
+    "camp": "china_official",
+    "source_id": "cctv_economy_jsonp",
+    "source_name": "央视网经济频道",
+    "short_name": "央视经济",
+    "title": "雄安高新区OPC科创社区成立 首批11家企业入驻",
+    "title_zh": "雄安高新区OPC科创社区成立 首批11家企业入驻",
+    "url": "https://jingji.cctv.com/2026/11/25/ARTIaC4bjR7SyHHYlUctgl3M261125.shtml",
+    "published_at": "2026-11-25T21:01:31Z",
+    "raw_snippet": "由雄安高新区管委会与雄安新区中关村科技园联合打造的“雄安高新区OPC科创社区”正式运营，11家OPC企业集中入驻。",
+    "topics": [
+      "AI与科技"
+    ],
+    "summary_zh": "由雄安高新区管委会与雄安新区中关村科技园联合打造的“雄安高新区OPC科创社区”正式运营，11家OPC企业集中入驻。",
+    "key_points": [
+      "来源口径：央视网经济频道 · AI与科技",
+      "信号属性：中性跟踪观察",
+      "核心要点：由雄安高新区管委会与雄安新区中关村科技园联合打造的“雄安高新区OPC科创社区”正式运营，11家OPC企业集中入驻。"
+    ],
+    "metrics_cited": [],
+    "stance": "neutral",
+    "is_ai_summarized": false
+  },
+  {
+    "id": "49d38ed983f24f84",
+    "camp": "china_official",
+    "source_id": "cctv_economy_jsonp",
+    "source_name": "央视网经济频道",
+    "short_name": "央视经济",
+    "title": "广东台山核电项目3号机组主体工程开工",
+    "title_zh": "广东台山核电项目3号机组主体工程开工",
+    "url": "https://jingji.cctv.com/2026/11/25/ARTIs3AjF0xyNkdwWBq2rTaY261125.shtml",
+    "published_at": "2026-11-25T20:57:03Z",
+    "raw_snippet": "25日，中广核广东台山核电项目3号机组开始核岛第一罐混凝土浇筑，标志着该机组主体工程正式开工，项目二期工程开始进入建设阶段。",
+    "topics": [
+      "宏观与增长"
+    ],
+    "summary_zh": "25日，中广核广东台山核电项目3号机组开始核岛第一罐混凝土浇筑，标志着该机组主体工程正式开工，项目二期工程开始进入建设阶段。",
+    "key_points": [
+      "来源口径：央视网经济频道 · 宏观与增长",
+      "信号属性：中性跟踪观察",
+      "核心要点：25日，中广核广东台山核电项目3号机组开始核岛第一罐混凝土浇筑，标志着该机组主体工程正式开工，项目二期工程开始进入建设阶段。"
+    ],
+    "metrics_cited": [],
+    "stance": "neutral",
+    "is_ai_summarized": false
+  },
+  {
+    "id": "59ece10ed2e6bdab",
+    "camp": "wall_street",
+    "source_id": "goldman_sachs",
+    "source_name": "高盛 Goldman Sachs",
+    "short_name": "高盛",
+    "title": "How Hedge Funds Are Navigating Stock Market Volatility",
+    "title_zh": "[高盛] How Hedge Funds Are Navigating Stock Market Volatility",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZ0lYelJOWGtLVldWQ3VoUXQwVDRGaW5uWHhRSkp5VlhtYUNmMVF1eHRqVmZSWndkSFBfcUlxeHBuRzg4R0dQTkdFS1U0aEl0UkRPUUpnSHB5c0JfR09RQnMzWXNzeUVzd2E1aEItU2gyOFpXcHpPaWZGSlpOZHZzQm9YQk1zMFRyN3JETl9STUlOUVJtQlF6cHNPemtrOTloR2F2Nmw2NA",
+    "published_at": "2026-11-25T19:01:13Z",
+    "raw_snippet": "Goldman Sachs",
+    "topics": [
+      "股市与资产配置",
+      "能源与大宗"
+    ],
+    "summary_zh": "高盛 Goldman Sachs聚焦「股市与资产配置、能源与大宗」，倾向偏谨慎/提示风险。原文摘要：Goldman Sachs",
+    "key_points": [
+      "机构与主题：高盛 Goldman Sachs · 股市与资产配置、能源与大宗",
+      "核心立场：偏谨慎/提示风险",
+      "原文核心线索：Goldman Sachs"
+    ],
+    "metrics_cited": [],
+    "stance": "cautious",
+    "is_ai_summarized": false
+  },
+  {
+    "id": "f69ea3fcdd1d1c0b",
+    "camp": "china_official",
+    "source_id": "cctv_economy_jsonp",
+    "source_name": "央视网经济频道",
+    "short_name": "央视经济",
+    "title": "新动能是一步一步闯出来的（经济新方位·八大重点任务看落实）",
+    "title_zh": "新动能是一步一步闯出来的（经济新方位·八大重点任务看落实）",
+    "url": "https://news.cctv.com/2026/11/25/ARTIrMtpUuIpHjkRBFbR9Gfw261125.shtml",
+    "published_at": "2026-11-25T18:43:36Z",
+    "raw_snippet": "2026年的中国经济，一个“新”字，格外亮眼。一年来，围绕“坚持创新驱动，加紧培育壮大新动能”重点任务，各项部署落地见效，新产业蓬勃壮大、新需求拔节生长、新旧动能转换扎实推进，高质量发展动能澎湃。",
+    "topics": [
+      "宏观与增长"
+    ],
+    "summary_zh": "2026年的中国经济，一个“新”字，格外亮眼。一年来，围绕“坚持创新驱动，加紧培育壮大新动能”重点任务，各项部署落地见效，新产业蓬勃壮大、新需求拔节生长、新旧动能转换扎实推进，高质量发展动能澎湃。",
+    "key_points": [
+      "来源口径：央视网经济频道 · 宏观与增长",
+      "信号属性：政策与官方数据口径",
+      "核心要点：2026年的中国经济，一个“新”字，格外亮眼。一年来，围绕“坚持创新驱动，加紧培育壮大新动能”重点任务，各项部署落地见效，新产业蓬勃壮大、新需求拔节生长、新旧动能转换扎实推进，高质量发展动能澎湃。"
+    ],
+    "metrics_cited": [],
+    "stance": "policy",
+    "is_ai_summarized": false
+  },
+  {
+    "id": "15a9a982c90d9c76",
+    "camp": "wall_street",
+    "source_id": "goldman_sachs",
+    "source_name": "高盛 Goldman Sachs",
+    "short_name": "高盛",
+    "title": "Is the AI Investment Cycle Durable?",
+    "title_zh": "[高盛] Is the AI Investment Cycle Durable?",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRVRvUGsxYjlyWURMVUdaTzJRdmwyNmN1X1FXX3BVQTJTa1g4LVBIcXdkNmM1eFJ5UVY5ZjNiUHpZb1lhbkN6eVVLTExISzgxT0lkNUkweUZPbkRXaGJfMW55eE1kTXh3UV9UVGdncmNMYnhhalcwX05IbVYxZjh6QURxazNyRzFQbE56UQ",
+    "published_at": "2026-11-24T23:12:20Z",
+    "raw_snippet": "Goldman Sachs",
+    "topics": [
+      "AI与科技",
+      "能源与大宗"
+    ],
+    "summary_zh": "高盛 Goldman Sachs聚焦「AI与科技、能源与大宗」，倾向中性跟踪观察。原文摘要：Goldman Sachs",
+    "key_points": [
+      "机构与主题：高盛 Goldman Sachs · AI与科技、能源与大宗",
+      "核心立场：中性跟踪观察",
+      "原文核心线索：Goldman Sachs"
+    ],
+    "metrics_cited": [],
+    "stance": "neutral",
+    "is_ai_summarized": false
+  },
+  {
+    "id": "d20c7b60819eb35c",
+    "camp": "china_official",
+    "source_id": "cctv_economy_jsonp",
+    "source_name": "央视网经济频道",
+    "short_name": "央视经济",
+    "title": "越南龙虾，新鲜直达！又一条进口通道开通",
+    "title_zh": "越南龙虾，新鲜直达！又一条进口通道开通",
+    "url": "https://jingji.cctv.com/2026/11/24/ARTId6dT7e2UU5tf5VhHXeOi261124.shtml",
+    "published_at": "2026-11-24T22:18:27Z",
+    "raw_snippet": "11月24日，中越边境国家一类口岸——天保口岸进境食用水生动物指定监管场地正式投用，首批越南活波纹龙虾顺利通关，云南新增一条面向越南的东南亚活体水产品陆路进境通道。",
+    "topics": [
+      "宏观与增长"
+    ],
+    "summary_zh": "11月24日，中越边境国家一类口岸——天保口岸进境食用水生动物指定监管场地正式投用，首批越南活波纹龙虾顺利通关，云南新增一条面向越南的东南亚活体水产品陆路进境通道。",
+    "key_points": [
+      "来源口径：央视网经济频道 · 宏观与增长",
+      "信号属性：政策与官方数据口径",
+      "核心要点：11月24日，中越边境国家一类口岸——天保口岸进境食用水生动物指定监管场地正式投用，首批越南活波纹龙虾顺利通关，云南新增一条面向越南的东南亚活体水产品陆路进境通道。"
+    ],
+    "metrics_cited": [],
+    "stance": "policy",
+    "is_ai_summarized": false
+  },
+  {
+    "id": "cfe1646d9ca42b6f",
+    "camp": "china_official",
+    "source_id": "cctv_economy_jsonp",
+    "source_name": "央视网经济频道",
+    "short_name": "央视经济",
+    "title": "市场监管总局：我国牵头制定的人工智能数据质量国际标准被欧盟采纳",
+    "title_zh": "市场监管总局：我国牵头制定的人工智能数据质量国际标准被欧盟采纳",
+    "url": "https://jingji.cctv.com/2026/11/24/ARTIB75e9abCK03qcq2hYXTy261124.shtml",
+    "published_at": "2026-11-24T22:16:28Z",
+    "raw_snippet": "记者在市场监管总局24日举行的新闻发布会上了解到，我国已发布15项人工智能国家标准外文版，并将推动78项国家标准全栈对外转化。",
+    "topics": [
+      "AI与科技",
+      "地缘与贸易"
+    ],
+    "summary_zh": "记者在市场监管总局24日举行的新闻发布会上了解到，我国已发布15项人工智能国家标准外文版，并将推动78项国家标准全栈对外转化。",
+    "key_points": [
+      "来源口径：央视网经济频道 · AI与科技、地缘与贸易",
+      "信号属性：政策与官方数据口径",
+      "核心要点：记者在市场监管总局24日举行的新闻发布会上了解到，我国已发布15项人工智能国家标准外文版，并将推动78项国家标准全栈对外转化。"
+    ],
+    "metrics_cited": [],
+    "stance": "policy",
+    "is_ai_summarized": false
+  },
+  {
+    "id": "bf4a6edfb2d0d680",
+    "camp": "china_official",
+    "source_id": "cctv_economy_jsonp",
+    "source_name": "央视网经济频道",
+    "short_name": "央视经济",
+    "title": "74.8%，内需贡献率怎么看（经济新方位·八大重点任务看落实）",
+    "title_zh": "74.8%，内需贡献率怎么看（经济新方位·八大重点任务看落实）",
+    "url": "https://jingji.cctv.com/2026/11/24/ARTIVT14FI3ksj9TYabflDYM261124.shtml",
+    "published_at": "2026-11-24T17:50:26Z",
+    "raw_snippet": "“坚持内需主导，建设强大国内市场”“坚持创新驱动，加紧培育壮大新动能”“坚持改革攻坚，增强高质量发展动力活力”……去年底召开的中央经济工作会议提出2026年经济工作八大重点任务，为确保“十五五”开好局、起好步制定了科学、清晰的指引。",
+    "topics": [
+      "宏观与增长"
+    ],
+    "summary_zh": "“坚持内需主导，建设强大国内市场”“坚持创新驱动，加紧培育壮大新动能”“坚持改革攻坚，增强高质量发展动力活力”……去年底召开的中央经济工作会议提出2026年经济工作八大重点任务，为确保“十五五”开好局、起好步制定了科学、清晰的指引。 披露关键数据：74.8%。",
+    "key_points": [
+      "来源口径：央视网经济频道 · 宏观与增长",
+      "信号属性：政策与官方数据口径",
+      "核心要点：“坚持内需主导，建设强大国内市场”“坚持创新驱动，加紧培育壮大新动能”“坚持改革攻坚，增强高质量发展动力活力”……去年底召开的中央经济工作会议提出2026年经济工作八大重点任务，为确保“十五五”开好局、起好步制定了科学、清晰的指引。",
+      "文中明确数字：74.8%"
+    ],
+    "metrics_cited": [
+      "74.8%"
+    ],
+    "stance": "policy",
+    "is_ai_summarized": false
+  },
+  {
+    "id": "394a8ac41e7e9a40",
+    "camp": "china_official",
+    "source_id": "cctv_economy_jsonp",
+    "source_name": "央视网经济频道",
+    "short_name": "央视经济",
+    "title": "为何总有人刻意“看空”中国经济？",
+    "title_zh": "为何总有人刻意“看空”中国经济？",
+    "url": "https://jingji.cctv.com/2026/11/24/ARTIGQHv98LgD9DC8Uqm7SjZ261124.shtml",
+    "published_at": "2026-11-24T17:50:14Z",
+    "raw_snippet": "当前，地缘冲突不断、增长脚步放缓，是所有经济体共同面对的考题。中国虽是为数不多维持在较高增长区间的主要经济体之一，但也处于结构调整、新旧动能转换的过渡期，消费、投资、制造业、房地产这些领域普遍承压，大家说说生活中的难处、理性聊聊发展中的短板，本就是再正常不过的事。",
+    "topics": [
+      "宏观与增长"
+    ],
+    "summary_zh": "当前，地缘冲突不断、增长脚步放缓，是所有经济体共同面对的考题。中国虽是为数不多维持在较高增长区间的主要经济体之一，但也处于结构调整、新旧动能转换的过渡期，消费、投资、制造业、房地产这些领域普遍承压，大家说说生活中的难处、理性聊聊发展中的短板，本就是再正常不过的事。",
+    "key_points": [
+      "来源口径：央视网经济频道 · 宏观与增长",
+      "信号属性：中性跟踪观察",
+      "核心要点：当前，地缘冲突不断、增长脚步放缓，是所有经济体共同面对的考题。中国虽是为数不多维持在较高增长区间的主要经济体之一，但也处于结构调整、新旧动能转换的过渡期，消费、投资、制造业、房地产这些领域普遍承压，大家说说生活中的难处、理性聊聊发展中的短板，本就是再正常不过的事。"
+    ],
+    "metrics_cited": [],
+    "stance": "neutral",
+    "is_ai_summarized": false
+  },
+  {
+    "id": "3ba73ccfc48572c0",
+    "camp": "wall_street",
+    "source_id": "goldman_sachs",
+    "source_name": "高盛 Goldman Sachs",
+    "short_name": "高盛",
+    "title": "European Stocks Are Forecast to Rise in 2027 Even as Earnings Growth Slows",
+    "title_zh": "[高盛] European Stocks Are Forecast to Rise in 2027 Even as Earnings Growth Slows",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOa0Rhc3pWX2F4LTZfZnhxV3QwTkN5akY4VEw3LVZESXlQVUZhanRLZlBxV3FySHoyNWlaaGdOb2tiU012RklGbE50UVJVQVN0RnJ3aUN0LU10NnJ2NURiTm5UUkplcmR3ZHpyT2xOdE1NNEJ3enc1XzhQdEhPVFF6aWx4UWFueW9SVndRSjN2MTBRRWx2VExQb0RVUWR4SUZnXzJhS0NGclFsOFlnald5LXlRb1lpWXhGemhsZ2Fn",
+    "published_at": "2026-11-24T14:20:57Z",
+    "raw_snippet": "Goldman Sachs",
+    "topics": [
+      "宏观与增长",
+      "股市与资产配置",
+      "能源与大宗"
+    ],
+    "summary_zh": "高盛 Goldman Sachs聚焦「宏观与增长、股市与资产配置、能源与大宗」，倾向偏积极/关注机会。原文摘要：Goldman Sachs",
+    "key_points": [
+      "机构与主题：高盛 Goldman Sachs · 宏观与增长、股市与资产配置、能源与大宗",
+      "核心立场：偏积极/关注机会",
+      "原文核心线索：Goldman Sachs"
+    ],
+    "metrics_cited": [],
+    "stance": "bullish",
+    "is_ai_summarized": false
+  },
+  {
+    "id": "3eb845cba1b2f1fe",
+    "camp": "wall_street",
+    "source_id": "goldman_sachs",
+    "source_name": "高盛 Goldman Sachs",
+    "short_name": "高盛",
+    "title": "Japanese Stocks Are Projected to Rally Again in the Coming Year",
+    "title_zh": "[高盛] Japanese Stocks Are Projected to Rally Again in the Coming Year",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcjBac3ZmVDN6RUJ6STYwcVRCeTFoUTRneW9Qbi1FdVhkbWpnQVdNUFVlbUVTd1BzNnYxRVYtdXdPcXMxUkdZQ1BWcWNEdmxub3Rpc1VaTVpFVmdaUG9SME1IMkNnZnptcWY3N1dadVVRMC1Pb2h3UVdjX2FYNXJqemNHOHkwMHN2Y2hKYmpXY1dCSWhyR2ZUc29zVXdtMm1hTnpfN0FuRExJMHpNVTdv",
+    "published_at": "2026-11-24T14:20:57Z",
+    "raw_snippet": "Goldman Sachs",
+    "topics": [
+      "股市与资产配置",
+      "能源与大宗"
+    ],
+    "summary_zh": "高盛 Goldman Sachs聚焦「股市与资产配置、能源与大宗」，倾向偏积极/关注机会。原文摘要：Goldman Sachs",
+    "key_points": [
+      "机构与主题：高盛 Goldman Sachs · 股市与资产配置、能源与大宗",
+      "核心立场：偏积极/关注机会",
+      "原文核心线索：Goldman Sachs"
+    ],
+    "metrics_cited": [],
+    "stance": "bullish",
+    "is_ai_summarized": false
+  },
+  {
+    "id": "e2021b3c0a930ed6",
+    "camp": "china_official",
+    "source_id": "china_stats_pboc",
+    "source_name": "国家统计局 / 央行",
+    "short_name": "统计局/央行",
+    "title": "2026年11月中旬流通领域重要生产资料市场价格变动情况",
+    "title_zh": "2026年11月中旬流通领域重要生产资料市场价格变动情况",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB5N0prMUYwdnZERWFkd3l0OHgyWm5aMlNuaUNBVDladWdkRU9zSXFXWEkwOVVwVS1BNnBMRlowZGd2SjRoeThockF1MWRzNkZibEsxaWxCbXRLS3ZqYW8zYkRWUWhPZ1M5eE5PSE1VUQ",
+    "published_at": "2026-11-24T01:30:00Z",
+    "raw_snippet": "国家统计局",
+    "topics": [
+      "宏观与增长",
+      "能源与大宗"
+    ],
+    "summary_zh": "国家统计局",
+    "key_points": [
+      "来源口径：国家统计局 / 央行 · 宏观与增长、能源与大宗",
+      "信号属性：政策与官方数据口径",
+      "核心要点：国家统计局"
+    ],
+    "metrics_cited": [],
+    "stance": "policy",
+    "is_ai_summarized": false
+  },
+  {
+    "id": "7f8f8f4f311dfb66",
+    "camp": "wall_street",
+    "source_id": "goldman_sachs",
+    "source_name": "高盛 Goldman Sachs",
+    "short_name": "高盛",
+    "title": "US Economics Outlook: The End of the Inflation Shocks",
+    "title_zh": "[高盛] US Economics Outlook: The End of the Inflation Shocks",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOblVmX2xFdXc4WVJIaGZnS2RuNGdFZ0xMcVZiaXhtOGRDZUFocDk1Z0VZWUxZdUhYZTliSVpvSVN0T1JGWGQ3TG12REhra0dOQ3oxQjFkZk4wSHMtb0JrWTNiNDAtVEVwWDRMdGh2TTY5aXQ4VTJSNGY3d2VpeFFiVlNKQlRBZHo3N3RIbjRPbXhibmZ5Y2F0U3BxMnE0WDNLdFp3cnhzMUtOMUZ1Zmc",
+    "published_at": "2026-11-23T08:00:00Z",
+    "raw_snippet": "Goldman Sachs",
+    "topics": [
+      "利率与央行",
+      "宏观与增长",
+      "能源与大宗"
+    ],
+    "summary_zh": "高盛 Goldman Sachs聚焦「利率与央行、宏观与增长、能源与大宗」，倾向中性跟踪观察。原文摘要：Goldman Sachs",
+    "key_points": [
+      "机构与主题：高盛 Goldman Sachs · 利率与央行、宏观与增长、能源与大宗",
+      "核心立场：中性跟踪观察",
+      "原文核心线索：Goldman Sachs"
+    ],
+    "metrics_cited": [],
+    "stance": "neutral",
+    "is_ai_summarized": false
+  },
+  {
+    "id": "5290ffacc7d8efa4",
+    "camp": "china_official",
+    "source_id": "china_stats_pboc",
+    "source_name": "国家统计局 / 央行",
+    "short_name": "统计局/央行",
+    "title": "习近平《在纪念孙中山先生诞辰160周年大会上的讲话》单行本出版 - 新华网",
+    "title_zh": "习近平《在纪念孙中山先生诞辰160周年大会上的讲话》单行本出版 - 新华网",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0xTHU0ZlRGQ1l0d1JUc1VpbFhORnNOUzF2ZjR1ZWdITUlRQTBLTU9EUk4xb19yUmpMaGpPU2NvRlN1aFhiVzFmcDZtZFczZ2dRaExZRzQtdDZHdVFaTFFTb2pueks3VlZkR0E",
+    "published_at": "2026-11-23T07:21:21Z",
+    "raw_snippet": "习近平《在纪念孙中山先生诞辰160周年大会上的讲话》单行本出版 新华网",
+    "topics": [
+      "宏观与增长"
+    ],
+    "summary_zh": "习近平《在纪念孙中山先生诞辰160周年大会上的讲话》单行本出版 新华网",
+    "key_points": [
+      "来源口径：国家统计局 / 央行 · 宏观与增长",
+      "信号属性：中性跟踪观察",
+      "核心要点：习近平《在纪念孙中山先生诞辰160周年大会上的讲话》单行本出版 新华网"
+    ],
+    "metrics_cited": [],
+    "stance": "neutral",
+    "is_ai_summarized": false
+  },
+  {
+    "id": "a150c70ae643a2fc",
+    "camp": "wall_street",
+    "source_id": "goldman_sachs",
+    "source_name": "高盛 Goldman Sachs",
+    "short_name": "高盛",
+    "title": "The Outlook for Retail Stocks as Black Friday Approaches",
+    "title_zh": "[高盛] The Outlook for Retail Stocks as Black Friday Approaches",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdFZaLTVKQkRnT1hDejhCbTVSeGRGczRtMVN6TTBFSjlwNGpLUy1tZy1jNC1PbkZUMXVkR2hhakp6OG1PbHV5TWFjX2tGWFp6Vnp6Zk5HVmZCNmxhX1pJUzVfWU1OYnhlbmU3SjJtX05PcDJiYVJrS09HWGQ5bjdvUWpSa09qcVJlRFVxN0xXWUs5eXVFNm1YQWVTNTZ1VlR3WXgzZkdwTm9qUQ",
+    "published_at": "2026-11-21T04:32:09Z",
+    "raw_snippet": "Goldman Sachs",
+    "topics": [
+      "宏观与增长",
+      "股市与资产配置",
+      "能源与大宗"
+    ],
+    "summary_zh": "高盛 Goldman Sachs聚焦「宏观与增长、股市与资产配置、能源与大宗」，倾向中性跟踪观察。原文摘要：Goldman Sachs",
+    "key_points": [
+      "机构与主题：高盛 Goldman Sachs · 宏观与增长、股市与资产配置、能源与大宗",
+      "核心立场：中性跟踪观察",
+      "原文核心线索：Goldman Sachs"
+    ],
+    "metrics_cited": [],
+    "stance": "neutral",
+    "is_ai_summarized": false
+  },
+  {
+    "id": "cd118dc3fd0bb86e",
+    "camp": "wall_street",
+    "source_id": "jp_morgan",
+    "source_name": "摩根大通 J.P. Morgan",
+    "short_name": "摩根大通",
+    "title": "What El Niño Means for Markets, Businesses and Investors",
+    "title_zh": "[摩根大通] What El Niño Means for Markets, Businesses and Investors",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOV1JpRlE1ZE9peU5CSzVmMHhkNlhDR0JuN2hnWUhXeDNjdDVBZUhLYlFwYXVwMGstQnNQX3NwR1N6XzFNcmJNLXMwYjl1OWEyWDA3eW9sU2VwU25TWFdnb3JaaHdyMS1DZGhubkNyRzVNZkdjbVpHTE9IbHNCdFdRSTZrWQ",
+    "published_at": "2026-11-20T16:04:12Z",
+    "raw_snippet": "J.P. Morgan",
+    "topics": [
+      "股市与资产配置",
+      "能源与大宗"
+    ],
+    "summary_zh": "摩根大通 J.P. Morgan聚焦「股市与资产配置、能源与大宗」，倾向中性跟踪观察。原文摘要：J.P. Morgan",
+    "key_points": [
+      "机构与主题：摩根大通 J.P. Morgan · 股市与资产配置、能源与大宗",
+      "核心立场：中性跟踪观察",
+      "原文核心线索：J.P. Morgan"
+    ],
+    "metrics_cited": [],
+    "stance": "neutral",
+    "is_ai_summarized": false
+  },
+  {
+    "id": "575f43898d1c5f98",
+    "camp": "wall_street",
+    "source_id": "goldman_sachs",
+    "source_name": "高盛 Goldman Sachs",
+    "short_name": "高盛",
+    "title": "US Stocks Are Predicted to Extend Their Historic Rally as Gains Moderate",
+    "title_zh": "[高盛] US Stocks Are Predicted to Extend Their Historic Rally as Gains Moderate",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQOXJSam1KZ1d3Z2dsQlhYa19WRE9PWURGWEg4TDhsUXc4dmRmYzRPUTd1ZXZ6ZFA4dWVpMWxqSnBIOGZuRjVmOGY0VVk5a0xjVkgyVkRwWUtxbkdLRWhMTksxNW40VUp5aHdmNVlDN0hUWEFrQnJrRXZNSHVLazAzQTlmT0JqTmIzTndlNXhUYXJSSzFKZHZKQUFtU1FsNDBqYWZqMzQzVHEwUTNuOWc",
+    "published_at": "2026-11-19T08:00:00Z",
+    "raw_snippet": "Goldman Sachs",
+    "topics": [
+      "利率与央行",
+      "股市与资产配置",
+      "能源与大宗"
+    ],
+    "summary_zh": "高盛 Goldman Sachs聚焦「利率与央行、股市与资产配置、能源与大宗」，倾向偏积极/关注机会。原文摘要：Goldman Sachs",
+    "key_points": [
+      "机构与主题：高盛 Goldman Sachs · 利率与央行、股市与资产配置、能源与大宗",
+      "核心立场：偏积极/关注机会",
+      "原文核心线索：Goldman Sachs"
+    ],
+    "metrics_cited": [],
+    "stance": "bullish",
+    "is_ai_summarized": false
+  },
+  {
+    "id": "70182180f4a1b14d",
+    "camp": "wall_street",
+    "source_id": "jp_morgan",
+    "source_name": "摩根大通 J.P. Morgan",
+    "short_name": "摩根大通",
+    "title": "Providing for your loved ones during your lifetime",
+    "title_zh": "[摩根大通] Providing for your loved ones during your lifetime",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNWGVkQVBxV1hPV1RFc3QtVms0eERqSVBoajBLODFaZjNyUWJDWS1jRm9mcjk2dk5YLWFEbzdsdjZWclcycnRQc3pkUE1VZWItNGZSOTZNZ3ZxOWxGQmdlOTRfaXdneTdRMzBQZjlCMm5zbEZCLXVnaWpiWDY4ZEpKYTdmSWstak56LXB0V3VqVHFZTWkzd01XRWJ2SzZrWnZZSWZxSEwwUm8zWGJqUVhWSVIxM1FJRWZIOE5z",
+    "published_at": "2026-11-19T08:00:00Z",
+    "raw_snippet": "J.P. Morgan",
+    "topics": [
+      "宏观与增长"
+    ],
+    "summary_zh": "摩根大通 J.P. Morgan聚焦「宏观与增长」，倾向中性跟踪观察。原文摘要：J.P. Morgan",
+    "key_points": [
+      "机构与主题：摩根大通 J.P. Morgan · 宏观与增长",
+      "核心立场：中性跟踪观察",
+      "原文核心线索：J.P. Morgan"
+    ],
+    "metrics_cited": [],
+    "stance": "neutral",
+    "is_ai_summarized": false
+  },
+  {
+    "id": "825ec69b6c841c0d",
+    "camp": "wall_street",
+    "source_id": "goldman_sachs",
+    "source_name": "高盛 Goldman Sachs",
+    "short_name": "高盛",
+    "title": "Oil Is Estimated to Ease in 2027 as Suppliers Adapt to Hormuz Disruption",
+    "title_zh": "[高盛] Oil Is Estimated to Ease in 2027 as Suppliers Adapt to Hormuz Disruption",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQemVlWXFYSER3TzkzTUttVzhFRlppS3VNeDkzNUh6ZzFZQ1NIVjNMREFjLXhnS1h5Vmw0R0R3UFFVa0NTNnl3ZjFyaHZtOVFuV1lOSmotdW5wX3JhUDItVW9QRFRkUmVvTGRXOWEyQjFQQmVrbUNQcFhXbUZ1YVhKTzhSNFB2Qk5GckZ6eUFBSGtVa3RWbVRDcE5LVDVqaW9ZOVQxUExCNVhzMHVWMWVWamwtekNRWHJKTkpN",
+    "published_at": "2026-11-18T08:00:00Z",
+    "raw_snippet": "Goldman Sachs",
+    "topics": [
+      "能源与大宗"
+    ],
+    "summary_zh": "高盛 Goldman Sachs聚焦「能源与大宗」，倾向中性跟踪观察。原文摘要：Goldman Sachs",
+    "key_points": [
+      "机构与主题：高盛 Goldman Sachs · 能源与大宗",
+      "核心立场：中性跟踪观察",
+      "原文核心线索：Goldman Sachs"
+    ],
+    "metrics_cited": [],
+    "stance": "neutral",
+    "is_ai_summarized": false
+  },
+  {
+    "id": "6ffb98b0cedeb0f2",
+    "camp": "wall_street",
+    "source_id": "goldman_sachs",
+    "source_name": "高盛 Goldman Sachs",
+    "short_name": "高盛",
+    "title": "Why the US Economy Is Forecast to Grow Faster than Consensus Estimates",
+    "title_zh": "[高盛] Why the US Economy Is Forecast to Grow Faster than Consensus Estimates",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOb0FWNnM5TmY5MkM3VTlHd3lCVnZXRTZVZGVnZmN0WEdELVZyNGVlMmhqQWtIMS10b0dFNEhGa2w2Q3JYcEtXSWtjZkZ0OWNPWHM3Qy1VdUtGb2xRY09MWnUyLUIyaEpVRmlIUmdndFg2cC1QcC02VFVmYjhxN0hSeTZzcDB5UkJkWmlRVkpTS01DeXFPblVfT28waWVOczdOOTlIYl9tNTNsbzBhZHVzSmtXZUIxWHpp",
+    "published_at": "2026-11-17T08:00:00Z",
+    "raw_snippet": "Goldman Sachs",
+    "topics": [
+      "宏观与增长",
+      "能源与大宗"
+    ],
+    "summary_zh": "高盛 Goldman Sachs聚焦「宏观与增长、能源与大宗」，倾向中性跟踪观察。原文摘要：Goldman Sachs",
+    "key_points": [
+      "机构与主题：高盛 Goldman Sachs · 宏观与增长、能源与大宗",
+      "核心立场：中性跟踪观察",
+      "原文核心线索：Goldman Sachs"
+    ],
+    "metrics_cited": [],
+    "stance": "neutral",
+    "is_ai_summarized": false
+  },
+  {
+    "id": "8977cad3b01f45d4",
+    "camp": "wall_street",
+    "source_id": "goldman_sachs",
+    "source_name": "高盛 Goldman Sachs",
+    "short_name": "高盛",
+    "title": "Global Markets Outlook: Growing Pains",
+    "title_zh": "[高盛] Global Markets Outlook: Growing Pains",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNS00zdFlwaERUMWFCWHRfRjFmdzRnT3V3TThiMGhpMWNDbDIta1pIUmVleHhPVU92dm8zREhVU1lNLVd0NUJ5QzNiTEJjakxVcS0tTDhGb0R1d1JQVlQ1c3hjc2VrUnhPajcxVEl2YmE1blNPQUFncDkxSEpLREMycllUSDNscUxLQi1oSGRqWVRRMXpHSTZaX1dZZUpZUQ",
+    "published_at": "2026-11-16T08:00:00Z",
+    "raw_snippet": "Goldman Sachs",
+    "topics": [
+      "宏观与增长",
+      "股市与资产配置",
+      "能源与大宗"
+    ],
+    "summary_zh": "高盛 Goldman Sachs聚焦「宏观与增长、股市与资产配置、能源与大宗」，倾向偏谨慎/提示风险。原文摘要：Goldman Sachs",
+    "key_points": [
+      "机构与主题：高盛 Goldman Sachs · 宏观与增长、股市与资产配置、能源与大宗",
+      "核心立场：偏谨慎/提示风险",
+      "原文核心线索：Goldman Sachs"
+    ],
+    "metrics_cited": [],
+    "stance": "cautious",
+    "is_ai_summarized": false
+  },
+  {
+    "id": "69e3775d2e807e38",
+    "camp": "wall_street",
+    "source_id": "goldman_sachs",
+    "source_name": "高盛 Goldman Sachs",
+    "short_name": "高盛",
+    "title": "Global Stocks Are Expected to Rally in 2027 Even as Earnings Growth Slows",
+    "title_zh": "[高盛] Global Stocks Are Expected to Rally in 2027 Even as Earnings Growth Slows",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVncwVWdFNkk4NnRjbENhTDQwWDlIMklGS19CWVNmM3RwbC11M2l4amROS3IyVG1SbXJUQWZwbWp4OWZjVjh5TWlaaWFaUG9tQWRuZVZPUHZDcU5CaVRHMzhLUS1RYjdkNTdkVml2a2xOandyT25fTTVUZHJhWjVGWkw0djNPMlpicE4xaUp6N3dsN3ZJVHNZNHl0bFZSR1NLU1N2WlU4WlZFWExhZ3JxWg",
+    "published_at": "2026-11-16T08:00:00Z",
+    "raw_snippet": "Goldman Sachs",
+    "topics": [
+      "宏观与增长",
+      "股市与资产配置",
+      "能源与大宗"
+    ],
+    "summary_zh": "高盛 Goldman Sachs聚焦「宏观与增长、股市与资产配置、能源与大宗」，倾向偏积极/关注机会。原文摘要：Goldman Sachs",
+    "key_points": [
+      "机构与主题：高盛 Goldman Sachs · 宏观与增长、股市与资产配置、能源与大宗",
+      "核心立场：偏积极/关注机会",
+      "原文核心线索：Goldman Sachs"
+    ],
+    "metrics_cited": [],
+    "stance": "bullish",
+    "is_ai_summarized": false
+  },
+  {
+    "id": "60e1ef9d88c16146",
+    "camp": "china_official",
+    "source_id": "china_stats_pboc",
+    "source_name": "国家统计局 / 央行",
+    "short_name": "统计局/央行",
+    "title": "10月份国民经济运行总体平稳、向新向优",
+    "title_zh": "10月份国民经济运行总体平稳、向新向优",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9xMHZRbEdwdUE2cVRIT3FfU0pBcVV4OFo3QkNKRXMyaVluTEc0d1MxUi00eXlXaVR3bGU0OW9xSzJHcDNPeTZiQnRPOVRrckRuZWlLRG1hdFJSNUgzTUFMNmVqak45eUVYRnhVOEFvYw",
+    "published_at": "2026-11-16T08:00:00Z",
+    "raw_snippet": "国家统计局",
+    "topics": [
+      "宏观与增长"
+    ],
+    "summary_zh": "国家统计局",
+    "key_points": [
+      "来源口径：国家统计局 / 央行 · 宏观与增长",
+      "信号属性：政策与官方数据口径",
+      "核心要点：国家统计局"
+    ],
+    "metrics_cited": [],
+    "stance": "policy",
+    "is_ai_summarized": false
+  },
+  {
+    "id": "65abc6cee197c5ec",
+    "camp": "china_official",
+    "source_id": "china_stats_pboc",
+    "source_name": "国家统计局 / 央行",
+    "short_name": "统计局/央行",
+    "title": "2026年10月份规模以上工业增加值增长4.8%",
+    "title_zh": "2026年10月份规模以上工业增加值增长4.8%",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE41VEpNWThyaVRldFZlNUdpOXlUVGFPYjRXWjRfWDIzZHVJR0h6TmU5NU83T2cwZVB5UTFkYnhlM1JVdVpJWkwyOEk4QkhVNWttTGpqVDQwUWlJcE9odVR6UG5jSDc3dFNCUjNzZ2E0UWNNLVk",
+    "published_at": "2026-11-16T08:00:00Z",
+    "raw_snippet": "国家统计局",
+    "topics": [
+      "宏观与增长"
+    ],
+    "summary_zh": "国家统计局 披露关键数据：4.8%。",
+    "key_points": [
+      "来源口径：国家统计局 / 央行 · 宏观与增长",
+      "信号属性：政策与官方数据口径",
+      "核心要点：国家统计局",
+      "文中明确数字：4.8%"
+    ],
+    "metrics_cited": [
+      "4.8%"
+    ],
+    "stance": "policy",
+    "is_ai_summarized": false
+  },
+  {
+    "id": "e59d0ad9f4eba67a",
+    "camp": "china_official",
+    "source_id": "china_stats_pboc",
+    "source_name": "国家统计局 / 央行",
+    "short_name": "统计局/央行",
+    "title": "2026年1—10月份社会消费品零售总额增长1.0%",
+    "title_zh": "2026年1—10月份社会消费品零售总额增长1.0%",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBkQXV0YUxiVHlvczU4VURSVnNWcERfdzhPUFdqT0NFdG9sRERhYjRySUJqOE9UNWFmRkZ4S0ItWnhnNmtXLVJWN0hyc2lIc0xJVWMtMEVBaU9JbEpnTmp5Zy14a0V0ZE5TaE5wSXRleElsNGkz",
+    "published_at": "2026-11-16T08:00:00Z",
+    "raw_snippet": "国家统计局",
+    "topics": [
+      "宏观与增长"
+    ],
+    "summary_zh": "国家统计局 披露关键数据：1.0%。",
+    "key_points": [
+      "来源口径：国家统计局 / 央行 · 宏观与增长",
+      "信号属性：政策与官方数据口径",
+      "核心要点：国家统计局",
+      "文中明确数字：1.0%"
+    ],
+    "metrics_cited": [
+      "1.0%"
+    ],
+    "stance": "policy",
+    "is_ai_summarized": false
+  },
+  {
+    "id": "733f15bfc84aff31",
+    "camp": "china_official",
+    "source_id": "china_stats_pboc",
+    "source_name": "国家统计局 / 央行",
+    "short_name": "统计局/央行",
+    "title": "国家统计局新闻发言人就2026年10月份国民经济运行情况答记者问",
+    "title_zh": "国家统计局新闻发言人就2026年10月份国民经济运行情况答记者问",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8yMHgwX2p3SUVCVzAtUDkwZ2FQaGhQejVzN3o1N3JyWEZpUUluT0s2cEV5VVhZalgxTVNHV2hLRDlta0ZDOG1LbzFHS1Z4cnZCbktzcmVuMmktSzA5UXFjRURRenh2OFBESkdXWXpLZw",
+    "published_at": "2026-11-16T08:00:00Z",
+    "raw_snippet": "国家统计局",
+    "topics": [
+      "宏观与增长"
+    ],
+    "summary_zh": "国家统计局",
+    "key_points": [
+      "来源口径：国家统计局 / 央行 · 宏观与增长",
+      "信号属性：政策与官方数据口径",
+      "核心要点：国家统计局"
+    ],
+    "metrics_cited": [],
+    "stance": "policy",
+    "is_ai_summarized": false
+  },
+  {
+    "id": "8afe760791136746",
+    "camp": "wall_street",
+    "source_id": "bridgewater",
+    "source_name": "桥水 Bridgewater",
+    "short_name": "桥水",
+    "title": "Current Efforts Aren’t Enough to Slow the AI Cyber Virus - Bridgewater Associates",
+    "title_zh": "[桥水] Current Efforts Aren’t Enough to Slow the AI Cyber Virus - Bridgewater Associates",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQc2JrdDU3OEZTaDZQZmd0NEdQUlpCTWNZRGQ0RUdNTlVFbHZzUXREVWZ2b0k5WUI5bnN1dU1JT3RnWW1VTEU0eHdBNlFyckRUNDRKQjNKUDJMWHJzNnVha20zU1VUUU1iZkJyZHFwWHBrYVhxTGtfd1Qyc293VnNXVVEyMFRybURvUjN1TGZaTDNQVGN1X196SkgyUC1uSVA2RmdsN3ZYTDU",
+    "published_at": "2026-11-13T08:00:00Z",
+    "raw_snippet": "Current Efforts Aren’t Enough to Slow the AI Cyber Virus Bridgewater Associates",
+    "topics": [
+      "AI与科技"
+    ],
+    "summary_zh": "桥水 Bridgewater聚焦「AI与科技」，倾向中性跟踪观察。原文摘要：Current Efforts Aren’t Enough to Slow the AI Cyber Virus Bridgewater Associates",
+    "key_points": [
+      "机构与主题：桥水 Bridgewater · AI与科技",
+      "核心立场：中性跟踪观察",
+      "原文核心线索：Current Efforts Aren’t Enough to Slow the AI Cyber Virus Bridgewater Associates"
+    ],
+    "metrics_cited": [],
+    "stance": "neutral",
+    "is_ai_summarized": false
+  },
+  {
+    "id": "bb4b4f8c90a2ea4a",
+    "camp": "wall_street",
+    "source_id": "goldman_sachs",
+    "source_name": "高盛 Goldman Sachs",
+    "short_name": "高盛",
+    "title": "The Global Economy Is Forecast to Grow 2.8% in 2027 as Oil Prices Decline",
+    "title_zh": "[高盛] The Global Economy Is Forecast to Grow 2.8% in 2027 as Oil Prices Decline",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNaVN6c05ZMXB0aDFpXzBnazNkc29iejZSdmY4ZGxDYUx1bUFjUlNPVm1sRkljdUlDZnBkUnJVbFVPZU1JMkhid2xRWk1HWXlyV3ZVejBnSm1KeUJyNUgtemRvRnJuUlpDdTlxWXdXNm1QZXFKMExlNVZDOXA1VlotTGNROV82OFE4ODU5aDlZNDhSSmc4YkxGRDhZRXZlWVNGWllDQU1DMUxlc1kwR0xtQzAzMS1OLUZvRm45SHZoQ0FMbmxTVFZ0R3JKVTVQQQ",
+    "published_at": "2026-11-13T08:00:00Z",
+    "raw_snippet": "Goldman Sachs",
+    "topics": [
+      "宏观与增长",
+      "能源与大宗"
+    ],
+    "summary_zh": "高盛 Goldman Sachs聚焦「宏观与增长、能源与大宗」，倾向中性跟踪观察。原文摘要：Goldman Sachs 文中提及数据：2.8%。",
+    "key_points": [
+      "机构与主题：高盛 Goldman Sachs · 宏观与增长、能源与大宗",
+      "核心立场：中性跟踪观察",
+      "原文核心线索：Goldman Sachs",
+      "文中明确数字：2.8%"
+    ],
+    "metrics_cited": [
+      "2.8%"
+    ],
+    "stance": "neutral",
+    "is_ai_summarized": false
+  },
+  {
+    "id": "c87dd66bdfb12f58",
+    "camp": "wall_street",
+    "source_id": "jp_morgan",
+    "source_name": "摩根大通 J.P. Morgan",
+    "short_name": "摩根大通",
+    "title": "AI Startup Wayve is Charting a New Road",
+    "title_zh": "[摩根大通] AI Startup Wayve is Charting a New Road",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0ya29aQXBDRTd1VWFUMHlSdVNwWmRyQW0zZkExNHdvMVNHUHBkcmVaNm5fNWMwU1VQbDU3YXNkQ3lOYzVVb3VZcmpYVjRUWTNBZ2hTeHFTX0pmUC1sZHUyVURLMmZ2dFJQMXh6U2ZnMTNNdFN1",
+    "published_at": "2026-11-12T08:00:00Z",
+    "raw_snippet": "J.P. Morgan",
+    "topics": [
+      "AI与科技"
+    ],
+    "summary_zh": "摩根大通 J.P. Morgan聚焦「AI与科技」，倾向中性跟踪观察。原文摘要：J.P. Morgan",
+    "key_points": [
+      "机构与主题：摩根大通 J.P. Morgan · AI与科技",
+      "核心立场：中性跟踪观察",
+      "原文核心线索：J.P. Morgan"
+    ],
+    "metrics_cited": [],
+    "stance": "neutral",
+    "is_ai_summarized": false
+  },
+  {
+    "id": "d86fe2b00a83ec21",
+    "camp": "china_official",
+    "source_id": "china_stats_pboc",
+    "source_name": "国家统计局 / 央行",
+    "short_name": "统计局/央行",
+    "title": "2026年10月份居民消费价格同比上涨0.7%",
+    "title_zh": "2026年10月份居民消费价格同比上涨0.7%",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5jeGxtMzlRTkVwLTN6N2tzX0hqX0E5ZDJDcFhqRTFGMmNKVTJxc3N6MWlURlc1eTRJSlg4Rjh4Z2wxNTJuaG8tOXdKX2R6VW5EQWtSWF9tai02bG94LUpHUV9YWnJ1dUFjSFF1ZTFxWQ",
+    "published_at": "2026-11-09T08:00:00Z",
+    "raw_snippet": "国家统计局",
+    "topics": [
+      "宏观与增长"
+    ],
+    "summary_zh": "国家统计局 披露关键数据：0.7%。",
+    "key_points": [
+      "来源口径：国家统计局 / 央行 · 宏观与增长",
+      "信号属性：政策与官方数据口径",
+      "核心要点：国家统计局",
+      "文中明确数字：0.7%"
+    ],
+    "metrics_cited": [
+      "0.7%"
+    ],
+    "stance": "policy",
+    "is_ai_summarized": false
+  },
+  {
+    "id": "60cec2ec36f39c23",
+    "camp": "china_official",
+    "source_id": "china_stats_pboc",
+    "source_name": "国家统计局 / 央行",
+    "short_name": "统计局/央行",
+    "title": "国家统计局城市司首席统计师董莉娟解读2026年10月份CPI和PPI数据",
+    "title_zh": "国家统计局城市司首席统计师董莉娟解读2026年10月份CPI和PPI数据",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE45MnlDZTJBblJqUHF2VEt3YjI2WFEwaGM4THBaZGhtR1hTcE9xYXp6SVZEQ1BjeElZVllEenNiYnpZTWF1a1FCZFAyQVB2R2tHbDQ1UlZjTUVzUG01TTVLV3JQVHBhblFkS0M0ckJpUQ",
+    "published_at": "2026-11-09T08:00:00Z",
+    "raw_snippet": "国家统计局",
+    "topics": [
+      "宏观与增长"
+    ],
+    "summary_zh": "国家统计局",
+    "key_points": [
+      "来源口径：国家统计局 / 央行 · 宏观与增长",
+      "信号属性：政策与官方数据口径",
+      "核心要点：国家统计局"
+    ],
+    "metrics_cited": [],
+    "stance": "policy",
+    "is_ai_summarized": false
+  },
+  {
+    "id": "3fabd45d656c3a36",
+    "camp": "china_official",
+    "source_id": "china_stats_pboc",
+    "source_name": "国家统计局 / 央行",
+    "short_name": "统计局/央行",
+    "title": "2026年10月份工业生产者出厂价格同比上涨5.7% 环比上涨0.7%",
+    "title_zh": "2026年10月份工业生产者出厂价格同比上涨5.7% 环比上涨0.7%",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ES0hvLWt1RGlJMy1sTlBiaTlXOVhRU0oxSXhqY3VtcXoxdnFCa0xfQ2xnR2pyUDJxREtDSE9rQ3Jsa1VmYUVNZjNLck96NENZM0dMV0ROWV91cGF6TFd5UV9SSmhRZGlfYklfZWFSZw",
+    "published_at": "2026-11-09T08:00:00Z",
+    "raw_snippet": "国家统计局",
+    "topics": [
+      "宏观与增长"
+    ],
+    "summary_zh": "国家统计局 披露关键数据：5.7%, 0.7%。",
+    "key_points": [
+      "来源口径：国家统计局 / 央行 · 宏观与增长",
+      "信号属性：政策与官方数据口径",
+      "核心要点：国家统计局",
+      "文中明确数字：5.7%, 0.7%"
+    ],
+    "metrics_cited": [
+      "5.7%",
+      "0.7%"
+    ],
+    "stance": "policy",
+    "is_ai_summarized": false
+  },
+  {
+    "id": "70cfb7944239996b",
+    "camp": "wall_street",
+    "source_id": "goldman_sachs",
+    "source_name": "高盛 Goldman Sachs",
+    "short_name": "高盛",
+    "title": "Goldman Sachs Chief Economist Jan Hatzius Joins CNBC to Discuss the US Jobs Report and the Economic Outlook",
+    "title_zh": "[高盛] Goldman Sachs Chief Economist Jan Hatzius Joins CNBC to Discuss the US Jobs Report and the Economic Outlook",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZHBVek5qZExqR2h5OGo4dmJIYUJaMGNEdkp1SUIwQWlxZXFTWjZmU003SlY4Ri1PZ1p3empOOWtFeVAyZEhNZ0hVdng2ZENzSXFUZG52ZUVJUlZ3MzBxN21EU0kwNndKRWhoWE5zdl9sdmtXMWtVVUt4aHB6eXRDR0VkRWhMZ3ZJQ2cxNjUwTlJvWG94VmtsaVpJN3Jwdw",
+    "published_at": "2026-11-06T08:00:00Z",
+    "raw_snippet": "Goldman Sachs",
+    "topics": [
+      "宏观与增长",
+      "能源与大宗"
+    ],
+    "summary_zh": "高盛 Goldman Sachs聚焦「宏观与增长、能源与大宗」，倾向中性跟踪观察。原文摘要：Goldman Sachs",
+    "key_points": [
+      "机构与主题：高盛 Goldman Sachs · 宏观与增长、能源与大宗",
+      "核心立场：中性跟踪观察",
+      "原文核心线索：Goldman Sachs"
+    ],
+    "metrics_cited": [],
+    "stance": "neutral",
+    "is_ai_summarized": false
+  },
+  {
+    "id": "cf1bef09ec714cbc",
+    "camp": "wall_street",
+    "source_id": "goldman_sachs",
+    "source_name": "高盛 Goldman Sachs",
+    "short_name": "高盛",
+    "title": "The US Midterms: Reshaping the Stock Market",
+    "title_zh": "[高盛] The US Midterms: Reshaping the Stock Market",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOX1Y3QmNOQnRfM09pdmIzZVJBb281bnMteFp6My1YRHFhcjVPbWdoSGljTkNyRDU2NXBybzBndUlrVFJKSkJHRkhfdzRDNjJzb1NlWUJxS1pDT1JvdUk1akZhS1ZUVksxQ2NtUE94bi02WnA0UVpfNDJOOHpEdWlScnZiUUpFVXRaNnE5V2FjelhPbGhkS2Vz",
+    "published_at": "2026-11-06T08:00:00Z",
+    "raw_snippet": "Goldman Sachs",
+    "topics": [
+      "股市与资产配置",
+      "能源与大宗",
+      "地缘与贸易"
+    ],
+    "summary_zh": "高盛 Goldman Sachs聚焦「股市与资产配置、能源与大宗、地缘与贸易」，倾向政策与官方数据口径。原文摘要：Goldman Sachs",
+    "key_points": [
+      "机构与主题：高盛 Goldman Sachs · 股市与资产配置、能源与大宗、地缘与贸易",
+      "核心立场：政策与官方数据口径",
+      "原文核心线索：Goldman Sachs"
+    ],
+    "metrics_cited": [],
+    "stance": "policy",
+    "is_ai_summarized": false
+  },
+  {
+    "id": "14b2a770b1cb46ef",
+    "camp": "wall_street",
+    "source_id": "goldman_sachs",
+    "source_name": "高盛 Goldman Sachs",
+    "short_name": "高盛",
+    "title": "Global Music Revenues Are Forecast to Rise as Subscriber Growth Beats Expectations",
+    "title_zh": "[高盛] Global Music Revenues Are Forecast to Rise as Subscriber Growth Beats Expectations",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbVp0akloVG4yZWdNUzRFc0dPYVpJTjNlYU1qc1lPSEowNVNWTmlVUGdzY1poV19lM1lJaENnNHU3NEFab0pWUlVINW1vRUFZTElKOXFMcjZ3RTZVREpBNldZUVgzQ1RfWXZIT3RKYWtIQ2ZzV0ZCWXV6bnl6Nnc3RF9YOXJyYnF6d0c0MDRUSlZmcktSOVJoLUpabjJ3Q1V2cXpkNUpVVlMzOG1GR1hzU3lDdjNGUlZoWjlpSGtZdVNDdVA4N24yTw",
+    "published_at": "2026-11-05T08:00:00Z",
+    "raw_snippet": "Goldman Sachs",
+    "topics": [
+      "宏观与增长",
+      "能源与大宗"
+    ],
+    "summary_zh": "高盛 Goldman Sachs聚焦「宏观与增长、能源与大宗」，倾向偏积极/关注机会。原文摘要：Goldman Sachs",
+    "key_points": [
+      "机构与主题：高盛 Goldman Sachs · 宏观与增长、能源与大宗",
+      "核心立场：偏积极/关注机会",
+      "原文核心线索：Goldman Sachs"
+    ],
+    "metrics_cited": [],
+    "stance": "bullish",
+    "is_ai_summarized": false
+  },
+  {
+    "id": "af55d53b6e85ce38",
+    "camp": "wall_street",
+    "source_id": "blackrock_bii",
+    "source_name": "贝莱德智库 BlackRock BII",
+    "short_name": "贝莱德",
+    "title": "U.S. midterms: what they mean for investors",
+    "title_zh": "[贝莱德] U.S. midterms: what they mean for investors",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUjZjczV3RnVxVWdZT0UwejlkMUkwLWxRUWFrTkRFZHFycG5YNTItMlo5dVZDR1VMNk9aV1E2dU9VTjdreUlmQUlxNFo3VVhMVGN2Rmp2QVJsRHFPOU5vRUpRS3o5cVVocmdtUEJwZEl0QjJvS3ZnRXc5REVSbm1DS0xGU0liN3R3Qmk2NXRzWmxKa3pXQ0ZsMnNMMnZqYTZrQXRR",
+    "published_at": "2026-11-04T08:00:00Z",
+    "raw_snippet": "BlackRock",
+    "topics": [
+      "地缘与贸易"
+    ],
+    "summary_zh": "贝莱德智库 BlackRock BII聚焦「地缘与贸易」，倾向政策与官方数据口径。原文摘要：BlackRock",
+    "key_points": [
+      "机构与主题：贝莱德智库 BlackRock BII · 地缘与贸易",
+      "核心立场：政策与官方数据口径",
+      "原文核心线索：BlackRock"
+    ],
+    "metrics_cited": [],
+    "stance": "policy",
+    "is_ai_summarized": false
+  },
+  {
+    "id": "3141cd833d14f121",
+    "camp": "china_official",
+    "source_id": "china_stats_pboc",
+    "source_name": "国家统计局 / 央行",
+    "short_name": "统计局/央行",
+    "title": "国家统计局服务业调查中心首席统计师霍丽慧解读2026年10月中国采购经理指数",
+    "title_zh": "国家统计局服务业调查中心首席统计师霍丽慧解读2026年10月中国采购经理指数",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9iZnFFdFZDRXQxY1V5QXM1SGZzamhBVUtMclpVNWJmLU1FbEZpVFctS1hFanNqNzJsb05tbzNoM3JlSkxtNXYyQjFEbGw2dzJ1NjRSU1dWZXd0UUh0RDh1aW1rdXptYk9UbjNKelJuVl9EWXM",
+    "published_at": "2026-10-31T07:00:00Z",
+    "raw_snippet": "国家统计局",
+    "topics": [
+      "宏观与增长"
+    ],
+    "summary_zh": "国家统计局",
+    "key_points": [
+      "来源口径：国家统计局 / 央行 · 宏观与增长",
+      "信号属性：政策与官方数据口径",
+      "核心要点：国家统计局"
+    ],
+    "metrics_cited": [],
+    "stance": "policy",
+    "is_ai_summarized": false
+  },
+  {
+    "id": "91e0c19b744e5c93",
+    "camp": "china_official",
+    "source_id": "china_stats_pboc",
+    "source_name": "国家统计局 / 央行",
+    "short_name": "统计局/央行",
+    "title": "2026年10月中国采购经理指数运行情况",
+    "title_zh": "2026年10月中国采购经理指数运行情况",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE56dVdDZ2ZuOTFqTkhaMkNiY1hPb3MtbklYYzh6a190a2lCcDMxN0haemNqTC1sTnN4TzFGWEhpdW1GeWpadjU2ZnJTbUtIMklIQldMLWs4dThvRkZycHROVTNUZlRMOHFXdVBIZm5TWQ",
+    "published_at": "2026-10-31T07:00:00Z",
+    "raw_snippet": "国家统计局",
+    "topics": [
+      "宏观与增长"
+    ],
+    "summary_zh": "国家统计局",
+    "key_points": [
+      "来源口径：国家统计局 / 央行 · 宏观与增长",
+      "信号属性：政策与官方数据口径",
+      "核心要点：国家统计局"
+    ],
+    "metrics_cited": [],
+    "stance": "policy",
+    "is_ai_summarized": false
+  },
+  {
+    "id": "9c424b314a72764f",
+    "camp": "china_official",
+    "source_id": "china_stats_pboc",
+    "source_name": "国家统计局 / 央行",
+    "short_name": "统计局/央行",
+    "title": "社会事业全面发展 民生福祉取得新进步——2025年社会民生统计报告",
+    "title_zh": "社会事业全面发展 民生福祉取得新进步——2025年社会民生统计报告",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA2Zjdxb19GSWViMVQ0UlFlZW51S0pRaFRTRVdMWDNqcTlSNV91ajRFWFVGR3Yxdy1NUEp6ZEtXbGxPLWJBZ0tISXduMmJhQUlBZmVhbTJRd2N6M0pRMnpmVXdhZXdVbnpMV3lkNlZBVQ",
+    "published_at": "2026-10-30T07:00:00Z",
+    "raw_snippet": "国家统计局",
+    "topics": [
+      "宏观与增长"
+    ],
+    "summary_zh": "国家统计局",
+    "key_points": [
+      "来源口径：国家统计局 / 央行 · 宏观与增长",
+      "信号属性：政策与官方数据口径",
+      "核心要点：国家统计局"
+    ],
+    "metrics_cited": [],
+    "stance": "policy",
+    "is_ai_summarized": false
+  },
+  {
+    "id": "5db9a734f226b6ef",
+    "camp": "wall_street",
+    "source_id": "bridgewater",
+    "source_name": "桥水 Bridgewater",
+    "short_name": "桥水",
+    "title": "Managing CIO Greg Jensen Shares Our Global Outlook - Bridgewater Associates",
+    "title_zh": "[桥水] Managing CIO Greg Jensen Shares Our Global Outlook - Bridgewater Associates",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSlVPV0dMQkVHcXZuSHVjR19icnZWeXFvYTdhZk1ibXAzbzQ0RVFZZk11UlZOWTNLdExBWWVvNlZZWVJXaU1ETEhOMVQ5cnRGOW5UOEh4SUt4NkdrQmFFam5CYk1HVWZpem1OdF9fS01jUHppZVB5T3ppS3RBX0VyZGlqWXBkcG9EQUw4QVJkNm9aR0dzakFObWxaVXRXU0pla2c",
+    "published_at": "2026-10-29T15:50:10Z",
+    "raw_snippet": "Managing CIO Greg Jensen Shares Our Global Outlook Bridgewater Associates",
+    "topics": [
+      "宏观与增长"
+    ],
+    "summary_zh": "桥水 Bridgewater聚焦「宏观与增长」，倾向中性跟踪观察。原文摘要：Managing CIO Greg Jensen Shares Our Global Outlook Bridgewater Associates",
+    "key_points": [
+      "机构与主题：桥水 Bridgewater · 宏观与增长",
+      "核心立场：中性跟踪观察",
+      "原文核心线索：Managing CIO Greg Jensen Shares Our Global Outlook Bridgewater Associates"
+    ],
+    "metrics_cited": [],
+    "stance": "neutral",
+    "is_ai_summarized": false
+  },
+  {
+    "id": "d52d273237fda4ba",
+    "camp": "wall_street",
+    "source_id": "blackrock_bii",
+    "source_name": "贝莱德智库 BlackRock BII",
+    "short_name": "贝莱德",
+    "title": "India: follow the money",
+    "title_zh": "[贝莱德] India: follow the money",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONzlYTGxGbEZlenQtTEY4dzNZaFBDcVdIYUxXRGtlVWZGVFVJdFY5cEVMY3dKSnZqM0xCR29uQ3RhcWhDNTR4M29BR21YNWU1T2xkMDNLZkFHVTdmdGM4OFRuM04tT210dFNLMG91UkNscTI1cjZyb09OTG5xR0pNOVl5TERvMDhWRF9RZ0lPVTB0YXVoMzhDRnVuYjBZb2pseHF4SW1pYw",
+    "published_at": "2026-10-25T07:00:00Z",
+    "raw_snippet": "BlackRock",
+    "topics": [
+      "宏观与增长"
+    ],
+    "summary_zh": "贝莱德智库 BlackRock BII聚焦「宏观与增长」，倾向中性跟踪观察。原文摘要：BlackRock",
+    "key_points": [
+      "机构与主题：贝莱德智库 BlackRock BII · 宏观与增长",
+      "核心立场：中性跟踪观察",
+      "原文核心线索：BlackRock"
+    ],
+    "metrics_cited": [],
+    "stance": "neutral",
+    "is_ai_summarized": false
+  },
+  {
+    "id": "fc398d42f9b2c50d",
+    "camp": "wall_street",
+    "source_id": "blackrock_bii",
+    "source_name": "贝莱德智库 BlackRock BII",
+    "short_name": "贝莱德",
+    "title": "Resilience reshapes the GCC’s investment cycle",
+    "title_zh": "[贝莱德] Resilience reshapes the GCC’s investment cycle",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPQWRERWlHY1MybWhVX3pxXzRBSFNjR20zMlRnZ0VJZzY2TURpMUdoMno2UlNmTmRMbzV6UnRDbzFMci1zU1FlM24yZG1Ed2JZMU9hUkpKRmdhRF95VmZDWXBhN1d6NDVLVmUyVlJJdUdiR1ZTVXBMN3lRdGMtNjlpYU9iNkxrdkdVbWZpUzdDcnVTb29ObDF4clNUS19KQ2FDUEVRbnFmREl6ZkFEc3owWHZ4aDNnNk9IckdkdlcyWk9DWV9aT25J",
+    "published_at": "2026-08-25T07:00:00Z",
+    "raw_snippet": "BlackRock",
+    "topics": [
+      "宏观与增长"
+    ],
+    "summary_zh": "贝莱德智库 BlackRock BII聚焦「宏观与增长」，倾向中性跟踪观察。原文摘要：BlackRock",
+    "key_points": [
+      "机构与主题：贝莱德智库 BlackRock BII · 宏观与增长",
+      "核心立场：中性跟踪观察",
+      "原文核心线索：BlackRock"
+    ],
+    "metrics_cited": [],
+    "stance": "neutral",
+    "is_ai_summarized": false
+  },
+  {
+    "id": "0ea83c6163251c83",
+    "camp": "wall_street",
+    "source_id": "blackrock_bii",
+    "source_name": "贝莱德智库 BlackRock BII",
+    "short_name": "贝莱德",
+    "title": "Meet the BII team",
+    "title_zh": "[贝莱德] Meet the BII team",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdUpTYm5hYndtODYtS2E1UU9sZFZGLUtsdDdjNnBaRzEyWUpwbHZhTUhma2lSZ1M0SU1jbVRpdlF3YlEtOFNaWVI4aGR1TmtWUFZ3cEZ5Y0EwQXNMZDdsZERTa1BIMmd2b1V4TE1oekZObzNZS0ZpTy16eDctV0VfTGF1Zzg4VVNINm0wQk1teG9odWxwZERqeA",
+    "published_at": "2026-08-12T07:00:00Z",
+    "raw_snippet": "BlackRock",
+    "topics": [
+      "宏观与增长"
+    ],
+    "summary_zh": "贝莱德智库 BlackRock BII聚焦「宏观与增长」，倾向中性跟踪观察。原文摘要：BlackRock",
+    "key_points": [
+      "机构与主题：贝莱德智库 BlackRock BII · 宏观与增长",
+      "核心立场：中性跟踪观察",
+      "原文核心线索：BlackRock"
+    ],
+    "metrics_cited": [],
+    "stance": "neutral",
+    "is_ai_summarized": false
+  },
+  {
+    "id": "3f0acea72514b2e3",
+    "camp": "wall_street",
+    "source_id": "blackrock_bii",
+    "source_name": "贝莱德智库 BlackRock BII",
+    "short_name": "贝莱德",
+    "title": "Conflict drives structural reset for Gulf economies",
+    "title_zh": "[贝莱德] Conflict drives structural reset for Gulf economies",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVHA0OUhEYkVjUm1zNGpPN0xESXRqNkdSbnozNWRpNGRySXB5NkhWUkw0UlduYmxaWTRrU3cxWmJraFJLVFhNSUFKbVhPZVhjWWN0MXFJOWNrVUVqUkJBb1N1VER3NnZCbFB5UTVXNGFSREo2M3RJQ0F3TDFlSFIzVXdWRWJzeTdfcDBzZVBjUV91SEtMLTBZVHJsMGpVQkRKdmpsWEFWdGQ4VmJVX0tjNi01bkV2Vk5SNUNhN1BMZWhSZlE",
+    "published_at": "2026-08-03T07:00:00Z",
+    "raw_snippet": "BlackRock",
+    "topics": [
+      "宏观与增长"
+    ],
+    "summary_zh": "贝莱德智库 BlackRock BII聚焦「宏观与增长」，倾向中性跟踪观察。原文摘要：BlackRock",
+    "key_points": [
+      "机构与主题：贝莱德智库 BlackRock BII · 宏观与增长",
+      "核心立场：中性跟踪观察",
+      "原文核心线索：BlackRock"
+    ],
+    "metrics_cited": [],
+    "stance": "neutral",
+    "is_ai_summarized": false
+  },
+  {
+    "id": "bf29730299a81e81",
+    "camp": "wall_street",
+    "source_id": "blackrock_bii",
+    "source_name": "贝莱德智库 BlackRock BII",
+    "short_name": "贝莱德",
+    "title": "Demographic divergence",
+    "title_zh": "[贝莱德] Demographic divergence",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPOW5OY09XYVY1TFJjRl9ZeE5PUGZMbXF6b0QxaGxNVUJfUmJ1T01VcmRhYlVkZGE4amh5QlZKS20wajRIQUlRdFl0RFJpUHNYX1RBUFhuSVNXVU12LU5OX3JDUXhvM3ZXZ09VcFU0QTAtbmlOUGpXaDNudXBMZWVDNnp1eWJUdXQwMXVwN0pORFo4N0lTWGloanBkU0pyWUZRTV9jRW1wZXp3eHItalFR",
+    "published_at": "2026-07-31T13:34:05Z",
+    "raw_snippet": "BlackRock",
+    "topics": [
+      "宏观与增长"
+    ],
+    "summary_zh": "贝莱德智库 BlackRock BII聚焦「宏观与增长」，倾向中性跟踪观察。原文摘要：BlackRock",
+    "key_points": [
+      "机构与主题：贝莱德智库 BlackRock BII · 宏观与增长",
+      "核心立场：中性跟踪观察",
+      "原文核心线索：BlackRock"
+    ],
+    "metrics_cited": [],
+    "stance": "neutral",
+    "is_ai_summarized": false
+  },
+  {
+    "id": "316d2adaaa7e4cbe",
+    "camp": "wall_street",
+    "source_id": "blackrock_bii",
+    "source_name": "贝莱德智库 BlackRock BII",
+    "short_name": "贝莱德",
+    "title": "Return Map",
+    "title_zh": "[贝莱德] Return Map",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQYlphVjl5M3VkVk5XZHpWaUhSWmpzMnpPdUR1aWo3ZW1TbTJqQmhrTGE0NjZMRlpPWGNTZzBvakxvV1k0aVV3TWNiTG83ME5WaXlPaVl0YV9DUVZUXzNsVlhZd09hQzdKVjdzcGtXbWZOS0RidlBoYUhjaU9zRDRqNl90dER2MzNZRThxNmI5Q3ZPOUN3Rmd0bEZhZmtXQUFIRHRRNTdNOVI",
+    "published_at": "2026-06-29T07:00:00Z",
+    "raw_snippet": "BlackRock",
+    "topics": [
+      "宏观与增长"
+    ],
+    "summary_zh": "贝莱德智库 BlackRock BII聚焦「宏观与增长」，倾向中性跟踪观察。原文摘要：BlackRock",
+    "key_points": [
+      "机构与主题：贝莱德智库 BlackRock BII · 宏观与增长",
+      "核心立场：中性跟踪观察",
+      "原文核心线索：BlackRock"
+    ],
+    "metrics_cited": [],
+    "stance": "neutral",
+    "is_ai_summarized": false
+  },
+  {
+    "id": "d1693e4de8bb7ea1",
+    "camp": "wall_street",
+    "source_id": "bridgewater",
+    "source_name": "桥水 Bridgewater",
+    "short_name": "桥水",
+    "title": "Pulitzer Prize Winner Dan Yergin on How the Iran War Is Reshaping the Energy Map, and the Race to Power AI - Bridgewater Associates",
+    "title_zh": "[桥水] Pulitzer Prize Winner Dan Yergin on How the Iran War Is Reshaping the Energy Map, and the Race to Power AI - Bridgewater Associates",
+    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQZnptWmJ4WTBySTExZVd6WGZ5OHpBX2RQTF96TzR5cTlydUVVM1JnZTJhX09SNVJhZ2NhdHozSVdHT2dnaU81bTFRV3ZOMnBzbXJyRUtDX1BPeWI1SFJ0aXlpMEpfWi1nX1VIYUdrX1RWMFlJcEVUaDl3azlHWTE2eDl6MGl4bklpX2FWQmQwNkhkamJZUHdwUjR1U0t3M0pQRkhNZk1SZW9IN25tSXZBM2E1RFBVMEtJbTBzSDF3WmtJZ0trS2NCWi16YWhCYy0ySVh0eTJWTDNIdE5xN3dmdWw4andUQ3NVdVJR",
+    "published_at": "2026-05-29T17:44:07Z",
+    "raw_snippet": "Pulitzer Prize Winner Dan Yergin on How the Iran War Is Reshaping the Energy Map, and the Race to Power AI Bridgewater Associates",
+    "topics": [
+      "AI与科技",
+      "能源与大宗"
+    ],
+    "summary_zh": "桥水 Bridgewater聚焦「AI与科技、能源与大宗」，倾向中性跟踪观察。原文摘要：Pulitzer Prize Winner Dan Yergin on How the Iran War Is Reshaping the Energy Map, and the Race to Power AI Bridgewater Associates",
+    "key_points": [
+      "机构与主题：桥水 Bridgewater · AI与科技、能源与大宗",
+      "核心立场：中性跟踪观察",
+      "原文核心线索：Pulitzer Prize Winner Dan Yergin on How the Iran War Is Reshaping the Energy Map, and the Race to Power AI Bridgewater Associates"
+    ],
+    "metrics_cited": [],
+    "stance": "neutral",
+    "is_ai_summarized": false
+  },
+  {
+    "id": "b2880dd5bad36927",
+    "camp": "wall_street",
+    "source_id": "blackrock_bii",
+    "source_name": "贝莱德智库 BlackRock BII",
+    "short_name": "贝莱德",
+    "title": "U.S.-Venezuela: limited risk to global markets",
+    "title_zh": "[贝莱德] U.S.-Venezuela: limited risk to global markets",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVlJWV0Fod1EyOEYycmZUbUJTaG1ma2N1MGZUMUxHel9USGJIX0ppLXBLXzJjM2hqajVFcU5NUUp0bWM0amxYbDRyblA4YVZzVExYdHBHWndyU2NYV1RTTkdpZHl5NUdRRFRYSE05eVNEeTM5WEVsV094V1VPQk93c01BVUhIbVJ1X1JUOHUtV1VndHhKYmdrR0dGWmYtS0NyODhBelVVaEl5QQ",
+    "published_at": "2026-01-05T17:20:17Z",
+    "raw_snippet": "BlackRock",
+    "topics": [
+      "股市与资产配置",
+      "地缘与贸易"
+    ],
+    "summary_zh": "贝莱德智库 BlackRock BII聚焦「股市与资产配置、地缘与贸易」，倾向偏谨慎/提示风险。原文摘要：BlackRock",
+    "key_points": [
+      "机构与主题：贝莱德智库 BlackRock BII · 股市与资产配置、地缘与贸易",
+      "核心立场：偏谨慎/提示风险",
+      "原文核心线索：BlackRock"
+    ],
+    "metrics_cited": [],
+    "stance": "cautious",
+    "is_ai_summarized": false
+  },
+  {
+    "id": "7953c531d488b6ff",
+    "camp": "wall_street",
+    "source_id": "blackrock_bii",
+    "source_name": "贝莱德智库 BlackRock BII",
+    "short_name": "贝莱德",
+    "title": "What’s needed for Europe’s investment renaissance?",
+    "title_zh": "[贝莱德] What’s needed for Europe’s investment renaissance?",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWnF3dmdKWHN3RTBBYWh0Z0lGaExPb1lCTUlTbFZPMzJxZ2ZZYTZrUmRrYjFqMFBKc1lxMUtEVXdQNUxZN3VZdUo2b2JFS0ZHbDhlNUpLNHNobnVJRXAzWnV6UGRHQVQwNGZVSkdqdzdzbnlJU05IbWdnS3RZcDc3bzVQY19xLWd2UHMxa2t1eWcyZnZEbXFiQ1lCZzdULUxaTW5QZlNRMjJUVkd2dmN3WnhNT1dmTUxmU3c",
+    "published_at": "2025-11-18T08:00:00Z",
+    "raw_snippet": "BlackRock",
+    "topics": [
+      "地缘与贸易"
+    ],
+    "summary_zh": "贝莱德智库 BlackRock BII聚焦「地缘与贸易」，倾向中性跟踪观察。原文摘要：BlackRock",
+    "key_points": [
+      "机构与主题：贝莱德智库 BlackRock BII · 地缘与贸易",
+      "核心立场：中性跟踪观察",
+      "原文核心线索：BlackRock"
+    ],
+    "metrics_cited": [],
+    "stance": "neutral",
+    "is_ai_summarized": false
+  },
+  {
+    "id": "ae7b830a81d9c316",
+    "camp": "wall_street",
+    "source_id": "jp_morgan",
+    "source_name": "摩根大通 J.P. Morgan",
+    "short_name": "摩根大通",
+    "title": "You're re-imagining wellness",
+    "title_zh": "[摩根大通] You're re-imagining wellness",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPeTVBckk0dGF2RFNXb2hTc3lBS3A2SFByV2RTbTYzZ3NPR29tc1AzV3ZCQUJoVE83azJzM2NMZ2Z0UjRCZEVuS3hWS3Q4S1kwX1RVeFVUWV9QMkpfbmplSGRrRHJ1SFk2aWJxV2FaVUN5VHB2TEtYYjFrelVuOU1CUUtpenZvdlY5UDREYUxlM2hVbXU3ejJJ",
+    "published_at": "2025-11-09T14:16:21Z",
+    "raw_snippet": "J.P. Morgan",
+    "topics": [
+      "宏观与增长"
+    ],
+    "summary_zh": "摩根大通 J.P. Morgan聚焦「宏观与增长」，倾向中性跟踪观察。原文摘要：J.P. Morgan",
+    "key_points": [
+      "机构与主题：摩根大通 J.P. Morgan · 宏观与增长",
+      "核心立场：中性跟踪观察",
+      "原文核心线索：J.P. Morgan"
+    ],
+    "metrics_cited": [],
+    "stance": "neutral",
+    "is_ai_summarized": false
+  },
+  {
+    "id": "9a2e4a791dcb301d",
+    "camp": "wall_street",
+    "source_id": "jp_morgan",
+    "source_name": "摩根大通 J.P. Morgan",
+    "short_name": "摩根大通",
+    "title": "Corporate Cards & Expense Management Insights",
+    "title_zh": "[摩根大通] Corporate Cards & Expense Management Insights",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBZTENGWlVzZ3Z5Uko2TTBFZE1UT0k1YVlOTGJITV9KOEo3T0oxN0xSWmFwdUdmd2t4YVpWWWx4NmEzQVFFbEpGZUNSOTZNNjYtVFhCeWpfRzVLMjB1OGlrZWJNY1oyOEF4clJCMG1RYjNUSWFtdXc",
+    "published_at": "2025-11-03T23:29:55Z",
+    "raw_snippet": "J.P. Morgan",
+    "topics": [
+      "利率与央行"
+    ],
+    "summary_zh": "摩根大通 J.P. Morgan聚焦「利率与央行」，倾向中性跟踪观察。原文摘要：J.P. Morgan",
+    "key_points": [
+      "机构与主题：摩根大通 J.P. Morgan · 利率与央行",
+      "核心立场：中性跟踪观察",
+      "原文核心线索：J.P. Morgan"
+    ],
+    "metrics_cited": [],
+    "stance": "neutral",
+    "is_ai_summarized": false
+  },
+  {
+    "id": "8c73fb2a6ebff237",
+    "camp": "wall_street",
+    "source_id": "jp_morgan",
+    "source_name": "摩根大通 J.P. Morgan",
+    "short_name": "摩根大通",
+    "title": "APAC Technology, Innovation and Growth Conference",
+    "title_zh": "[摩根大通] APAC Technology, Innovation and Growth Conference",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBrV3ppOUdpZDBKdm50NkZQM202Y09mYWFpYUlNMElnN0hLRV85djg0ZUVHdkRWX3ZVRGdCNFNBdnJveVFDYlpjRXVmQkhwdi1nMkxybUFsVEVqRVRYWVdwc1hUcGpEYjY1NGt0RmJR",
+    "published_at": "2025-10-24T11:42:10Z",
+    "raw_snippet": "J.P. Morgan",
+    "topics": [
+      "宏观与增长",
+      "AI与科技"
+    ],
+    "summary_zh": "摩根大通 J.P. Morgan聚焦「宏观与增长、AI与科技」，倾向偏积极/关注机会。原文摘要：J.P. Morgan",
+    "key_points": [
+      "机构与主题：摩根大通 J.P. Morgan · 宏观与增长、AI与科技",
+      "核心立场：偏积极/关注机会",
+      "原文核心线索：J.P. Morgan"
+    ],
+    "metrics_cited": [],
+    "stance": "bullish",
+    "is_ai_summarized": false
+  },
+  {
+    "id": "a777ef7881f06221",
+    "camp": "wall_street",
+    "source_id": "bridgewater",
+    "source_name": "桥水 Bridgewater",
+    "short_name": "桥水",
+    "title": "Modern Mercantilism - Bridgewater Associates",
+    "title_zh": "[桥水] Modern Mercantilism - Bridgewater Associates",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1uUi1XT2otcjBNSWlodzR0RlBYSmdBQzRWSWlUNlh5QUwzU19VUXpRWXpoUy1PblpQQWRLZTU4RlJ1dWdrQmk1QktnT3Iyd2ljVWdCTVR0enZEYjkzS0NMeFloVHVLTVFYQnEwQ21vRUFmeEsyVXNveA",
+    "published_at": "2025-06-21T01:09:24Z",
+    "raw_snippet": "Modern Mercantilism Bridgewater Associates",
+    "topics": [
+      "宏观与增长"
+    ],
+    "summary_zh": "桥水 Bridgewater聚焦「宏观与增长」，倾向中性跟踪观察。原文摘要：Modern Mercantilism Bridgewater Associates",
+    "key_points": [
+      "机构与主题：桥水 Bridgewater · 宏观与增长",
+      "核心立场：中性跟踪观察",
+      "原文核心线索：Modern Mercantilism Bridgewater Associates"
+    ],
+    "metrics_cited": [],
+    "stance": "neutral",
+    "is_ai_summarized": false
+  },
+  {
+    "id": "a2bc361abe133b83",
+    "camp": "wall_street",
+    "source_id": "jp_morgan",
+    "source_name": "摩根大通 J.P. Morgan",
+    "short_name": "摩根大通",
+    "title": "Scaling Your Business for Success | JPMorgan Chase",
+    "title_zh": "[摩根大通] Scaling Your Business for Success | JPMorgan Chase",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRTR0T2JaTDE5OW1udVU4dUZqT2IxZm5FcnIxOWFxM3UtdEZQQkZYeG1jY19UZGs1Vklzbm1ZeFFSSHZ5Nmtwam16bms1S1JNSk5xRm9mZWZ3VXpVVUFoZjBHeXUxdWNKRFdPVXRYb0RGV19tMXFvRFhWUzFKTnVfMkxBM1R4N3M4Ujl3OXd3",
+    "published_at": "2025-04-23T22:37:25Z",
+    "raw_snippet": "J.P. Morgan",
+    "topics": [
+      "宏观与增长"
+    ],
+    "summary_zh": "摩根大通 J.P. Morgan聚焦「宏观与增长」，倾向中性跟踪观察。原文摘要：J.P. Morgan",
+    "key_points": [
+      "机构与主题：摩根大通 J.P. Morgan · 宏观与增长",
+      "核心立场：中性跟踪观察",
+      "原文核心线索：J.P. Morgan"
+    ],
+    "metrics_cited": [],
+    "stance": "neutral",
+    "is_ai_summarized": false
+  },
+  {
+    "id": "dff7c74ad8725895",
+    "camp": "wall_street",
+    "source_id": "bridgewater",
+    "source_name": "桥水 Bridgewater",
+    "short_name": "桥水",
+    "title": "Collaborations & External Partnerships - Bridgewater Associates",
+    "title_zh": "[桥水] Collaborations & External Partnerships - Bridgewater Associates",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNDBNZFJ6a2pmeGgxNUNrWjBFbHBCbUFpVC1rYUg3bGJjS2Jsc1M5cGFkMnhrdGdUT21sckw3NWQ2VFN6RDgxRUlzdExpMXpfU0luUnYxLVpQZ3R3UDRXeXZlZEJEVlVHNTdkRnRXenlIS0NaanRQOTJDdXNQZXZSYVFaNmU3TzVvZTQ5Zm1kTQ",
+    "published_at": "2025-03-11T21:31:15Z",
+    "raw_snippet": "Collaborations & External Partnerships Bridgewater Associates",
+    "topics": [
+      "宏观与增长"
+    ],
+    "summary_zh": "桥水 Bridgewater聚焦「宏观与增长」，倾向中性跟踪观察。原文摘要：Collaborations & External Partnerships Bridgewater Associates",
+    "key_points": [
+      "机构与主题：桥水 Bridgewater · 宏观与增长",
+      "核心立场：中性跟踪观察",
+      "原文核心线索：Collaborations & External Partnerships Bridgewater Associates"
+    ],
+    "metrics_cited": [],
+    "stance": "neutral",
+    "is_ai_summarized": false
+  },
+  {
+    "id": "85fea654e4b50fe5",
+    "camp": "wall_street",
+    "source_id": "jp_morgan",
+    "source_name": "摩根大通 J.P. Morgan",
+    "short_name": "摩根大通",
+    "title": "Sustainability",
+    "title_zh": "[摩根大通] Sustainability",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBXVzI5czd6MjdmUU1pMHZPUjFLaXNPcmdWVnFyTC13dFh5VDZsdG1uSVNBcG5NY3lZVE5sTzFPemJWY205c3pzVXBlNjZNUFRIMy1aUklfc0p4R29HRU1JTlNtTHkzdDUzWWRsYkYzT2pZQQ",
+    "published_at": "2025-03-11T19:46:56Z",
+    "raw_snippet": "J.P. Morgan",
+    "topics": [
+      "宏观与增长"
+    ],
+    "summary_zh": "摩根大通 J.P. Morgan聚焦「宏观与增长」，倾向中性跟踪观察。原文摘要：J.P. Morgan",
+    "key_points": [
+      "机构与主题：摩根大通 J.P. Morgan · 宏观与增长",
+      "核心立场：中性跟踪观察",
+      "原文核心线索：J.P. Morgan"
+    ],
+    "metrics_cited": [],
+    "stance": "neutral",
+    "is_ai_summarized": false
+  },
+  {
+    "id": "f2485d6bef5ca007",
+    "camp": "wall_street",
+    "source_id": "bridgewater",
+    "source_name": "桥水 Bridgewater",
+    "short_name": "桥水",
+    "title": "Changing Sub-Saharan Africa’s Growth Trajectory - Bridgewater Associates",
+    "title_zh": "[桥水] Changing Sub-Saharan Africa’s Growth Trajectory - Bridgewater Associates",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYldJQXdtenhEaU5QQXh2aWVyWlJRdWpKUnh6ZFp0VGFHNXhGeEh2NmNiU3E5eUNxRkwzSThkZVNDMU9qODc3MUFYcDIwNlhLcDFWaUh3bmhOQUhaamRkUmxmVFFaN0xhU2tMRkNLT285Q1lzcGVKVFVGTEpiSFFxLV9BTDhEeTdkWXFHTVhxd3RodkxPNE0wZi1ES0w",
+    "published_at": "2024-08-29T14:14:09Z",
+    "raw_snippet": "Changing Sub-Saharan Africa’s Growth Trajectory Bridgewater Associates",
+    "topics": [
+      "宏观与增长"
+    ],
+    "summary_zh": "桥水 Bridgewater聚焦「宏观与增长」，倾向偏积极/关注机会。原文摘要：Changing Sub-Saharan Africa’s Growth Trajectory Bridgewater Associates",
+    "key_points": [
+      "机构与主题：桥水 Bridgewater · 宏观与增长",
+      "核心立场：偏积极/关注机会",
+      "原文核心线索：Changing Sub-Saharan Africa’s Growth Trajectory Bridgewater Associates"
+    ],
+    "metrics_cited": [],
+    "stance": "bullish",
+    "is_ai_summarized": false
+  },
+  {
+    "id": "fd14c495a283bc93",
+    "camp": "wall_street",
+    "source_id": "jp_morgan",
+    "source_name": "摩根大通 J.P. Morgan",
+    "short_name": "摩根大通",
+    "title": "US Midterms Results: What’s Next for Markets, AI and the Economy?",
+    "title_zh": "[摩根大通] US Midterms Results: What’s Next for Markets, AI and the Economy?",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRkozZkVWOGpSZVVLdEFaSFc5TDA3T1VGZDRfM2JpNklzV2JRNUJsM1RERUpULXRudlBxam1IZGtfbGFPcFJnM1BYYjhhalpfRlNRcV96UDBkY0MxMF91QkUtQzFyaW5OM2ZlWlB4cExhd193cUJCUVJ1SkpjUE9tV01VRFVaZnhKYVFIZQ",
+    "published_at": "2024-03-20T16:19:21Z",
+    "raw_snippet": "J.P. Morgan",
+    "topics": [
+      "宏观与增长",
+      "AI与科技",
+      "股市与资产配置"
+    ],
+    "summary_zh": "摩根大通 J.P. Morgan聚焦「宏观与增长、AI与科技、股市与资产配置」，倾向政策与官方数据口径。原文摘要：J.P. Morgan",
+    "key_points": [
+      "机构与主题：摩根大通 J.P. Morgan · 宏观与增长、AI与科技、股市与资产配置",
+      "核心立场：政策与官方数据口径",
+      "原文核心线索：J.P. Morgan"
+    ],
+    "metrics_cited": [],
+    "stance": "policy",
+    "is_ai_summarized": false
+  },
+  {
+    "id": "4f09a2708e1eeded",
+    "camp": "china_official",
+    "source_id": "china_stats_pboc",
+    "source_name": "国家统计局 / 央行",
+    "short_name": "统计局/央行",
+    "title": "数据发布",
+    "title_zh": "数据发布",
+    "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9MaWtTVDQwNUtMQWliaDZienA1WGYtemdZa0NuYXJzYWFMUUNuRzZNbFpwMGtZR2dvTHJsV2pxcGtwR2JJVVdOLQ",
+    "published_at": "2023-11-27T18:15:27Z",
+    "raw_snippet": "国家统计局",
+    "topics": [
+      "宏观与增长"
+    ],
+    "summary_zh": "国家统计局",
+    "key_points": [
+      "来源口径：国家统计局 / 央行 · 宏观与增长",
+      "信号属性：政策与官方数据口径",
+      "核心要点：国家统计局"
+    ],
+    "metrics_cited": [],
+    "stance": "policy",
+    "is_ai_summarized": false
+  },
+  {
+    "id": "008524a7cca315ff",
+    "camp": "wall_street",
+    "source_id": "blackrock_bii",
+    "source_name": "贝莱德智库 BlackRock BII",
+    "short_name": "贝莱德",
+    "title": "Blackrock Investment Institute sign up form",
+    "title_zh": "[贝莱德] Blackrock Investment Institute sign up form",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQRENfWkpCR0V6bVlETS1BNEplRUpqMG42d0dtZ0xqck1tcEFwTkxlVE5RTlJneUlGTmk0ejdhaTBIaWJueWJ5Rm9HZTljeWpEdFZhakJ1OU9GWHNKa2laNnRta3ZsUG94Y1kzTHRoRFAwV3Y3UVZuVi0wMjVaWklXNFpNZUpUWjFfX0E",
+    "published_at": "2023-09-30T14:57:38Z",
+    "raw_snippet": "BlackRock",
+    "topics": [
+      "宏观与增长"
+    ],
+    "summary_zh": "贝莱德智库 BlackRock BII聚焦「宏观与增长」，倾向中性跟踪观察。原文摘要：BlackRock",
+    "key_points": [
+      "机构与主题：贝莱德智库 BlackRock BII · 宏观与增长",
+      "核心立场：中性跟踪观察",
+      "原文核心线索：BlackRock"
+    ],
+    "metrics_cited": [],
+    "stance": "neutral",
+    "is_ai_summarized": false
+  },
+  {
+    "id": "6650548ecaeeb617",
+    "camp": "wall_street",
+    "source_id": "jp_morgan",
+    "source_name": "摩根大通 J.P. Morgan",
+    "short_name": "摩根大通",
+    "title": "Outlook",
+    "title_zh": "[摩根大通] Outlook",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0ycEtkNVdzYWpvNXB6RHZkdHpOX3g2cE1HSUE5VXEwYUxRVHlRUzJFczBPbElhNnppb1M2dmYzTlFIWFdqdUdvNnlIMTJQVFhGS2daaVVBT3czaml2bDBrcjZzOEpiNmFO",
+    "published_at": "2023-09-13T23:23:02Z",
+    "raw_snippet": "J.P. Morgan",
+    "topics": [
+      "宏观与增长"
+    ],
+    "summary_zh": "摩根大通 J.P. Morgan聚焦「宏观与增长」，倾向中性跟踪观察。原文摘要：J.P. Morgan",
+    "key_points": [
+      "机构与主题：摩根大通 J.P. Morgan · 宏观与增长",
+      "核心立场：中性跟踪观察",
+      "原文核心线索：J.P. Morgan"
+    ],
+    "metrics_cited": [],
+    "stance": "neutral",
+    "is_ai_summarized": false
+  },
+  {
+    "id": "de9be1babc64b72e",
+    "camp": "wall_street",
+    "source_id": "jp_morgan",
+    "source_name": "摩根大通 J.P. Morgan",
+    "short_name": "摩根大通",
+    "title": "Economy",
+    "title_zh": "[摩根大通] Economy",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE55MTMxWVhGaWJWTFR6am5vWUVSbnJmQ3p5QVdLTzVYSnZ4cWE3RzZZeFNONktUT2ZHNDhjajJlYkN3MHcxYzJ3SmtMNUlFV0pMVWRET2hiV0hpRFA2d28tNnpISzRDVmg0",
+    "published_at": "2023-09-13T23:22:58Z",
+    "raw_snippet": "J.P. Morgan",
+    "topics": [
+      "宏观与增长"
+    ],
+    "summary_zh": "摩根大通 J.P. Morgan聚焦「宏观与增长」，倾向中性跟踪观察。原文摘要：J.P. Morgan",
+    "key_points": [
+      "机构与主题：摩根大通 J.P. Morgan · 宏观与增长",
+      "核心立场：中性跟踪观察",
+      "原文核心线索：J.P. Morgan"
+    ],
+    "metrics_cited": [],
+    "stance": "neutral",
+    "is_ai_summarized": false
+  },
+  {
+    "id": "d75a66c1ae7af078",
+    "camp": "wall_street",
+    "source_id": "jp_morgan",
+    "source_name": "摩根大通 J.P. Morgan",
+    "short_name": "摩根大通",
+    "title": "Artificial Intelligence",
+    "title_zh": "[摩根大通] Artificial Intelligence",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBlTzNmVmNWRFJJRFA3T19aTkxER09Ob0RTUkxkbUNhcWRFSEJpOHplYkJlOV9WY3B6cER5TVpMQUNIUkRhcVNteDh0VENKam9DdDBKLXp1SGdhR1pVT1llRDM3NWRSVzZrU2NVa05MdGtxT1JIXzJoTC1OVWxwUQ",
+    "published_at": "2023-09-13T22:59:55Z",
+    "raw_snippet": "J.P. Morgan",
+    "topics": [
+      "AI与科技"
+    ],
+    "summary_zh": "摩根大通 J.P. Morgan聚焦「AI与科技」，倾向中性跟踪观察。原文摘要：J.P. Morgan",
+    "key_points": [
+      "机构与主题：摩根大通 J.P. Morgan · AI与科技",
+      "核心立场：中性跟踪观察",
+      "原文核心线索：J.P. Morgan"
+    ],
+    "metrics_cited": [],
+    "stance": "neutral",
+    "is_ai_summarized": false
+  },
+  {
+    "id": "3c3a27d853998f2c",
+    "camp": "wall_street",
+    "source_id": "jp_morgan",
+    "source_name": "摩根大通 J.P. Morgan",
+    "short_name": "摩根大通",
+    "title": "Supply Chain",
+    "title_zh": "[摩根大通] Supply Chain",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBjd0tyRzZfT3dRM0toa1RwMndDX292eUIwV2JXc09SZXEtMlVoUi1va29GX29FZU5VaU1RZV9NMVZ5YTVvZTN2QUZMWGhYOGdFMWNUTWRHZXpjNzUxVzhNYk1SLTB4RFltQVdvLUlZZw",
+    "published_at": "2023-09-13T16:55:58Z",
+    "raw_snippet": "J.P. Morgan",
+    "topics": [
+      "地缘与贸易"
+    ],
+    "summary_zh": "摩根大通 J.P. Morgan聚焦「地缘与贸易」，倾向中性跟踪观察。原文摘要：J.P. Morgan",
+    "key_points": [
+      "机构与主题：摩根大通 J.P. Morgan · 地缘与贸易",
+      "核心立场：中性跟踪观察",
+      "原文核心线索：J.P. Morgan"
+    ],
+    "metrics_cited": [],
+    "stance": "neutral",
+    "is_ai_summarized": false
+  },
+  {
+    "id": "f6782b7bb155f8bb",
+    "camp": "wall_street",
+    "source_id": "jp_morgan",
+    "source_name": "摩根大通 J.P. Morgan",
+    "short_name": "摩根大通",
+    "title": "Your Checklist for Welcoming a New Child",
+    "title_zh": "[摩根大通] Your Checklist for Welcoming a New Child",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQkZsMXV2NkhSWmUxREdpdElPREloM1FBcDB0alJMOEJIeFItN3FWTkVaNHM5QWY3SWlMVlg4b0pFTnowWEhVMURaSjcwZGRVYWN0UUI2Z0RGYnNlNld3LTB2MmZuOWVGOWFBS1hheVgzX3E4N2QzeEd3clpSUnZPNFBNcmV0cFk3WW9weFg3bkI5MnZY",
+    "published_at": "2023-06-22T16:24:48Z",
+    "raw_snippet": "J.P. Morgan",
+    "topics": [
+      "宏观与增长"
+    ],
+    "summary_zh": "摩根大通 J.P. Morgan聚焦「宏观与增长」，倾向中性跟踪观察。原文摘要：J.P. Morgan",
+    "key_points": [
+      "机构与主题：摩根大通 J.P. Morgan · 宏观与增长",
+      "核心立场：中性跟踪观察",
+      "原文核心线索：J.P. Morgan"
+    ],
+    "metrics_cited": [],
+    "stance": "neutral",
+    "is_ai_summarized": false
+  },
+  {
+    "id": "e63a2fb7f095252d",
+    "camp": "wall_street",
+    "source_id": "jp_morgan",
+    "source_name": "摩根大通 J.P. Morgan",
+    "short_name": "摩根大通",
+    "title": "Providing communities for formerly homeless veterans",
+    "title_zh": "[摩根大通] Providing communities for formerly homeless veterans",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMUlXU2VmM2JVZTIxTTZVdjR6VGlicFVnbXQzNWdEX0tUYWIxbTJQejF6NFhSeWgtWlBVS0JNR2FHbjVIeXg2SllCVHdmdGprNmNhdy1rQW9NV0c4akdaR3piTk5DSzFUdlRXVnBXdXI2U0UzQ2lRcFd5am1KbGhCTXNYZFdjZ1FaekFLWVlSODJCVlBCQXBfTDBTM1N4UFFn",
+    "published_at": "2023-06-22T00:14:13Z",
+    "raw_snippet": "J.P. Morgan",
+    "topics": [
+      "宏观与增长"
+    ],
+    "summary_zh": "摩根大通 J.P. Morgan聚焦「宏观与增长」，倾向中性跟踪观察。原文摘要：J.P. Morgan",
+    "key_points": [
+      "机构与主题：摩根大通 J.P. Morgan · 宏观与增长",
+      "核心立场：中性跟踪观察",
+      "原文核心线索：J.P. Morgan"
+    ],
+    "metrics_cited": [],
+    "stance": "neutral",
+    "is_ai_summarized": false
+  },
+  {
+    "id": "0b29b777d359316e",
+    "camp": "wall_street",
+    "source_id": "bridgewater",
+    "source_name": "桥水 Bridgewater",
+    "short_name": "桥水",
+    "title": "The Tightening Cycle Is Approaching Stage 3: Guideposts We’re Watching - Bridgewater Associates",
+    "title_zh": "[桥水] The Tightening Cycle Is Approaching Stage 3: Guideposts We’re Watching - Bridgewater Associates",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS2d5TmRpM3dpN01HOEw3alM1NDZzX09FRlY0Ny1sWHprRFU5RDRSX2NBVmpYcUg5VmNQT21ROXczOGtvaTRxdDRvU3lFOGE1amljQ0xMNlN3NXVGN2dMTWpjNFJuSE1yMG9MQktzbzVuQmo1LU1ZLTVlNHJGTG5oaEY1RFdaOHgwVy1QTm1Ob1NidlJkVF9HejZ6Y0lLLVhaYWp3Y0lGV2RlT0VwVDhmWW52bTZ4QS12NUE",
+    "published_at": "2023-02-14T08:00:00Z",
+    "raw_snippet": "The Tightening Cycle Is Approaching Stage 3: Guideposts We’re Watching Bridgewater Associates",
+    "topics": [
+      "宏观与增长"
+    ],
+    "summary_zh": "桥水 Bridgewater聚焦「宏观与增长」，倾向中性跟踪观察。原文摘要：The Tightening Cycle Is Approaching Stage 3: Guideposts We’re Watching Bridgewater Associates",
+    "key_points": [
+      "机构与主题：桥水 Bridgewater · 宏观与增长",
+      "核心立场：中性跟踪观察",
+      "原文核心线索：The Tightening Cycle Is Approaching Stage 3: Guideposts We’re Watching Bridgewater Associates"
+    ],
+    "metrics_cited": [],
+    "stance": "neutral",
+    "is_ai_summarized": false
+  },
+  {
+    "id": "574427466f7e1bfe",
+    "camp": "wall_street",
+    "source_id": "blackrock_bii",
+    "source_name": "贝莱德智库 BlackRock BII",
+    "short_name": "贝莱德",
+    "title": "February 2021",
+    "title_zh": "[贝莱德] February 2021",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdGQ1MG9tVTZMWF80cFlIdTJTeVdBVzhKTVktaGUwMzJuaUU0UG5VRmcybVppTHNqRDZtOXNjcDJjZkhjME1SWExSUG9FTnBKbElmWVh3NlhQVFVWOFh0bzViV0NLZGUwVU9vT2tjMk93NXJRbFRwS1pMRkhMbHVOU2VMcWtneFVKZ1Q0TV9KWFp5SzQ2M3h1ckcyZlhsc2VXQlNEdGk2dFFnTkszUll1bDdPNWk3RlhvOTQwclVwS0E",
+    "published_at": "2021-02-01T08:00:00Z",
+    "raw_snippet": "BlackRock",
+    "topics": [
+      "宏观与增长"
+    ],
+    "summary_zh": "贝莱德智库 BlackRock BII聚焦「宏观与增长」，倾向中性跟踪观察。原文摘要：BlackRock",
+    "key_points": [
+      "机构与主题：贝莱德智库 BlackRock BII · 宏观与增长",
+      "核心立场：中性跟踪观察",
+      "原文核心线索：BlackRock"
+    ],
+    "metrics_cited": [],
+    "stance": "neutral",
+    "is_ai_summarized": false
+  },
+  {
+    "id": "3637ca4bdd46108a",
+    "camp": "wall_street",
+    "source_id": "bridgewater",
+    "source_name": "桥水 Bridgewater",
+    "short_name": "桥水",
+    "title": "Tracking and Assessing Monetary Policy 3 Around the World - Bridgewater Associates",
+    "title_zh": "[桥水] Tracking and Assessing Monetary Policy 3 Around the World - Bridgewater Associates",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONXlOVDJXbjdqM04xS1REc0VOZ3ZoNHRZVEhQZmduZkJ1YWpGaTRoX2VoMzRtTGk5dDlLYlM3MzJhdENHTnZfb3d1T2t2cnFjeVloemdka3UtcGdRelNyNjZVQUhyTXY2LXA5cnZhNlYxZzFuaThXU2tuQ1Vwc1o1YlpscEtDRGk5SkFLZVJTNkVBbmExSFRKcll6TnJGcXpsLUxsb3VGTkRjWHc",
+    "published_at": "2020-08-06T07:00:00Z",
+    "raw_snippet": "Tracking and Assessing Monetary Policy 3 Around the World Bridgewater Associates",
+    "topics": [
+      "利率与央行"
+    ],
+    "summary_zh": "桥水 Bridgewater聚焦「利率与央行」，倾向政策与官方数据口径。原文摘要：Tracking and Assessing Monetary Policy 3 Around the World Bridgewater Associates",
+    "key_points": [
+      "机构与主题：桥水 Bridgewater · 利率与央行",
+      "核心立场：政策与官方数据口径",
+      "原文核心线索：Tracking and Assessing Monetary Policy 3 Around the World Bridgewater Associates"
+    ],
+    "metrics_cited": [],
+    "stance": "policy",
+    "is_ai_summarized": false
+  },
+  {
+    "id": "73204bdbc17b6391",
+    "camp": "wall_street",
+    "source_id": "bridgewater",
+    "source_name": "桥水 Bridgewater",
+    "short_name": "桥水",
+    "title": "Yield Curve Control: What It Is, Who Is Doing It, and What It Means - Bridgewater Associates",
+    "title_zh": "[桥水] Yield Curve Control: What It Is, Who Is Doing It, and What It Means - Bridgewater Associates",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbFAzcF9NOUQyN3pUOWJIOXM2dmQzUHlCYm5JYmVHVHlNUi0zTzkzRmJvR21kRmRkdWI0LUczY3ItTVczSHBvS1Nlbk9YS2hYV2U5T2V0bmE4RlplWHd3d3hHd2p3ZDVvRnByWk5XT2RtRFFDZEE5SDFDcGlpbGNIOVYzRm1oSHBHemVjVXd3WVFiV1g2S0pJWnJjcFh1bnNBN3M4eFpsSjhkcElxLURxbjFCUkI",
+    "published_at": "2020-06-23T07:00:00Z",
+    "raw_snippet": "Yield Curve Control: What It Is, Who Is Doing It, and What It Means Bridgewater Associates",
+    "topics": [
+      "利率与央行"
+    ],
+    "summary_zh": "桥水 Bridgewater聚焦「利率与央行」，倾向中性跟踪观察。原文摘要：Yield Curve Control: What It Is, Who Is Doing It, and What It Means Bridgewater Associates",
+    "key_points": [
+      "机构与主题：桥水 Bridgewater · 利率与央行",
+      "核心立场：中性跟踪观察",
+      "原文核心线索：Yield Curve Control: What It Is, Who Is Doing It, and What It Means Bridgewater Associates"
+    ],
+    "metrics_cited": [],
+    "stance": "neutral",
+    "is_ai_summarized": false
+  },
+  {
+    "id": "4204969ec5613eef",
+    "camp": "wall_street",
+    "source_id": "bridgewater",
+    "source_name": "桥水 Bridgewater",
+    "short_name": "桥水",
+    "title": "Understanding the High Returns in a Low Return Environment - Bridgewater Associates",
+    "title_zh": "[桥水] Understanding the High Returns in a Low Return Environment - Bridgewater Associates",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbDlvZkJsd1VNazM1X0FfWXVnWDJqdjFwT2lWRlBzZGY0NXhMMXRfNURaeURkb0JqaEYyVHhmZC03RlM1dkVDbVRoemk3Wmd3Z2hVdnlFWmtZRWJXQlNUVTgyQWpQUU1WWEN3TUhtbHg4REFkcUx2ZUpaQVhfeEd5SU44RVhheHJxYjB5cUFfd1kyT21qV05yNzQ0ai03eU16UC1DNEtyZGt6dE1q",
+    "published_at": "2020-05-21T03:34:20Z",
+    "raw_snippet": "Understanding the High Returns in a Low Return Environment Bridgewater Associates",
+    "topics": [
+      "宏观与增长"
+    ],
+    "summary_zh": "桥水 Bridgewater聚焦「宏观与增长」，倾向中性跟踪观察。原文摘要：Understanding the High Returns in a Low Return Environment Bridgewater Associates",
+    "key_points": [
+      "机构与主题：桥水 Bridgewater · 宏观与增长",
+      "核心立场：中性跟踪观察",
+      "原文核心线索：Understanding the High Returns in a Low Return Environment Bridgewater Associates"
+    ],
+    "metrics_cited": [],
+    "stance": "neutral",
+    "is_ai_summarized": false
+  },
+  {
+    "id": "1d99884b4ab4b638",
+    "camp": "wall_street",
+    "source_id": "blackrock_bii",
+    "source_name": "贝莱德智库 BlackRock BII",
+    "short_name": "贝莱德",
+    "title": "Geopolitical Risk Dashboard",
+    "title_zh": "[贝莱德] Geopolitical Risk Dashboard",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONW9TN1l6bkpWWmJEbnJTTUlrci1XYzhkdDU1dmpUWHZpNng0ZUMzeTdIVFRMRFptUW1BU0FOaWV3bE1XUG03OEp0QXgwYi1oRlc2cThVeV9UTHlxQmR4bHhoU0RTekpuOXY1dE13NEprQWlfVE5MZm5sNmhIdEppMjJEa3BEV2hYZXEyV1RHU2EtVkhKUWluR3pjZ2drYzA2RGZlWmVsaUVJUmVPbTV4OFI3Y3JsY2lHODRaa0NCWQ",
+    "published_at": "2019-06-14T18:25:36Z",
+    "raw_snippet": "BlackRock",
+    "topics": [
+      "地缘与贸易"
+    ],
+    "summary_zh": "贝莱德智库 BlackRock BII聚焦「地缘与贸易」，倾向偏谨慎/提示风险。原文摘要：BlackRock",
+    "key_points": [
+      "机构与主题：贝莱德智库 BlackRock BII · 地缘与贸易",
+      "核心立场：偏谨慎/提示风险",
+      "原文核心线索：BlackRock"
+    ],
+    "metrics_cited": [],
+    "stance": "cautious",
+    "is_ai_summarized": false
+  },
+  {
+    "id": "9ca1f1bc4630f564",
+    "camp": "china_official",
+    "source_id": "china_stats_pboc",
+    "source_name": "国家统计局 / 央行",
+    "short_name": "统计局/央行",
+    "title": "欢迎来到中国统计学会 中国统计科学研究网！ - 中国统计学会",
+    "title_zh": "欢迎来到中国统计学会 中国统计科学研究网！ - 中国统计学会",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE42T1loT2VYb0dOMG9saXdReHRiYmI5WE5nMHRYMW5OR1J0X21SbFpLVWE1OHlRR2tqM2Y2M3NNd2YtbGpNWUVPc0VJQ3dvZXpB",
+    "published_at": "2010-04-27T01:20:04Z",
+    "raw_snippet": "欢迎来到中国统计学会 中国统计科学研究网！ 中国统计学会",
+    "topics": [
+      "宏观与增长"
+    ],
+    "summary_zh": "欢迎来到中国统计学会 中国统计科学研究网！ 中国统计学会",
+    "key_points": [
+      "来源口径：国家统计局 / 央行 · 宏观与增长",
+      "信号属性：中性跟踪观察",
+      "核心要点：欢迎来到中国统计学会 中国统计科学研究网！ 中国统计学会"
+    ],
+    "metrics_cited": [],
+    "stance": "neutral",
+    "is_ai_summarized": false
+  }
+]
