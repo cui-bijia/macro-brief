@@ -1,15 +1,21 @@
 from __future__ import annotations
 
+import io
 import json
 from pathlib import Path
+import urllib.error
 
 from pipeline.analyze import classify_topics, detect_stance, extract_metrics, run_analyze
 from pipeline.import_drop import load_inbox_items, load_special_reports, parse_frontmatter
 from pipeline.ingest import (
+    _HostPacer,
     deduplicate_items,
+    fetch_bytes,
+    fetch_single_source,
     parse_cctv_jsonp_bytes,
     parse_morgan_stanley_html,
     parse_rss_bytes,
+    unwrap_redirect_url,
 )
 from pipeline.models import SourceItem, canonicalize_url, validate_site_bundle
 
@@ -167,3 +173,103 @@ def test_parse_frontmatter_handles_missing() -> None:
     meta, body = parse_frontmatter("# Plain Heading\n\nBody text.")
     assert meta == {}
     assert body.startswith("# Plain Heading")
+
+
+def test_unwrap_bing_redirect_url() -> None:
+    bing_url = (
+        "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=abc"
+        "&url=https%3a%2f%2fwww.jpmorgan.com%2finsights%2fglobal-research%2fmacro-outlook%3futm_source%3dbing"
+    )
+    unwrapped = unwrap_redirect_url(bing_url)
+    assert unwrapped == "https://www.jpmorgan.com/insights/global-research/macro-outlook?utm_source=bing"
+    assert canonicalize_url(unwrapped) == "https://www.jpmorgan.com/insights/global-research/macro-outlook"
+    assert unwrap_redirect_url("https://www.goldmansachs.com/insights/a") == "https://www.goldmansachs.com/insights/a"
+
+
+def test_fetch_bytes_retries_on_http_429(monkeypatch) -> None:
+    calls = {"count": 0}
+    sleeps: list[float] = []
+
+    class _FakeResp:
+        def __enter__(self):
+            return self
+
+        def __exit__(self, *args):
+            return False
+
+        def read(self) -> bytes:
+            return b"<rss/>"
+
+    def fake_urlopen(req, timeout=18):
+        calls["count"] += 1
+        if calls["count"] == 1:
+            raise urllib.error.HTTPError(
+                req.full_url, 429, "Too Many Requests", hdrs={"Retry-After": "3"}, fp=io.BytesIO(b"")
+            )
+        return _FakeResp()
+
+    monkeypatch.setattr("urllib.request.urlopen", fake_urlopen)
+    monkeypatch.setattr("pipeline.ingest.time.sleep", lambda s: sleeps.append(s))
+
+    data = fetch_bytes("https://news.google.com/rss/search?q=test", pacer=None)
+    assert data == b"<rss/>"
+    assert calls["count"] == 2
+    assert sleeps == [3.0]
+
+
+def test_fetch_single_source_falls_back_on_primary_429(monkeypatch) -> None:
+    sample_bing_rss = b"""<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel>
+  <item>
+    <title>Global Macro Outlook 2027 - J.P. Morgan</title>
+    <link>http://www.bing.com/news/apiclick.aspx?ref=FexRss&amp;url=https%3a%2f%2fwww.jpmorgan.com%2finsights%2fmacro-2027</link>
+    <pubDate>Sat, 28 Nov 2026 12:00:00 GMT</pubDate>
+    <description>J.P. Morgan research expects steady 2.4% growth.</description>
+  </item>
+</channel></rss>"""
+
+    def fake_fetch(url: str, **kwargs) -> bytes:
+        if "news.google.com" in url:
+            raise urllib.error.HTTPError(url, 429, "Too Many Requests", hdrs=None, fp=io.BytesIO(b""))
+        return sample_bing_rss
+
+    monkeypatch.setattr("pipeline.ingest.fetch_bytes", fake_fetch)
+
+    cfg = {
+        "id": "jp_morgan",
+        "name": "摩根大通 J.P. Morgan",
+        "short_name": "摩根大通",
+        "camp": "wall_street",
+        "kind": "rss",
+        "url": "https://news.google.com/rss/search?q=site:jpmorgan.com/insights",
+        "fallback_rss": "https://www.bing.com/news/search?q=site:jpmorgan.com/insights&format=rss",
+        "max_items": 15,
+        "enabled": True,
+    }
+    items, status = fetch_single_source(cfg)
+    assert status.status == "ok"
+    assert status.fetched_count == 1
+    assert items[0].url == "https://www.jpmorgan.com/insights/macro-2027"
+    assert items[0].title == "Global Macro Outlook 2027"
+
+
+def test_host_pacer_enforces_spacing_per_host(monkeypatch) -> None:
+    now = {"t": 100.0}
+    slept: list[float] = []
+
+    def fake_monotonic() -> float:
+        return now["t"]
+
+    def fake_sleep(sec: float) -> None:
+        slept.append(round(sec, 2))
+        now["t"] += sec
+
+    monkeypatch.setattr("pipeline.ingest.time.monotonic", fake_monotonic)
+    monkeypatch.setattr("pipeline.ingest.time.sleep", fake_sleep)
+
+    pacer = _HostPacer({"news.google.com": 1.5}, default_interval=0.2)
+    pacer.wait("news.google.com")
+    pacer.wait("www.bing.com")
+    now["t"] += 0.5
+    pacer.wait("news.google.com")
+    assert slept == [1.0]

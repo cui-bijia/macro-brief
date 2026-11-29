@@ -7,8 +7,11 @@ import html
 import json
 from pathlib import Path
 import re
+import threading
+import time
 from typing import Any
-from urllib.parse import urljoin
+import urllib.error
+from urllib.parse import parse_qs, urljoin, urlsplit
 import urllib.request
 import xml.etree.ElementTree as ET
 
@@ -36,6 +39,56 @@ DEFAULT_HEADERS = {
     ),
     "Accept-Language": "zh-CN,zh;q=0.9,en-US;q=0.8,en;q=0.7",
 }
+
+RETRYABLE_HTTP_CODES = {429, 500, 502, 503, 504}
+HOST_MIN_INTERVALS: dict[str, float] = {
+    "news.google.com": 1.6,
+    "www.bing.com": 0.6,
+}
+DEFAULT_HOST_INTERVAL = 0.25
+
+
+class _HostPacer:
+    """Serialize and pace outbound requests per host to prevent burst HTTP 429s."""
+
+    def __init__(self, host_intervals: dict[str, float] | None = None, default_interval: float = DEFAULT_HOST_INTERVAL) -> None:
+        self._host_intervals = host_intervals if host_intervals is not None else dict(HOST_MIN_INTERVALS)
+        self._default_interval = default_interval
+        self._guard = threading.Lock()
+        self._locks: dict[str, threading.Lock] = {}
+        self._last_at: dict[str, float] = {}
+
+    def wait(self, host: str) -> None:
+        key = host.lower()
+        interval = self._host_intervals.get(key, self._default_interval)
+        if interval <= 0:
+            return
+        with self._guard:
+            host_lock = self._locks.setdefault(key, threading.Lock())
+        with host_lock:
+            now = time.monotonic()
+            prev = self._last_at.get(key)
+            if prev is not None:
+                remaining = interval - (now - prev)
+                if remaining > 0:
+                    time.sleep(remaining)
+            self._last_at[key] = time.monotonic()
+
+
+_HOST_PACER = _HostPacer()
+
+
+def unwrap_redirect_url(raw_link: str) -> str:
+    """Unwrap Bing News RSS apiclick.aspx redirect URLs to their clean destination URL."""
+    link = raw_link.strip()
+    if not link:
+        return ""
+    parts = urlsplit(link)
+    if parts.netloc.lower().endswith("bing.com") and "apiclick.aspx" in parts.path.lower():
+        target = parse_qs(parts.query).get("url", [""])[0].strip()
+        if target.startswith(("http://", "https://")):
+            return target
+    return link
 
 
 def strip_html(raw: str) -> str:
@@ -77,10 +130,40 @@ def parse_timestamp(raw: str | None) -> str:
     return now_utc_iso()
 
 
-def fetch_bytes(url: str, timeout: int = 18) -> bytes:
-    req = urllib.request.Request(url, headers=DEFAULT_HEADERS)
-    with urllib.request.urlopen(req, timeout=timeout) as resp:
-        return resp.read()
+def fetch_bytes(
+    url: str,
+    timeout: int = 18,
+    max_retries: int = 3,
+    backoff_base: float = 2.0,
+    pacer: _HostPacer | None = _HOST_PACER,
+) -> bytes:
+    host = urlsplit(url).netloc.lower()
+    last_exc: Exception | None = None
+    for attempt in range(max_retries):
+        if pacer is not None and host:
+            pacer.wait(host)
+        req = urllib.request.Request(url, headers=DEFAULT_HEADERS)
+        try:
+            with urllib.request.urlopen(req, timeout=timeout) as resp:
+                return resp.read()
+        except urllib.error.HTTPError as exc:
+            last_exc = exc
+            if exc.code in RETRYABLE_HTTP_CODES and attempt < max_retries - 1:
+                retry_after_raw = exc.headers.get("Retry-After") if exc.headers else None
+                delay = backoff_base * (2 ** attempt)
+                if retry_after_raw and retry_after_raw.strip().isdigit():
+                    delay = min(12.0, max(delay, float(retry_after_raw.strip())))
+                time.sleep(delay)
+                continue
+            raise
+        except (urllib.error.URLError, TimeoutError) as exc:
+            last_exc = exc
+            if attempt < max_retries - 1:
+                time.sleep(backoff_base * (2 ** attempt))
+                continue
+            raise
+    assert last_exc is not None
+    raise last_exc
 
 
 def parse_rss_bytes(raw_xml: bytes, source_cfg: dict[str, Any]) -> list[SourceItem]:
@@ -94,14 +177,20 @@ def parse_rss_bytes(raw_xml: bytes, source_cfg: dict[str, Any]) -> list[SourceIt
         if not raw_title or not raw_link:
             continue
         title = clean_source_suffix(raw_title)
-        if not title or title.lower() in {"videos", "insights", "research"}:
+        if not title or title.lower() in {
+            "videos",
+            "insights",
+            "research",
+            "what we do",
+            "blackrock investment institute videos",
+        }:
             continue
         desc = strip_html(node.findtext("description") or "")
         # Remove repetitive title echo inside Google News descriptions
         if desc.lower().startswith(title.lower()):
             desc = desc[len(title):].strip(" -–—|")
         pub_at = parse_timestamp(node.findtext("pubDate"))
-        url = canonicalize_url(raw_link)
+        url = canonicalize_url(unwrap_redirect_url(raw_link))
         items.append(
             SourceItem(
                 id=make_item_id(url, title),
@@ -201,6 +290,15 @@ def parse_morgan_stanley_html(raw_bytes: bytes, source_cfg: dict[str, Any]) -> l
     return items
 
 
+def _fallback_rss_urls(source_cfg: dict[str, Any]) -> list[str]:
+    raw = source_cfg.get("fallback_rss")
+    if isinstance(raw, str) and raw.strip():
+        return [raw.strip()]
+    if isinstance(raw, list):
+        return [u.strip() for u in raw if isinstance(u, str) and u.strip()]
+    return []
+
+
 def fetch_single_source(source_cfg: dict[str, Any]) -> tuple[list[SourceItem], SourceRunStatus]:
     if not source_cfg.get("enabled", True):
         return [], SourceRunStatus(
@@ -211,36 +309,66 @@ def fetch_single_source(source_cfg: dict[str, Any]) -> tuple[list[SourceItem], S
             fetched_count=0,
         )
     kind = source_cfg["kind"]
+    min_items = int(source_cfg.get("min_items", 1))
+    primary_items: list[SourceItem] = []
+    primary_error = ""
+
     try:
         raw = fetch_bytes(source_cfg["url"])
         if kind == "rss":
-            items = parse_rss_bytes(raw, source_cfg)
+            primary_items = parse_rss_bytes(raw, source_cfg)
         elif kind == "cctv_jsonp":
-            items = parse_cctv_jsonp_bytes(raw, source_cfg)
+            primary_items = parse_cctv_jsonp_bytes(raw, source_cfg)
         elif kind == "ms_html":
-            items = parse_morgan_stanley_html(raw, source_cfg)
-            if not items and source_cfg.get("fallback_rss"):
-                fb_raw = fetch_bytes(source_cfg["fallback_rss"])
-                items = parse_rss_bytes(fb_raw, source_cfg)
+            primary_items = parse_morgan_stanley_html(raw, source_cfg)
         else:
             raise ValueError(f"Unsupported source kind: {kind}")
 
-        return items, SourceRunStatus(
+        if len(primary_items) >= min_items:
+            return primary_items, SourceRunStatus(
+                source_id=source_cfg["id"],
+                source_name=source_cfg["name"],
+                camp=source_cfg["camp"],
+                status="ok",
+                fetched_count=len(primary_items),
+            )
+    except Exception as exc:
+        primary_error = str(exc)[:200]
+
+    fallback_error = ""
+    for fb_url in _fallback_rss_urls(source_cfg):
+        try:
+            fb_raw = fetch_bytes(fb_url)
+            fb_items = parse_rss_bytes(fb_raw, source_cfg)
+            if fb_items:
+                return fb_items, SourceRunStatus(
+                    source_id=source_cfg["id"],
+                    source_name=source_cfg["name"],
+                    camp=source_cfg["camp"],
+                    status="ok",
+                    fetched_count=len(fb_items),
+                )
+        except Exception as fb_exc:
+            fallback_error = str(fb_exc)[:200]
+
+    if primary_items:
+        return primary_items, SourceRunStatus(
             source_id=source_cfg["id"],
             source_name=source_cfg["name"],
             camp=source_cfg["camp"],
             status="ok",
-            fetched_count=len(items),
+            fetched_count=len(primary_items),
         )
-    except Exception as exc:
-        return [], SourceRunStatus(
-            source_id=source_cfg["id"],
-            source_name=source_cfg["name"],
-            camp=source_cfg["camp"],
-            status="error",
-            fetched_count=0,
-            error_message=str(exc)[:200],
-        )
+
+    err_msg = primary_error or fallback_error or "No items fetched from primary or fallback feeds"
+    return [], SourceRunStatus(
+        source_id=source_cfg["id"],
+        source_name=source_cfg["name"],
+        camp=source_cfg["camp"],
+        status="error",
+        fetched_count=0,
+        error_message=err_msg[:200],
+    )
 
 
 def deduplicate_items(items: list[SourceItem]) -> list[SourceItem]:
