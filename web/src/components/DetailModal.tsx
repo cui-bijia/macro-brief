@@ -4,7 +4,7 @@ import type { SourceItem, SpecialReport } from '../types/brief';
 import { formatShortDate, getCampMeta, getStanceLabel, parseSimpleMarkdown } from '../utils/format';
 
 function renderInlineMarkdown(text: string): ReactNode[] {
-  const tokens = text.split(/(\*\*[^*]+\*\*|`[^`]+`)/g);
+  const tokens = text.split(/(\*\*[^*]+\*\*|`[^`]+`|\[[^\]]+\]\(https?:\/\/[^)\s]+\))/g);
   return tokens.map((tok, idx) => {
     if (tok.startsWith('**') && tok.endsWith('**') && tok.length > 4) {
       return (
@@ -22,6 +22,22 @@ function renderInlineMarkdown(text: string): ReactNode[] {
         >
           {tok.slice(1, -1)}
         </code>
+      );
+    }
+    const linkMatch = /^\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)$/.exec(tok);
+    if (linkMatch) {
+      return (
+        <a
+          key={idx}
+          href={linkMatch[2]}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="inline-flex items-center gap-0.5 font-medium underline underline-offset-2 hover:opacity-80"
+          style={{ color: 'var(--accent-ws)' }}
+        >
+          {linkMatch[1]}
+          <ExternalLink className="h-3 w-3 shrink-0" aria-hidden="true" />
+        </a>
       );
     }
     return <span key={idx}>{tok}</span>;

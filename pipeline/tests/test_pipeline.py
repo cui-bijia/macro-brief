@@ -273,3 +273,57 @@ def test_host_pacer_enforces_spacing_per_host(monkeypatch) -> None:
     now["t"] += 0.5
     pacer.wait("news.google.com")
     assert slept == [1.0]
+
+
+def test_smart_mining_classification_and_dual_brief(tmp_path: Path, monkeypatch) -> None:
+    monkeypatch.delenv("GEMINI_API_KEY", raising=False)
+
+    assert "智能矿山" in classify_topics("Autonomous Mining Truck Fleet Cuts Cost 15%", "Open-pit haulage AI")
+    assert "智能矿山" in classify_topics("国家矿山安全监察局推进非煤矿山智能化建设", "无人驾驶矿卡规模化落地")
+    assert "智能矿山" not in classify_topics("This outlook is mine to share", "General commentary")
+
+    global_item = SourceItem(
+        id="mg-1",
+        camp="mining_global",
+        source_id="global_mining_reports",
+        source_name="国际矿业咨询研报",
+        short_name="国际矿业研报",
+        title="Harnessing AI to make mining safer",
+        title_zh="",
+        url="https://www.mckinsey.com/industries/metals-and-mining/our-insights/harnessing-ai",
+        published_at="2026-11-26T09:00:00Z",
+        raw_snippet="AI predictive maintenance lifts EBITDA by 10%.",
+        topics=["智能矿山"],
+    )
+    china_item = SourceItem(
+        id="mc-1",
+        camp="mining_china",
+        source_id="cn_smart_mining_policy",
+        source_name="中国矿山安监与政策",
+        short_name="矿山政策",
+        title="国家矿山安全监察局印发非煤矿山智能化建设指南",
+        title_zh="国家矿山安全监察局印发非煤矿山智能化建设指南",
+        url="https://www.chinamine-safety.gov.cn/example",
+        published_at="2026-11-27T09:00:00Z",
+        raw_snippet="推动全国煤矿智能化产能占比不低于60%，无人驾驶矿卡超4000台。",
+        topics=["智能矿山"],
+    )
+    items_path = tmp_path / "items.json"
+    items_path.write_text(json.dumps([global_item.to_dict(), china_item.to_dict()], ensure_ascii=False), encoding="utf-8")
+    health_path = tmp_path / "health.json"
+    health_path.write_text("[]", encoding="utf-8")
+    specials_dir = tmp_path / "specials"
+    specials_dir.mkdir()
+
+    bundle = run_analyze(
+        items_path=items_path,
+        health_path=health_path,
+        briefs_path=tmp_path / "briefs.json",
+        specials_dir=specials_dir,
+        bundle_path=tmp_path / "site-bundle.json",
+    )
+    assert validate_site_bundle(bundle) == []
+    assert bundle["stats"]["smart_mining_count"] == 2
+    mining_briefs = [b for b in bundle["dual_briefs"] if b["topic"] == "智能矿山"]
+    assert len(mining_briefs) == 1
+    assert "全球与中国双视角" in mining_briefs[0]["headline"]

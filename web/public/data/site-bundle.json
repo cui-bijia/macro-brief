@@ -1,13 +1,14 @@
 {
-  "generated_at": "2026-11-29T04:21:04Z",
+  "generated_at": "2026-11-29T04:31:19Z",
   "analysis_mode": "rule-engine",
   "stats": {
-    "total_items": 115,
+    "total_items": 169,
     "wall_street_count": 63,
     "china_official_count": 52,
+    "smart_mining_count": 54,
     "personal_import_count": 0,
-    "dual_brief_count": 6,
-    "special_count": 1
+    "dual_brief_count": 7,
+    "special_count": 2
   },
   "topics": [
     "利率与央行",
@@ -15,7 +16,8 @@
     "AI与科技",
     "股市与资产配置",
     "能源与大宗",
-    "地缘与贸易"
+    "地缘与贸易",
+    "智能矿山"
   ],
   "source_health": [
     {
@@ -81,6 +83,38 @@
       "status": "ok",
       "fetched_count": 18,
       "error_message": ""
+    },
+    {
+      "source_id": "global_smart_mining",
+      "source_name": "全球智能矿山前沿",
+      "camp": "mining_global",
+      "status": "ok",
+      "fetched_count": 15,
+      "error_message": ""
+    },
+    {
+      "source_id": "global_mining_reports",
+      "source_name": "国际矿业咨询研报 (McKinsey/Deloitte/PwC/IEA)",
+      "camp": "mining_global",
+      "status": "ok",
+      "fetched_count": 12,
+      "error_message": ""
+    },
+    {
+      "source_id": "cn_smart_mining_policy",
+      "source_name": "中国矿山安监与政策",
+      "camp": "mining_china",
+      "status": "ok",
+      "fetched_count": 15,
+      "error_message": ""
+    },
+    {
+      "source_id": "cn_smart_mining_industry",
+      "source_name": "中国智能矿山与无人矿卡",
+      "camp": "mining_china",
+      "status": "ok",
+      "fetched_count": 15,
+      "error_message": ""
     }
   ],
   "dual_briefs": [
@@ -88,7 +122,7 @@
       "id": "3cd8e70171d1007f",
       "topic": "宏观与增长",
       "headline": "宏观与增长：高盛、摩根大通 vs 央视经济 双视角聚焦",
-      "updated_at": "2026-11-29T04:21:04Z",
+      "updated_at": "2026-11-29T04:31:19Z",
       "wall_street_angle": "高盛、摩根大通近期在「宏观与增长」方向重点讨论：《European Stocks Are Forecast to Rise in 2027 Even as Earnings Growth Slows》；《The Outlook for Retail Stocks as Black Friday Approaches》。核心偏重全球资产定价、市场波动应对与跨区配置风险。",
       "china_official_angle": "央视经济同期围绕「宏观与增长」重点释放：《大幅提升、高速增长！ “数”看中国经济肌体中稳稳生长的市场活力》；《三个维度透视前10个月规上工业利润走势》。核心偏重宏观基本面韧性、政策落地节奏与实体产业数据。",
       "divergence_note": "外资机构侧重市场预期交易与全球传导链条，国内权威口径侧重中长期政策落地与实体经济指标；建议结合下方两方一手原文交叉核对时间差与数据基数。",
@@ -110,10 +144,35 @@
       "is_ai_generated": false
     },
     {
+      "id": "21b400ab949c5a77",
+      "topic": "智能矿山",
+      "headline": "智能矿山：全球矿业 vs 矿山政策、中国矿山 全球与中国双视角",
+      "updated_at": "2026-11-29T04:31:19Z",
+      "wall_street_angle": "全球矿业前沿与国际研报（全球矿业）近期聚焦：《EACON announces significant ORCASTRA upgrades plus new mining AI agent - International Mining》；《EACON Group (SEHK:7687) Signed An Autonomous Mining Agreement - Yahoo Finance》。核心偏重矿山 AI 安全与降本、自动化采运装备（AHS）、关键矿产与 IT/OT 融合。",
+      "china_official_angle": "中国矿山政策与产业一线（矿山政策、中国矿山）同期聚焦：《兰花集团伯方煤矿系统化推进智慧矿山建设》；《国家矿山安监局答海报新闻：培育和开放“智慧矿山建设”场景，推动人工智能等新技术落地 - 海报新闻》。核心偏重国家矿山安监局智能化标准落地、露天矿无人驾驶矿卡集群与井下减人增安。",
+      "divergence_note": "海外巨头与国际咨询（McKinsey/Deloitte/PwC/IEA）偏重存量大型矿山单点 ROI、AI 选矿与预测性维护及脱碳；中国路径在顶层安全政策强牵引下，露天矿新能源无人矿卡集群与智能化煤矿规模化落地节奏领先全球。",
+      "watch_points": [
+        "重点跟踪全球无人矿卡（AHS）出货量与中国煤矿/非煤矿山智能化常态化运行率",
+        "对照《金属非金属矿山智能化建设指南（2025年版）》与中国露天矿无人矿卡商业化进展",
+        "点击顶部/底部「智能矿山」专栏，可一键查阅全球与中国动态流及精选权威研报专刊"
+      ],
+      "wall_street_item_ids": [
+        "3781a3de55521355",
+        "13ec2e46e9d26871",
+        "8bdc64fc265e00ef"
+      ],
+      "china_official_item_ids": [
+        "7a4ea994d00bd3f5",
+        "bc23e20e6372daee",
+        "caf3fcb6c8cc4ac6"
+      ],
+      "is_ai_generated": false
+    },
+    {
       "id": "6cef72fec3cd54c0",
       "topic": "AI与科技",
       "headline": "AI与科技：高盛、摩根士丹利 vs 央视经济、央视财经 双视角聚焦",
-      "updated_at": "2026-11-29T04:21:04Z",
+      "updated_at": "2026-11-29T04:31:19Z",
       "wall_street_angle": "高盛、摩根士丹利近期在「AI与科技」方向重点讨论：《What Will Determine the Durability of the AI Investment Cycle?》；《Is the AI Investment Cycle Durable?》。核心偏重全球资产定价、市场波动应对与跨区配置风险。",
       "china_official_angle": "央视经济、央视财经同期围绕「AI与科技」重点释放：《从手工取样到智能智造 仿真花“开”出亿级大市场》；《冬菜上市“蔬”写乡村新“途”景 科技支撑成为蔬菜产业提质增效“新引擎”》。核心偏重宏观基本面韧性、政策落地节奏与实体产业数据。",
       "divergence_note": "外资机构侧重市场预期交易与全球传导链条，国内权威口径侧重中长期政策落地与实体经济指标；建议结合下方两方一手原文交叉核对时间差与数据基数。",
@@ -130,7 +189,7 @@
       "china_official_item_ids": [
         "bbee87d58392897f",
         "500c152cf06b3068",
-        "fa8c8031049f21ba"
+        "78a11682d7cb52aa"
       ],
       "is_ai_generated": false
     },
@@ -138,9 +197,9 @@
       "id": "7ca321248b23afce",
       "topic": "股市与资产配置",
       "headline": "股市与资产配置：高盛 vs 央视财经 双视角聚焦",
-      "updated_at": "2026-11-29T04:21:04Z",
+      "updated_at": "2026-11-29T04:31:19Z",
       "wall_street_angle": "高盛近期在「股市与资产配置」方向重点讨论：《How Hedge Funds Are Navigating Stock Market Volatility》；《Japanese Stocks Are Projected to Rally Again in the Coming Year》。核心偏重全球资产定价、市场波动应对与跨区配置风险。",
-      "china_official_angle": "央视财经同期围绕「股市与资产配置」重点释放：《[天下财经]记者观察：稳股市“国家队”和长钱怎么发力？》；《冬菜上市“蔬”写乡村新“途”景 科技支撑成为蔬菜产业提质增效“新引擎”》。核心偏重宏观基本面韧性、政策落地节奏与实体产业数据。",
+      "china_official_angle": "央视财经同期围绕「股市与资产配置」重点释放：《冬菜上市“蔬”写乡村新“途”景 科技支撑成为蔬菜产业提质增效“新引擎”》。核心偏重宏观基本面韧性、政策落地节奏与实体产业数据。",
       "divergence_note": "外资机构侧重市场预期交易与全球传导链条，国内权威口径侧重中长期政策落地与实体经济指标；建议结合下方两方一手原文交叉核对时间差与数据基数。",
       "watch_points": [
         "重点跟踪「股市与资产配置」后续官方月度数据与投行下一次展望修正",
@@ -153,7 +212,6 @@
         "3ba73ccfc48572c0"
       ],
       "china_official_item_ids": [
-        "4a2b7fdbdbb48247",
         "500c152cf06b3068"
       ],
       "is_ai_generated": false
@@ -161,14 +219,14 @@
     {
       "id": "560b57953c1de9e5",
       "topic": "地缘与贸易",
-      "headline": "地缘与贸易：摩根士丹利、高盛、贝莱德 vs 央视经济 双视角聚焦",
-      "updated_at": "2026-11-29T04:21:04Z",
+      "headline": "地缘与贸易：摩根士丹利、高盛、贝莱德 vs 央视财经、央视经济 双视角聚焦",
+      "updated_at": "2026-11-29T04:31:19Z",
       "wall_street_angle": "摩根士丹利、高盛、贝莱德近期在「地缘与贸易」方向重点讨论：《AI Investing After the Midterms Dip》；《The US Midterms: Reshaping the Stock Market》。核心偏重全球资产定价、市场波动应对与跨区配置风险。",
-      "china_official_angle": "央视经济同期围绕「地缘与贸易」重点释放：《黄河流域9省区进出口总值连续20个月超5000亿元》；《国际科技创新中心指数2026发布 北京首次跃升全球第二》。核心偏重宏观基本面韧性、政策落地节奏与实体产业数据。",
+      "china_official_angle": "央视财经、央视经济同期围绕「地缘与贸易」重点释放：《[正点财经]马斯克：SpaceX未来市值可能达当前全球经济规模百万倍》；《黄河流域9省区进出口总值连续20个月超5000亿元》。核心偏重宏观基本面韧性、政策落地节奏与实体产业数据。",
       "divergence_note": "外资机构侧重市场预期交易与全球传导链条，国内权威口径侧重中长期政策落地与实体经济指标；建议结合下方两方一手原文交叉核对时间差与数据基数。",
       "watch_points": [
         "核对双方最新引用的量化指标：20个月, 5000亿元, 10个月, 6.26万亿元",
-        "对比 摩根士丹利 原文假设与 央视经济 政策表述是否存在预期差",
+        "对比 摩根士丹利 原文假设与 央视财经 政策表述是否存在预期差",
         "如需深度研判，可将相关原文导出 Google Docs 后由本地 Antigravity 生成深度专刊"
       ],
       "wall_street_item_ids": [
@@ -177,9 +235,9 @@
         "af55d53b6e85ce38"
       ],
       "china_official_item_ids": [
+        "7efc57c9419a720c",
         "62e4a4a26aac39e6",
-        "78a11682d7cb52aa",
-        "85bc0c7e4defa7c0"
+        "78a11682d7cb52aa"
       ],
       "is_ai_generated": false
     },
@@ -187,7 +245,7 @@
       "id": "ddb95aaf68fb8803",
       "topic": "能源与大宗",
       "headline": "能源与大宗：摩根大通、高盛 vs 统计局/央行、央视经济 双视角聚焦",
-      "updated_at": "2026-11-29T04:21:04Z",
+      "updated_at": "2026-11-29T04:31:19Z",
       "wall_street_angle": "摩根大通、高盛近期在「能源与大宗」方向重点讨论：《What El Niño Means for Markets, Businesses and Investors》；《Oil Is Estimated to Ease in 2027 as Suppliers Adapt to Hormuz Disruption》。核心偏重全球资产定价、市场波动应对与跨区配置风险。",
       "china_official_angle": "统计局/央行、央视经济同期围绕「能源与大宗」重点释放：《流通领域重要生产资料市场价格变动情况》；《国家统计局：1—10月份规模以上工业企业利润保持较快增长》。核心偏重宏观基本面韧性、政策落地节奏与实体产业数据。",
       "divergence_note": "外资机构侧重市场预期交易与全球传导链条，国内权威口径侧重中长期政策落地与实体经济指标；建议结合下方两方一手原文交叉核对时间差与数据基数。",
@@ -212,7 +270,7 @@
       "id": "44d383bb145b989b",
       "topic": "利率与央行",
       "headline": "利率与央行：桥水 vs 央视经济 双视角聚焦",
-      "updated_at": "2026-11-29T04:21:04Z",
+      "updated_at": "2026-11-29T04:31:19Z",
       "wall_street_angle": "桥水近期在「利率与央行」方向重点讨论：《Tracking and Assessing Monetary Policy 3 Around the World - Bridgewater Associates》；《Yield Curve Control: What It Is, Who Is Doing It, and What It Means - Bridgewater Associates》。核心偏重全球资产定价、市场波动应对与跨区配置风险。",
       "china_official_angle": "央视经济同期围绕「利率与央行」重点释放：《事关存贷款利率，央行最新发布！》。核心偏重宏观基本面韧性、政策落地节奏与实体产业数据。",
       "divergence_note": "外资机构侧重市场预期交易与全球传导链条，国内权威口径侧重中长期政策落地与实体经济指标；建议结合下方两方一手原文交叉核对时间差与数据基数。",
@@ -361,6 +419,30 @@
       "is_ai_summarized": false
     },
     {
+      "id": "c126137c1e69344a",
+      "camp": "china_official",
+      "source_id": "cctv_finance_rss",
+      "source_name": "央视财经宏观",
+      "short_name": "央视财经",
+      "title": "[天下财经]美国调查驾照信息泄露事件 或涉及上千万人 - 央视影音",
+      "title_zh": "[天下财经]美国调查驾照信息泄露事件 或涉及上千万人 - 央视影音",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORzhJbl9iSTYwSEN2U3JwTWVzdVRzdXktbHVHQWtXaFBzTWJ4b2F6R3VLWDBlV3BGaWJhUjVPbEdVVktmNXhmVXlSajROV2c4Y2dxUVctbWtSLU1aSmRlRmVxLWNCMkxBc2hIdGlWSGFJR0NUZjFkbTh0dnlUcElGSVJUdjNLS3pydUhaZmxlN3ZTdw",
+      "published_at": "2026-11-28T14:30:18Z",
+      "raw_snippet": "[天下财经]美国调查驾照信息泄露事件 或涉及上千万人 央视影音",
+      "topics": [
+        "宏观与增长"
+      ],
+      "summary_zh": "[天下财经]美国调查驾照信息泄露事件 或涉及上千万人 央视影音",
+      "key_points": [
+        "来源口径：央视财经宏观 · 宏观与增长",
+        "信号属性：中性跟踪观察",
+        "核心要点：[天下财经]美国调查驾照信息泄露事件 或涉及上千万人 央视影音"
+      ],
+      "metrics_cited": [],
+      "stance": "neutral",
+      "is_ai_summarized": false
+    },
+    {
       "id": "d8e0a44d4f277b15",
       "camp": "china_official",
       "source_id": "china_stats_pboc",
@@ -383,6 +465,31 @@
       ],
       "metrics_cited": [],
       "stance": "policy",
+      "is_ai_summarized": false
+    },
+    {
+      "id": "7efc57c9419a720c",
+      "camp": "china_official",
+      "source_id": "cctv_finance_rss",
+      "source_name": "央视财经宏观",
+      "short_name": "央视财经",
+      "title": "[正点财经]马斯克：SpaceX未来市值可能达当前全球经济规模百万倍",
+      "title_zh": "[正点财经]马斯克：SpaceX未来市值可能达当前全球经济规模百万倍",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1UcFdCVHF5RktEM0g3M0dNMlZLX2g0WTQ4Yk5ObkFCTnp1NlRkQWpGbUdCWjdIRVFNbE9SUm5mbXREQXdEM0ZySlJFSldJLTlfakRiRGRZY19hMklmTTlOMXJrb05xbTVPRy05Q0hhRmdwUW9yREE",
+      "published_at": "2026-11-28T09:08:00Z",
+      "raw_snippet": "央视网",
+      "topics": [
+        "宏观与增长",
+        "地缘与贸易"
+      ],
+      "summary_zh": "央视网",
+      "key_points": [
+        "来源口径：央视财经宏观 · 宏观与增长、地缘与贸易",
+        "信号属性：中性跟踪观察",
+        "核心要点：央视网"
+      ],
+      "metrics_cited": [],
+      "stance": "neutral",
       "is_ai_summarized": false
     },
     {
@@ -474,30 +581,6 @@
       "summary_zh": "央视网",
       "key_points": [
         "来源口径：央视财经宏观 · 宏观与增长",
-        "信号属性：中性跟踪观察",
-        "核心要点：央视网"
-      ],
-      "metrics_cited": [],
-      "stance": "neutral",
-      "is_ai_summarized": false
-    },
-    {
-      "id": "4a2b7fdbdbb48247",
-      "camp": "china_official",
-      "source_id": "cctv_finance_rss",
-      "source_name": "央视财经宏观",
-      "short_name": "央视财经",
-      "title": "[天下财经]记者观察：稳股市“国家队”和长钱怎么发力？",
-      "title_zh": "[天下财经]记者观察：稳股市“国家队”和长钱怎么发力？",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1EcWotYm1SakFwcUhNYXgzakhDbjlPUWxfTWhfRVUtS3c5WTZqeGNUcFNDZ0tvOTZZaXJVRWFFTVBTTDE1Q1dDQ2hQTy1YQVVfVjlqRk1kX2ZjWkh4RTVOc2pTWVdlcXdWMkJnRkNtb2RzYTM5NVE",
-      "published_at": "2026-11-28T04:28:00Z",
-      "raw_snippet": "央视网",
-      "topics": [
-        "股市与资产配置"
-      ],
-      "summary_zh": "央视网",
-      "key_points": [
-        "来源口径：央视财经宏观 · 股市与资产配置",
         "信号属性：中性跟踪观察",
         "核心要点：央视网"
       ],
@@ -634,54 +717,6 @@
       "is_ai_summarized": false
     },
     {
-      "id": "62eb17e980d56024",
-      "camp": "china_official",
-      "source_id": "cctv_finance_rss",
-      "source_name": "央视财经宏观",
-      "short_name": "央视财经",
-      "title": "[正点财经]京津冀医疗信息互通 检查检验可跨省跨院调阅",
-      "title_zh": "[正点财经]京津冀医疗信息互通 检查检验可跨省跨院调阅",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB6S25NYi1rMkEwRHdqcy0wVDVKdGFaRnVGZVQ3dDJ5QVFMU3NLRzR5dk16SjVYSW43eFlfU0hrOHhpa0pWdlVWMW1xNlFic3g1YTRveWVCT1FiREdDN2k3ZVRjM2JUMDdXZzlVRk5TTHg1ZjV3ZFE",
-      "published_at": "2026-11-28T02:36:00Z",
-      "raw_snippet": "央视网",
-      "topics": [
-        "宏观与增长"
-      ],
-      "summary_zh": "央视网",
-      "key_points": [
-        "来源口径：央视财经宏观 · 宏观与增长",
-        "信号属性：中性跟踪观察",
-        "核心要点：央视网"
-      ],
-      "metrics_cited": [],
-      "stance": "neutral",
-      "is_ai_summarized": false
-    },
-    {
-      "id": "380b71694829ba61",
-      "camp": "china_official",
-      "source_id": "cctv_finance_rss",
-      "source_name": "央视财经宏观",
-      "short_name": "央视财经",
-      "title": "[正点财经]京津冀医疗信息互通 统一数据标准 打通医疗信息壁垒",
-      "title_zh": "[正点财经]京津冀医疗信息互通 统一数据标准 打通医疗信息壁垒",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB0NUVPYzFMOGF1WDRjWFE3WnFhOE9JWjRDN2o5OWVuTEZyODNVVzRxNEFxTzRpV01KNk0zMlloY1dwVEJDZnA5c2NXekVFLU9DNXRYZzZfd0NydUZ3UFFpZEtEMldQQnBjbE9uWTRTSmdtM2RER0E",
-      "published_at": "2026-11-28T02:36:00Z",
-      "raw_snippet": "央视网",
-      "topics": [
-        "宏观与增长"
-      ],
-      "summary_zh": "央视网",
-      "key_points": [
-        "来源口径：央视财经宏观 · 宏观与增长",
-        "信号属性：中性跟踪观察",
-        "核心要点：央视网"
-      ],
-      "metrics_cited": [],
-      "stance": "neutral",
-      "is_ai_summarized": false
-    },
-    {
       "id": "ef2bf7f8fa54d5bb",
       "camp": "china_official",
       "source_id": "cctv_economy_jsonp",
@@ -784,25 +819,72 @@
       "is_ai_summarized": false
     },
     {
-      "id": "fa8c8031049f21ba",
-      "camp": "china_official",
-      "source_id": "cctv_finance_rss",
-      "source_name": "央视财经宏观",
-      "short_name": "央视财经",
-      "title": "[经济信息联播]电影修复行业观察 AI助力电影修复提效 多元化运营摊薄算力成本",
-      "title_zh": "[经济信息联播]电影修复行业观察 AI助力电影修复提效 多元化运营摊薄算力成本",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE83OW5FVmk1UW9HRGxDOGU3X05HNDFON1dvWWI2WGt3SXBqTG9ZQVp1YVU0a250QTRQUGE2TGxjWm8tN2JiS3RzdFV4VW1MOHM1ekNkUWVQdkpUTktUNzUyWEFSQk5WSWFKRWRScE9TTHVzZzdlbHc",
-      "published_at": "2026-11-27T13:20:00Z",
-      "raw_snippet": "央视网",
+      "id": "7a4ea994d00bd3f5",
+      "camp": "mining_china",
+      "source_id": "cn_smart_mining_policy",
+      "source_name": "中国矿山安监与政策",
+      "short_name": "矿山政策",
+      "title": "兰花集团伯方煤矿系统化推进智慧矿山建设",
+      "title_zh": "兰花集团伯方煤矿系统化推进智慧矿山建设",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNWllkMS13S09hRUJ2U1lFc0p6LV9WN0hnVk5EcDNzelJqWDByYThScms0WWlWbnVadW1pbWtKVmg3b3ZOX0lFTTlaclh0UnpFSkljVjNuNGw1RVEyS2ROUWYwUzJTdjhfVVViVUV4SExkQ2lzeGlWUUh3YkRXTzB6NTF3",
+      "published_at": "2026-11-27T12:14:31Z",
+      "raw_snippet": "新华网山西",
       "topics": [
-        "宏观与增长",
-        "AI与科技"
+        "智能矿山"
       ],
-      "summary_zh": "央视网",
+      "summary_zh": "新华网山西",
       "key_points": [
-        "来源口径：央视财经宏观 · 宏观与增长、AI与科技",
+        "来源口径：中国矿山安监与政策 · 智能矿山",
         "信号属性：中性跟踪观察",
-        "核心要点：央视网"
+        "核心要点：新华网山西"
+      ],
+      "metrics_cited": [],
+      "stance": "neutral",
+      "is_ai_summarized": false
+    },
+    {
+      "id": "bc23e20e6372daee",
+      "camp": "mining_china",
+      "source_id": "cn_smart_mining_industry",
+      "source_name": "中国智能矿山与无人矿卡",
+      "short_name": "中国矿山",
+      "title": "国家矿山安监局答海报新闻：培育和开放“智慧矿山建设”场景，推动人工智能等新技术落地 - 海报新闻",
+      "title_zh": "国家矿山安监局答海报新闻：培育和开放“智慧矿山建设”场景，推动人工智能等新技术落地 - 海报新闻",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5NYTBQd3NMNjZxOVBUQ0FCdUViV3RZdTBZQUl5WEgtVTVodVB3OFhyYlJvc21ZMW9Oc0JzQ2o5WV9zWWJyQVBPLWd1VXBPME0",
+      "published_at": "2026-11-27T11:52:00Z",
+      "raw_snippet": "国家矿山安监局答海报新闻：培育和开放“智慧矿山建设”场景，推动人工智能等新技术落地 海报新闻",
+      "topics": [
+        "智能矿山"
+      ],
+      "summary_zh": "国家矿山安监局答海报新闻：培育和开放“智慧矿山建设”场景，推动人工智能等新技术落地 海报新闻",
+      "key_points": [
+        "来源口径：中国智能矿山与无人矿卡 · 智能矿山",
+        "信号属性：中性跟踪观察",
+        "核心要点：国家矿山安监局答海报新闻：培育和开放“智慧矿山建设”场景，推动人工智能等新技术落地 海报新闻"
+      ],
+      "metrics_cited": [],
+      "stance": "neutral",
+      "is_ai_summarized": false
+    },
+    {
+      "id": "caf3fcb6c8cc4ac6",
+      "camp": "mining_china",
+      "source_id": "cn_smart_mining_policy",
+      "source_name": "中国矿山安监与政策",
+      "short_name": "矿山政策",
+      "title": "国家矿山安全监察局有关负责人就矿山领域标志性重大应用场景答记者问 - 国家矿山安全监察局",
+      "title_zh": "国家矿山安全监察局有关负责人就矿山领域标志性重大应用场景答记者问 - 国家矿山安全监察局",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNOXo1UjdEVG9fM1lOcmYybmx6Z1BKdkQtTF9HVmp6S3BoczI1TEtDUTZqVVVEeWpsX2JaTjZwVVBmbjFLY0t4ekh0akxmVThSYmxHcjE5dG45NEdnZ1ItbnJJSVRaVnRfWnlWMnhCRGZEYkFfcktxUlNyWktGcVIxMkVvSQ",
+      "published_at": "2026-11-27T11:08:00Z",
+      "raw_snippet": "国家矿山安全监察局有关负责人就矿山领域标志性重大应用场景答记者问 国家矿山安全监察局",
+      "topics": [
+        "智能矿山"
+      ],
+      "summary_zh": "国家矿山安全监察局有关负责人就矿山领域标志性重大应用场景答记者问 国家矿山安全监察局",
+      "key_points": [
+        "来源口径：中国矿山安监与政策 · 智能矿山",
+        "信号属性：中性跟踪观察",
+        "核心要点：国家矿山安全监察局有关负责人就矿山领域标志性重大应用场景答记者问 国家矿山安全监察局"
       ],
       "metrics_cited": [],
       "stance": "neutral",
@@ -873,11 +955,12 @@
       "raw_snippet": "国家统计局工业司首席统计师于卫宁解读2026年1—10月份工业企业利润数据。1—10月份，全国工业生产总体平稳，新动能快速成长，带动规模以上工业企业利润同比增长16.0%，较1—9月份加快0.5个百分点，今年以来继续保持两位数增长。从三大门类看，采矿业利润增长38.8%，制造业利润增长17.5%，电力、热力、燃气及水生产和供应业利润下降14.8%。10月份，全国规模以上工业企业利润同比增长20.1%，较9月份加快5.7个百分点。",
       "topics": [
         "宏观与增长",
-        "能源与大宗"
+        "能源与大宗",
+        "智能矿山"
       ],
       "summary_zh": "国家统计局工业司首席统计师于卫宁解读2026年1—10月份工业企业利润数据。1—10月份，全国工业生产总体平稳，新动能快速成长，带动规模以上工业企业利润同比增长16.0%，较1—9月份加快0.5个百分点，今年以来继续保持两位数增长。从三大门类看，采矿业利润增长38.8%，制造业利润增长17.5%，电力、热力、燃气及水生产和供应业利润下降14.8%。10月份，全国规模以上工业企业… 披露关键数据：16.0%, 0.5个百分点, 38.8%, 17.5%。",
       "key_points": [
-        "来源口径：央视网经济频道 · 宏观与增长、能源与大宗",
+        "来源口径：央视网经济频道 · 宏观与增长、能源与大宗、智能矿山",
         "信号属性：政策与官方数据口径",
         "核心要点：国家统计局工业司首席统计师于卫宁解读2026年1—10月份工业企业利润数据。1—10月份，全国工业生产总体平稳，新动能快速成长，带动规模以上工业企业利润同比增长16.0%，较1—9月份加快0.5个百分点，今年以来继续保持两位数增长。从三大门类看，采矿业利润增长38.8%，制造业利",
         "文中明确数字：16.0%, 0.5个百分点, 38.8%, 17.5%"
@@ -920,6 +1003,30 @@
       "is_ai_summarized": false
     },
     {
+      "id": "3781a3de55521355",
+      "camp": "mining_global",
+      "source_id": "global_smart_mining",
+      "source_name": "全球智能矿山前沿",
+      "short_name": "全球矿业",
+      "title": "EACON announces significant ORCASTRA upgrades plus new mining AI agent - International Mining",
+      "title_zh": "[全球矿业] EACON announces significant ORCASTRA upgrades plus new mining AI agent - International Mining",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOR3BTS0dBMnJoSnlUTTBuR2N4YlVxYkJ5TVlDLVVScnJ1ZFVkc3UxOGh6R3paZ29PU1pHaF9qSHNqd201UXlYYjJ6RGFPZXhuOU1WdENpMjNOelI0clhQR1pXakpTbzhwaGxjNU1oVFJlUWtHWXVCWHczeldTaUh2R1JYS3dPLVZPQ3J4Q2dIMEJYOHJHTUpuSktBU0NKR0IydVlTandYUQ",
+      "published_at": "2026-11-27T06:06:42Z",
+      "raw_snippet": "EACON announces significant ORCASTRA upgrades plus new mining AI agent International Mining",
+      "topics": [
+        "智能矿山"
+      ],
+      "summary_zh": "全球智能矿山前沿聚焦「智能矿山」，倾向中性跟踪观察。原文摘要：EACON announces significant ORCASTRA upgrades plus new mining AI agent International Mining",
+      "key_points": [
+        "机构与主题：全球智能矿山前沿 · 智能矿山",
+        "核心立场：中性跟踪观察",
+        "原文核心线索：EACON announces significant ORCASTRA upgrades plus new mining AI agent International Mining"
+      ],
+      "metrics_cited": [],
+      "stance": "neutral",
+      "is_ai_summarized": false
+    },
+    {
       "id": "2bfc59d89cf0eedd",
       "camp": "china_official",
       "source_id": "cctv_economy_jsonp",
@@ -938,6 +1045,30 @@
         "来源口径：央视网经济频道 · 宏观与增长",
         "信号属性：中性跟踪观察",
         "核心要点：当地时间11月26日，由中国企业承建的越南薄寮三期海上风电项目在试运行一个多月后正式完成移交。"
+      ],
+      "metrics_cited": [],
+      "stance": "neutral",
+      "is_ai_summarized": false
+    },
+    {
+      "id": "54a100a6e5d1d3fd",
+      "camp": "china_official",
+      "source_id": "cctv_finance_rss",
+      "source_name": "央视财经宏观",
+      "short_name": "央视财经",
+      "title": "打造消费新优势 “雄厚产业基础+完备产供链”筑牢首发经济“护城河”",
+      "title_zh": "打造消费新优势 “雄厚产业基础+完备产供链”筑牢首发经济“护城河”",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE83WWhrb3FrWnFlOVh3cmdRUVZodm16clpyUEZGTlVoSEZxSFJOZnZwa09Bb3R4MXdzT3ZSWFFxYzI4dEZBZ0tUOWk1b3BsM1lzcHdQWHg3NmZFSTZBd29TNmxzcTBnMEJISExxOFVOOUVIU0FJXzFiTw",
+      "published_at": "2026-11-27T03:29:08Z",
+      "raw_snippet": "央视网",
+      "topics": [
+        "宏观与增长"
+      ],
+      "summary_zh": "央视网",
+      "key_points": [
+        "来源口径：央视财经宏观 · 宏观与增长",
+        "信号属性：中性跟踪观察",
+        "核心要点：央视网"
       ],
       "metrics_cited": [],
       "stance": "neutral",
@@ -1045,6 +1176,54 @@
       "is_ai_summarized": false
     },
     {
+      "id": "13ec2e46e9d26871",
+      "camp": "mining_global",
+      "source_id": "global_smart_mining",
+      "source_name": "全球智能矿山前沿",
+      "short_name": "全球矿业",
+      "title": "EACON Group (SEHK:7687) Signed An Autonomous Mining Agreement - Yahoo Finance",
+      "title_zh": "[全球矿业] EACON Group (SEHK:7687) Signed An Autonomous Mining Agreement - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQdTBhVGl4ZEljMm1VQ3VOWmdMTFNLLTJZUjd4VGJrMzFKaE9fa2U4c0k2WTdSWjdtS2lpUXhNTW4tc3VkRXVpM05XZjZTenBFeFBtbEdURG84VHE4bXVhR3ZFaVAzVEJ1U0NOYmdVVzJPUURzOGxxYVhJTG9KZ0pobHFCdVpIMk9sN1lJZmlhSVBFdnM",
+      "published_at": "2026-11-26T19:14:58Z",
+      "raw_snippet": "EACON Group (SEHK:7687) Signed An Autonomous Mining Agreement Yahoo Finance",
+      "topics": [
+        "智能矿山"
+      ],
+      "summary_zh": "全球智能矿山前沿聚焦「智能矿山」，倾向中性跟踪观察。原文摘要：EACON Group (SEHK:7687) Signed An Autonomous Mining Agreement Yahoo Finance",
+      "key_points": [
+        "机构与主题：全球智能矿山前沿 · 智能矿山",
+        "核心立场：中性跟踪观察",
+        "原文核心线索：EACON Group (SEHK:7687) Signed An Autonomous Mining Agreement Yahoo Finance"
+      ],
+      "metrics_cited": [],
+      "stance": "neutral",
+      "is_ai_summarized": false
+    },
+    {
+      "id": "e8c5d5ed27cd3b6b",
+      "camp": "china_official",
+      "source_id": "cctv_finance_rss",
+      "source_name": "央视财经宏观",
+      "short_name": "央视财经",
+      "title": "第十八届猎车发展年会发布报告显示：用户体验正成为衡量汽车智能化水平重要标准",
+      "title_zh": "第十八届猎车发展年会发布报告显示：用户体验正成为衡量汽车智能化水平重要标准",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE54VFVZWTNFWTlDem5JejJ1U1VpTzRFVWVsX3hMX3VGV0gyZVllUS1veWZEMjg5aXBiVXhJVHdWLUpDX1BrSS1qa3M2S29TeHA5c01CQk5GaUJEOVpBbmtjQUNPb05PaWtpcGQyLXFKbFZ6TWRYNWlVTw",
+      "published_at": "2026-11-26T15:36:43Z",
+      "raw_snippet": "央视网",
+      "topics": [
+        "AI与科技"
+      ],
+      "summary_zh": "央视网",
+      "key_points": [
+        "来源口径：央视财经宏观 · AI与科技",
+        "信号属性：政策与官方数据口径",
+        "核心要点：央视网"
+      ],
+      "metrics_cited": [],
+      "stance": "policy",
+      "is_ai_summarized": false
+    },
+    {
       "id": "175716d01b8b5bdc",
       "camp": "china_official",
       "source_id": "china_stats_pboc",
@@ -1111,6 +1290,54 @@
         "来源口径：央视网经济频道 · 宏观与增长",
         "信号属性：政策与官方数据口径",
         "核心要点：儿童书包是中小学生日常上学必备用品，其质量安全、结构设计、背负性能、材质环保性直接关系儿童骨骼健康发育、身体舒适感与使用安全。当前儿童书包市场品牌繁多、款式丰富、价格跨度大，产品质量参差不齐，存在一定安全与使用隐患。为给家长提供科学选购参考，推动行业规范提质，中国消费者协会开展了"
+      ],
+      "metrics_cited": [],
+      "stance": "policy",
+      "is_ai_summarized": false
+    },
+    {
+      "id": "41a3e17e469d8054",
+      "camp": "mining_china",
+      "source_id": "cn_smart_mining_industry",
+      "source_name": "中国智能矿山与无人矿卡",
+      "short_name": "中国矿山",
+      "title": "bauma CHINA 2026丨山河智能：智慧矿山解决方案亮相宝马展_热点 - 红网",
+      "title_zh": "bauma CHINA 2026丨山河智能：智慧矿山解决方案亮相宝马展_热点 - 红网",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBfako3cDl0RUxQMjh1N19WVDdycDhyU1FSMGtDdHNwb3JsemxXekMxNGdHVDV2Q0FDc1NFM19LU1dBbWFPZEhoeUlHYURfNjdWRF9zUW5ac3ZSdXh1RmZEV2FjT2ZVWEtP",
+      "published_at": "2026-11-26T04:00:39Z",
+      "raw_snippet": "bauma CHINA 2026丨山河智能：智慧矿山解决方案亮相宝马展_热点 红网",
+      "topics": [
+        "智能矿山"
+      ],
+      "summary_zh": "bauma CHINA 2026丨山河智能：智慧矿山解决方案亮相宝马展_热点 红网",
+      "key_points": [
+        "来源口径：中国智能矿山与无人矿卡 · 智能矿山",
+        "信号属性：中性跟踪观察",
+        "核心要点：bauma CHINA 2026丨山河智能：智慧矿山解决方案亮相宝马展_热点 红网"
+      ],
+      "metrics_cited": [],
+      "stance": "neutral",
+      "is_ai_summarized": false
+    },
+    {
+      "id": "8a2ad39e409fcc84",
+      "camp": "mining_china",
+      "source_id": "cn_smart_mining_policy",
+      "source_name": "中国矿山安监与政策",
+      "short_name": "矿山政策",
+      "title": "《关于进一步加强智能化煤矿常态化运行的通知》解读_政策解读 - 新疆维吾尔自治区应急管理厅",
+      "title_zh": "《关于进一步加强智能化煤矿常态化运行的通知》解读_政策解读 - 新疆维吾尔自治区应急管理厅",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbVp0Nk9BX01TdldRbUYtMlpaSEJMNXdiRng5cG1iYjd1dnRpRFlEbmhfMnY3Y29Vc0pJeGQ1anZxLVJLZ1BIajg2aEJUVkU4UzZPYlJ4eEFXLXNSa2k0b2hOLVlUN2h4YU1hUDZKUzlfaGNXbmZqejRvTHpVUWJ0SXlhMUJCYzhuUTdlc1YzSkxHUQ",
+      "published_at": "2026-11-26T03:32:28Z",
+      "raw_snippet": "《关于进一步加强智能化煤矿常态化运行的通知》解读_政策解读 新疆维吾尔自治区应急管理厅",
+      "topics": [
+        "智能矿山"
+      ],
+      "summary_zh": "《关于进一步加强智能化煤矿常态化运行的通知》解读_政策解读 新疆维吾尔自治区应急管理厅",
+      "key_points": [
+        "来源口径：中国矿山安监与政策 · 智能矿山",
+        "信号属性：政策与官方数据口径",
+        "核心要点：《关于进一步加强智能化煤矿常态化运行的通知》解读_政策解读 新疆维吾尔自治区应急管理厅"
       ],
       "metrics_cited": [],
       "stance": "policy",
@@ -1213,6 +1440,78 @@
       "is_ai_summarized": false
     },
     {
+      "id": "49bfe964e2445ace",
+      "camp": "mining_china",
+      "source_id": "cn_smart_mining_policy",
+      "source_name": "中国矿山安监与政策",
+      "short_name": "矿山政策",
+      "title": "霍林郭勒：全力打造绿色智慧矿山标杆",
+      "title_zh": "霍林郭勒：全力打造绿色智慧矿山标杆",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOMFhPWHVhT0NCdXR1Tk0zZ1VJbS1PQ3VmVkpFZG5NcWpVR2k0Y0NOdE93WGFxVFBsTkdtdlFqLWtKSExuSmZoaFBLZ194Ynp5V2VLbTh5UjdqWmpjZUtMRW4xSGNzN0pTdVRkeThRZl9UV3NyV0NVZC1MRXA1OXdLTU13VQ",
+      "published_at": "2026-11-25T07:22:31Z",
+      "raw_snippet": "新华网",
+      "topics": [
+        "智能矿山"
+      ],
+      "summary_zh": "新华网",
+      "key_points": [
+        "来源口径：中国矿山安监与政策 · 智能矿山",
+        "信号属性：中性跟踪观察",
+        "核心要点：新华网"
+      ],
+      "metrics_cited": [],
+      "stance": "neutral",
+      "is_ai_summarized": false
+    },
+    {
+      "id": "8bdc64fc265e00ef",
+      "camp": "mining_global",
+      "source_id": "global_smart_mining",
+      "source_name": "全球智能矿山前沿",
+      "short_name": "全球矿业",
+      "title": "Sany unveils cab-less 100-tonne autonomous mining truck - Automotive World",
+      "title_zh": "[全球矿业] Sany unveils cab-less 100-tonne autonomous mining truck - Automotive World",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMXRiZjVKejJGUHllanpramQ3MERYbFc0MDlrYUV1OUNWVFJfNDdrNkpPMldPT0xSQVN4dDJjcXMxWkFtOFJ4M25TakFaYVYyNDR3V1ZjRHFxY1lCSzV3NzhWb01vdTlVTFVhN0pyRUlnTUoxUDhhaDZHNC1OR0lUQkxxSUR6bmtQSzlrdFp4UGZiWEVRd05YMQ",
+      "published_at": "2026-11-25T05:55:57Z",
+      "raw_snippet": "Sany unveils cab-less 100-tonne autonomous mining truck Automotive World",
+      "topics": [
+        "智能矿山"
+      ],
+      "summary_zh": "全球智能矿山前沿聚焦「智能矿山」，倾向中性跟踪观察。原文摘要：Sany unveils cab-less 100-tonne autonomous mining truck Automotive World",
+      "key_points": [
+        "机构与主题：全球智能矿山前沿 · 智能矿山",
+        "核心立场：中性跟踪观察",
+        "原文核心线索：Sany unveils cab-less 100-tonne autonomous mining truck Automotive World"
+      ],
+      "metrics_cited": [],
+      "stance": "neutral",
+      "is_ai_summarized": false
+    },
+    {
+      "id": "310359ba90b80153",
+      "camp": "mining_china",
+      "source_id": "cn_smart_mining_industry",
+      "source_name": "中国智能矿山与无人矿卡",
+      "short_name": "中国矿山",
+      "title": "从单机到成套方案临工集团以绿色智能矿山装备叩响全球市场_行业动态 - 投资界",
+      "title_zh": "从单机到成套方案临工集团以绿色智能矿山装备叩响全球市场_行业动态 - 投资界",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1IVEVqSEN2OEEwTEpVdTUzYVFINDJoX0Z1YXFxNkJweWlmcnJ4QnhTNUtqRDc4cVNtWWlzdWo0NnZadTVZaXh5dWk5WkU3YnpGODl5ajlKaGw",
+      "published_at": "2026-11-25T05:05:00Z",
+      "raw_snippet": "从单机到成套方案临工集团以绿色智能矿山装备叩响全球市场_行业动态 投资界",
+      "topics": [
+        "智能矿山"
+      ],
+      "summary_zh": "从单机到成套方案临工集团以绿色智能矿山装备叩响全球市场_行业动态 投资界",
+      "key_points": [
+        "来源口径：中国智能矿山与无人矿卡 · 智能矿山",
+        "信号属性：中性跟踪观察",
+        "核心要点：从单机到成套方案临工集团以绿色智能矿山装备叩响全球市场_行业动态 投资界"
+      ],
+      "metrics_cited": [],
+      "stance": "neutral",
+      "is_ai_summarized": false
+    },
+    {
       "id": "0aded9a106b17a98",
       "camp": "wall_street",
       "source_id": "goldman_sachs",
@@ -1231,6 +1530,30 @@
         "机构与主题：高盛 Goldman Sachs · AI与科技",
         "核心立场：中性跟踪观察",
         "原文核心线索：Goldman Sachs"
+      ],
+      "metrics_cited": [],
+      "stance": "neutral",
+      "is_ai_summarized": false
+    },
+    {
+      "id": "e3606b2ec07a7571",
+      "camp": "mining_china",
+      "source_id": "cn_smart_mining_policy",
+      "source_name": "中国矿山安监与政策",
+      "short_name": "矿山政策",
+      "title": "倪佳文：bauma CHINA 2026首启双馆联动 汇聚全球工程机械创新力量",
+      "title_zh": "倪佳文：bauma CHINA 2026首启双馆联动 汇聚全球工程机械创新力量",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNOUFVZGNOWldYVklqckQwUlZEcHBCRGVvZVEzNFVfUElWWWRXRzdlU1dmWHZDLV8xVlFXNlRXZkl0UjhETkMtNXpuMVdGRFowQUFKTnpsNVZJTVZzRy1oWTAtWDZSem56cmhEQm94bE5WbnFBeHdvdlQwYTI0aVc4ZWMyUFUyMFU",
+      "published_at": "2026-11-25T02:13:05Z",
+      "raw_snippet": "新华网",
+      "topics": [
+        "智能矿山"
+      ],
+      "summary_zh": "新华网",
+      "key_points": [
+        "来源口径：中国矿山安监与政策 · 智能矿山",
+        "信号属性：中性跟踪观察",
+        "核心要点：新华网"
       ],
       "metrics_cited": [],
       "stance": "neutral",
@@ -1307,6 +1630,30 @@
       ],
       "metrics_cited": [],
       "stance": "bullish",
+      "is_ai_summarized": false
+    },
+    {
+      "id": "981168640cd2888a",
+      "camp": "mining_global",
+      "source_id": "global_smart_mining",
+      "source_name": "全球智能矿山前沿",
+      "short_name": "全球矿业",
+      "title": "Connected Mining IoT Deployments to Double to 3.1 Million by 2030 - IoT Business News",
+      "title_zh": "[全球矿业] Connected Mining IoT Deployments to Double to 3.1 Million by 2030 - IoT Business News",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWDlKN25iOHV1T0hmNTdfQWV2QmZhd3c3TXJOZHFMT0ROY2M5b2VOTmhPY0hlcGdzRUJqSlBvN2ozVElYUVpOS0pPV2lfVGl2d2tGWlNZMlZ2ak8zeHgwNDhzcUEySDBKYndvUFFaai1PS0RmRElackRseks1Tm0yaGQ4ZzYzaWtnTjV0WDF0TVQwMWF4d1Nnbk85Ui1ESzNJQjVPdjhIUDg",
+      "published_at": "2026-11-24T12:32:24Z",
+      "raw_snippet": "Connected Mining IoT Deployments to Double to 3.1 Million by 2030 IoT Business News",
+      "topics": [
+        "智能矿山"
+      ],
+      "summary_zh": "全球智能矿山前沿聚焦「智能矿山」，倾向中性跟踪观察。原文摘要：Connected Mining IoT Deployments to Double to 3.1 Million by 2030 IoT Business News",
+      "key_points": [
+        "机构与主题：全球智能矿山前沿 · 智能矿山",
+        "核心立场：中性跟踪观察",
+        "原文核心线索：Connected Mining IoT Deployments to Double to 3.1 Million by 2030 IoT Business News"
+      ],
+      "metrics_cited": [],
+      "stance": "neutral",
       "is_ai_summarized": false
     },
     {
@@ -1388,19 +1735,70 @@
       "source_id": "china_stats_pboc",
       "source_name": "国家统计局 / 央行",
       "short_name": "统计局/央行",
-      "title": "习近平《在纪念孙中山先生诞辰160周年大会上的讲话》单行本出版 - 新华网",
-      "title_zh": "习近平《在纪念孙中山先生诞辰160周年大会上的讲话》单行本出版 - 新华网",
+      "title": "习近平《在纪念孙中山先生诞辰160周年大会上的讲话》单行本出版",
+      "title_zh": "习近平《在纪念孙中山先生诞辰160周年大会上的讲话》单行本出版",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0xTHU0ZlRGQ1l0d1JUc1VpbFhORnNOUzF2ZjR1ZWdITUlRQTBLTU9EUk4xb19yUmpMaGpPU2NvRlN1aFhiVzFmcDZtZFczZ2dRaExZRzQtdDZHdVFaTFFTb2pueks3VlZkR0E",
       "published_at": "2026-11-23T07:21:21Z",
-      "raw_snippet": "习近平《在纪念孙中山先生诞辰160周年大会上的讲话》单行本出版 新华网",
+      "raw_snippet": "新华网",
       "topics": [
         "宏观与增长"
       ],
-      "summary_zh": "习近平《在纪念孙中山先生诞辰160周年大会上的讲话》单行本出版 新华网",
+      "summary_zh": "新华网",
       "key_points": [
         "来源口径：国家统计局 / 央行 · 宏观与增长",
         "信号属性：中性跟踪观察",
-        "核心要点：习近平《在纪念孙中山先生诞辰160周年大会上的讲话》单行本出版 新华网"
+        "核心要点：新华网"
+      ],
+      "metrics_cited": [],
+      "stance": "neutral",
+      "is_ai_summarized": false
+    },
+    {
+      "id": "4d91f5bcb99b4509",
+      "camp": "mining_global",
+      "source_id": "global_smart_mining",
+      "source_name": "全球智能矿山前沿",
+      "short_name": "全球矿业",
+      "title": "World Bank launches $50M fund for climate-smart mining - Dealroom",
+      "title_zh": "[全球矿业] World Bank launches $50M fund for climate-smart mining - Dealroom",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZnhYYlFvcXJUVTV0NjYtaDBROUc4c1ZqNGVUaGZpdmRqQ3ZtWXdmZFNZeTc0V2VubzV0RWotQlBhOWk0M3U5WXRjOTNtRVpUVl9ISUczUTZSZTYyN3JIcF9Ya3VZMVlvOTYyNDNHT2YyUnlJb2lNb1djXzd0S0hySHBIS1Q1SXNDQjVPOVFzSzA",
+      "published_at": "2026-11-22T01:01:04Z",
+      "raw_snippet": "World Bank launches $50M fund for climate-smart mining Dealroom",
+      "topics": [
+        "智能矿山"
+      ],
+      "summary_zh": "全球智能矿山前沿聚焦「智能矿山」，倾向中性跟踪观察。原文摘要：World Bank launches $50M fund for climate-smart mining Dealroom 文中提及数据：$50M。",
+      "key_points": [
+        "机构与主题：全球智能矿山前沿 · 智能矿山",
+        "核心立场：中性跟踪观察",
+        "原文核心线索：World Bank launches $50M fund for climate-smart mining Dealroom",
+        "文中明确数字：$50M"
+      ],
+      "metrics_cited": [
+        "$50M"
+      ],
+      "stance": "neutral",
+      "is_ai_summarized": false
+    },
+    {
+      "id": "5e9e6e3d8e3ca771",
+      "camp": "mining_global",
+      "source_id": "global_mining_reports",
+      "source_name": "国际矿业咨询研报 (McKinsey/Deloitte/PwC/IEA)",
+      "short_name": "国际矿业研报",
+      "title": "AI use cases by industry, function and type",
+      "title_zh": "[国际矿业研报] AI use cases by industry, function and type",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORkZpTEs5dFh5b0lQNmM5NFlXYlViYkg0MkNfeldrSDBXcGhxNmhVWWpQcmJNTDV5N1F3am9mSmtiSVFsdS1RUmFjLXFKNUk1dE5vSm5iM1p4cVBEVXVfMHZESC1mZ3ItX29iYWxJVE5TQXo1OVYxUkxfUlA5ejVqVW0ycHhyYUtWR0Zodi1kRGdNSGYtU0N3TEpQT1k",
+      "published_at": "2026-11-21T20:15:00Z",
+      "raw_snippet": "Deloitte",
+      "topics": [
+        "智能矿山"
+      ],
+      "summary_zh": "国际矿业咨询研报 (McKinsey/Deloitte/PwC/IEA)聚焦「智能矿山」，倾向中性跟踪观察。原文摘要：Deloitte",
+      "key_points": [
+        "机构与主题：国际矿业咨询研报 (McKinsey/Deloitte/PwC/IEA) · 智能矿山",
+        "核心立场：中性跟踪观察",
+        "原文核心线索：Deloitte"
       ],
       "metrics_cited": [],
       "stance": "neutral",
@@ -1432,6 +1830,30 @@
       "is_ai_summarized": false
     },
     {
+      "id": "205e68a16274ae5d",
+      "camp": "mining_china",
+      "source_id": "cn_smart_mining_industry",
+      "source_name": "中国智能矿山与无人矿卡",
+      "short_name": "中国矿山",
+      "title": "张家界理意：山地无人智慧矿山场景落地 - 新湖南",
+      "title_zh": "张家界理意：山地无人智慧矿山场景落地 - 新湖南",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAzakVKV0w1cFBZaWtYVjBvbWJiblBGRVJRYWFEVDVkbGVuVjEtN3FMbHZmR283MHcyOGNQSTQwa0s5WE1SU2NKOTR3Q1Z3VkpOTktHQTJsVnJzeHBUSDNJ",
+      "published_at": "2026-11-20T08:00:00Z",
+      "raw_snippet": "张家界理意：山地无人智慧矿山场景落地 新湖南",
+      "topics": [
+        "智能矿山"
+      ],
+      "summary_zh": "张家界理意：山地无人智慧矿山场景落地 新湖南",
+      "key_points": [
+        "来源口径：中国智能矿山与无人矿卡 · 智能矿山",
+        "信号属性：中性跟踪观察",
+        "核心要点：张家界理意：山地无人智慧矿山场景落地 新湖南"
+      ],
+      "metrics_cited": [],
+      "stance": "neutral",
+      "is_ai_summarized": false
+    },
+    {
       "id": "cd118dc3fd0bb86e",
       "camp": "wall_street",
       "source_id": "jp_morgan",
@@ -1451,6 +1873,54 @@
         "机构与主题：摩根大通 J.P. Morgan · 股市与资产配置、能源与大宗",
         "核心立场：中性跟踪观察",
         "原文核心线索：J.P. Morgan"
+      ],
+      "metrics_cited": [],
+      "stance": "neutral",
+      "is_ai_summarized": false
+    },
+    {
+      "id": "a20d130c5973458b",
+      "camp": "mining_china",
+      "source_id": "cn_smart_mining_policy",
+      "source_name": "中国矿山安监与政策",
+      "short_name": "矿山政策",
+      "title": "自治区应急管理厅召开智能化煤矿迭代升级座谈会_安全生产 - 新疆维吾尔自治区应急管理厅",
+      "title_zh": "自治区应急管理厅召开智能化煤矿迭代升级座谈会_安全生产 - 新疆维吾尔自治区应急管理厅",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQd0trU1lUZEtMQVBTRnBKamhKUUNGbmZwWk5oc3V4TDhjdmUtLTFNQnhJUDV3T2ZQdXZxU0UxelZyR2FkWGQybVZrYjVubVZyRkFnTHZGamdDeG9UQ3FUYWJINWMxVzllNEFneDUtcVA5aDlrUUxaSEp3d0RMVUFBLW8xcU5pbWlfVFExTmc3V0V5UQ",
+      "published_at": "2026-11-20T04:50:00Z",
+      "raw_snippet": "自治区应急管理厅召开智能化煤矿迭代升级座谈会_安全生产 新疆维吾尔自治区应急管理厅",
+      "topics": [
+        "智能矿山"
+      ],
+      "summary_zh": "自治区应急管理厅召开智能化煤矿迭代升级座谈会_安全生产 新疆维吾尔自治区应急管理厅",
+      "key_points": [
+        "来源口径：中国矿山安监与政策 · 智能矿山",
+        "信号属性：中性跟踪观察",
+        "核心要点：自治区应急管理厅召开智能化煤矿迭代升级座谈会_安全生产 新疆维吾尔自治区应急管理厅"
+      ],
+      "metrics_cited": [],
+      "stance": "neutral",
+      "is_ai_summarized": false
+    },
+    {
+      "id": "0e83dde94eef825e",
+      "camp": "mining_global",
+      "source_id": "global_smart_mining",
+      "source_name": "全球智能矿山前沿",
+      "short_name": "全球矿业",
+      "title": "China Cement Industry Embraces AI, Autonomous Trucks and Carbon Capture - News and Statistics - IndexBox",
+      "title_zh": "[全球矿业] China Cement Industry Embraces AI, Autonomous Trucks and Carbon Capture - News and Statistics - IndexBox",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVHk0M04tbkhicy1BVjRpc2xMZ1ZyRmdsQ0t2WTAxd051OW8tRXVDWl9Yd3hRdVVoRjExbTVYdHBYaEFFSkxOUmV5ZTVkX0Y0cHBTekJPYms1di1DVHNSX3lDcVdrX2JLeXpWRndLWlBkOGxLaGp2M2RNUjJmYUJaQ0ZWSUdnVGdncUM2Zk1IMl82ZmttT0pvdE91Q0lYeTM1eElBZGoyVklIV1Y2OTgwUzJPdWUzR0NpSk1LMXdkek5OOWdmVURoeDFzN2Y1NUdoTElsTURR",
+      "published_at": "2026-11-19T11:31:06Z",
+      "raw_snippet": "China Cement Industry Embraces AI, Autonomous Trucks and Carbon Capture - News and Statistics IndexBox",
+      "topics": [
+        "智能矿山"
+      ],
+      "summary_zh": "全球智能矿山前沿聚焦「智能矿山」，倾向中性跟踪观察。原文摘要：China Cement Industry Embraces AI, Autonomous Trucks and Carbon Capture - News and Statistics IndexBox",
+      "key_points": [
+        "机构与主题：全球智能矿山前沿 · 智能矿山",
+        "核心立场：中性跟踪观察",
+        "原文核心线索：China Cement Industry Embraces AI, Autonomous Trucks and Carbon Capture - News and Statistics IndexBox"
       ],
       "metrics_cited": [],
       "stance": "neutral",
@@ -1505,28 +1975,27 @@
       "is_ai_summarized": false
     },
     {
-      "id": "19a464a697db5b6a",
-      "camp": "wall_street",
-      "source_id": "morgan_stanley",
-      "source_name": "摩根士丹利 Morgan Stanley",
-      "short_name": "摩根士丹利",
-      "title": "Looking Past the Tech Rout to a Stronger Market",
-      "title_zh": "[摩根士丹利] Looking Past the Tech Rout to a Stronger Market",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1UdlJQZDgwWC10VE16Q1NLSmJ1elVXNE40SVg5cVNFbVAzd1ZlNldzRExpOTloOFZFT1l4V3BLQ0Ftdm5TWTd1NVJPZlRVd1d2V3FXYzk2TDZNQnoxN1A3ZmI5cG9rRXd6aUhiVnlDTW54SXJISlEtR0p0ZGU0UQ",
-      "published_at": "2026-11-18T16:27:20Z",
-      "raw_snippet": "Morgan Stanley",
+      "id": "79093b58f5475016",
+      "camp": "mining_global",
+      "source_id": "global_smart_mining",
+      "source_name": "全球智能矿山前沿",
+      "short_name": "全球矿业",
+      "title": "Tajikistan, US Discuss Mining, AI and Security Cooperation - Caspian Post",
+      "title_zh": "[全球矿业] Tajikistan, US Discuss Mining, AI and Security Cooperation - Caspian Post",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQX0t5OUVhUlJjcWhCcDJVdXpqM3Nya0NkeFFra1RKd19lQjFIeElvOV9EZHBpMldTX21IaVNVVEhsSU1MRGZ0NGhxTng5WEVPdDhUQWFmLU9WODl2UVJ5c054NU5aVVNrRFhQak1mRV9MNlhrOWtLcmNScFNnX3hmSV9OcUZuRmZSRGFha195SzItOXhkWXc",
+      "published_at": "2026-11-19T06:14:48Z",
+      "raw_snippet": "Tajikistan, US Discuss Mining, AI and Security Cooperation Caspian Post",
       "topics": [
-        "AI与科技",
-        "股市与资产配置"
+        "智能矿山"
       ],
-      "summary_zh": "摩根士丹利 Morgan Stanley聚焦「AI与科技、股市与资产配置」，倾向偏积极/关注机会。原文摘要：Morgan Stanley",
+      "summary_zh": "全球智能矿山前沿聚焦「智能矿山」，倾向中性跟踪观察。原文摘要：Tajikistan, US Discuss Mining, AI and Security Cooperation Caspian Post",
       "key_points": [
-        "机构与主题：摩根士丹利 Morgan Stanley · AI与科技、股市与资产配置",
-        "核心立场：偏积极/关注机会",
-        "原文核心线索：Morgan Stanley"
+        "机构与主题：全球智能矿山前沿 · 智能矿山",
+        "核心立场：中性跟踪观察",
+        "原文核心线索：Tajikistan, US Discuss Mining, AI and Security Cooperation Caspian Post"
       ],
       "metrics_cited": [],
-      "stance": "bullish",
+      "stance": "neutral",
       "is_ai_summarized": false
     },
     {
@@ -1578,6 +2047,31 @@
       "is_ai_summarized": false
     },
     {
+      "id": "19a464a697db5b6a",
+      "camp": "wall_street",
+      "source_id": "morgan_stanley",
+      "source_name": "摩根士丹利 Morgan Stanley",
+      "short_name": "摩根士丹利",
+      "title": "Looking Past the Tech Rout to a Stronger Market",
+      "title_zh": "[摩根士丹利] Looking Past the Tech Rout to a Stronger Market",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1UdlJQZDgwWC10VE16Q1NLSmJ1elVXNE40SVg5cVNFbVAzd1ZlNldzRExpOTloOFZFT1l4V3BLQ0Ftdm5TWTd1NVJPZlRVd1d2V3FXYzk2TDZNQnoxN1A3ZmI5cG9rRXd6aUhiVnlDTW54SXJISlEtR0p0ZGU0UQ",
+      "published_at": "2026-11-18T08:00:00Z",
+      "raw_snippet": "Morgan Stanley",
+      "topics": [
+        "AI与科技",
+        "股市与资产配置"
+      ],
+      "summary_zh": "摩根士丹利 Morgan Stanley聚焦「AI与科技、股市与资产配置」，倾向偏积极/关注机会。原文摘要：Morgan Stanley",
+      "key_points": [
+        "机构与主题：摩根士丹利 Morgan Stanley · AI与科技、股市与资产配置",
+        "核心立场：偏积极/关注机会",
+        "原文核心线索：Morgan Stanley"
+      ],
+      "metrics_cited": [],
+      "stance": "bullish",
+      "is_ai_summarized": false
+    },
+    {
       "id": "825ec69b6c841c0d",
       "camp": "wall_street",
       "source_id": "goldman_sachs",
@@ -1602,6 +2096,54 @@
       "is_ai_summarized": false
     },
     {
+      "id": "198e8dba83505494",
+      "camp": "mining_china",
+      "source_id": "cn_smart_mining_policy",
+      "source_name": "中国矿山安监与政策",
+      "short_name": "矿山政策",
+      "title": "智慧矿山的“徐州方案” - 江苏省委新闻网",
+      "title_zh": "智慧矿山的“徐州方案” - 江苏省委新闻网",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOaUtuNXFOajI4NEZlelk2QkRKRWtka0h5Y01JaGZBelNzNGRrS0xETmJEX2h6T1I1YzdsWHN1S0gyNWNCQjhyQ3Rta194Q0NOWks4YUt4M0U0aVdRbVBwbTJOcU9VajBETU1Cc1J6S013RzBqNnZnOVdZRW40aXVHaDBZalpZSDQ",
+      "published_at": "2026-11-18T01:48:00Z",
+      "raw_snippet": "智慧矿山的“徐州方案” 江苏省委新闻网",
+      "topics": [
+        "智能矿山"
+      ],
+      "summary_zh": "智慧矿山的“徐州方案” 江苏省委新闻网",
+      "key_points": [
+        "来源口径：中国矿山安监与政策 · 智能矿山",
+        "信号属性：中性跟踪观察",
+        "核心要点：智慧矿山的“徐州方案” 江苏省委新闻网"
+      ],
+      "metrics_cited": [],
+      "stance": "neutral",
+      "is_ai_summarized": false
+    },
+    {
+      "id": "6de9c8a332d2222d",
+      "camp": "mining_global",
+      "source_id": "global_mining_reports",
+      "source_name": "国际矿业咨询研报 (McKinsey/Deloitte/PwC/IEA)",
+      "short_name": "国际矿业研报",
+      "title": "Deloitte study: disclosure of the financial effects of sustainability matters remains the main challenge in the second year of reporting",
+      "title_zh": "[国际矿业研报] Deloitte study: disclosure of the financial effects of sustainability matters remains the main challenge in the second year of reporting",
+      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOVkF3R3pHeV9qUGxBZmhtbDJ4MFJBT3p0bXRIbmhnWUxjcU9CN3NXT1hLcWVvSG1lRWlWVnBUaTY0S29ndDZLaU5id3FJNkdIaTJaV2gyV3FVOFFLd2I3U0VaZy0xNE9Tb3hUUzR6Zi1YdmYxU0pDQ1ZPT1pWT3hOS2NpYXZiWmQ0ZUlyYlRNYmdkM29zeERVVWFRUkx6THRrN0lIQ3dWeDR3UEFOaU1NSGc3MDhtNm9LTjVHa1pQTjNEaXAtcTYwNklFbVhtT1M2bWNXY21DTVZXQzNIVXJyclUwRmJwY0tuTXFFS19rZndST1RSN2kwRzhOT3VXeE5lLTY1VlpMcTlpVmho",
+      "published_at": "2026-11-17T14:01:58Z",
+      "raw_snippet": "Deloitte",
+      "topics": [
+        "智能矿山"
+      ],
+      "summary_zh": "国际矿业咨询研报 (McKinsey/Deloitte/PwC/IEA)聚焦「智能矿山」，倾向中性跟踪观察。原文摘要：Deloitte",
+      "key_points": [
+        "机构与主题：国际矿业咨询研报 (McKinsey/Deloitte/PwC/IEA) · 智能矿山",
+        "核心立场：中性跟踪观察",
+        "原文核心线索：Deloitte"
+      ],
+      "metrics_cited": [],
+      "stance": "neutral",
+      "is_ai_summarized": false
+    },
+    {
       "id": "6ffb98b0cedeb0f2",
       "camp": "wall_street",
       "source_id": "goldman_sachs",
@@ -1620,6 +2162,54 @@
         "机构与主题：高盛 Goldman Sachs · 宏观与增长",
         "核心立场：中性跟踪观察",
         "原文核心线索：Goldman Sachs"
+      ],
+      "metrics_cited": [],
+      "stance": "neutral",
+      "is_ai_summarized": false
+    },
+    {
+      "id": "320fef5cdda48192",
+      "camp": "mining_global",
+      "source_id": "global_mining_reports",
+      "source_name": "国际矿业咨询研报 (McKinsey/Deloitte/PwC/IEA)",
+      "short_name": "国际矿业研报",
+      "title": "Reimagined mining operations bring opportunity to the surface",
+      "title_zh": "[国际矿业研报] Reimagined mining operations bring opportunity to the surface",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQOVVxTGJXQjYtdmUxTHpqdkRISHpHc3FBeW01bWREaUh5YnQtZnY3NVBhMWJTOHU0blVfWk5TZHNldExlVDFoOG9jTHQyRG1mRnhUY1hvN2JfN0dyWUxzV2NVVWpsX202UUozRTI2X2stR1hZVlExOWxfSTZXVjFBUzIwR3diOTc2ZGQyNHBrNndPd0c0S2pBU0dwaFpBSGdpLV8zSlJwQzVPb1hlYmVadzB2cmlyb2s1NGF6djFDbw",
+      "published_at": "2026-11-17T08:00:00Z",
+      "raw_snippet": "Deloitte",
+      "topics": [
+        "智能矿山"
+      ],
+      "summary_zh": "国际矿业咨询研报 (McKinsey/Deloitte/PwC/IEA)聚焦「智能矿山」，倾向偏积极/关注机会。原文摘要：Deloitte",
+      "key_points": [
+        "机构与主题：国际矿业咨询研报 (McKinsey/Deloitte/PwC/IEA) · 智能矿山",
+        "核心立场：偏积极/关注机会",
+        "原文核心线索：Deloitte"
+      ],
+      "metrics_cited": [],
+      "stance": "bullish",
+      "is_ai_summarized": false
+    },
+    {
+      "id": "a6c820a31b0a4a0f",
+      "camp": "mining_china",
+      "source_id": "cn_smart_mining_policy",
+      "source_name": "中国矿山安监与政策",
+      "short_name": "矿山政策",
+      "title": "中国电信：5G定制专网 赋能智慧矿山 - 国务院国有资产监督管理委员会",
+      "title_zh": "中国电信：5G定制专网 赋能智慧矿山 - 国务院国有资产监督管理委员会",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZzR5dEpNVTRoejhDMXo3V3dOejhvWUZlNXZRUVZvR1YzWk02QWRlWWlmOUx3aWZmS3FTRnpYd2xOSURQTGhsWkdoZ1pCQVp3NVpUT1k0SFlDV3JqdzNOYTdXR20yeFFQVXhRakFUTk5pd0ZBUVdiUnREWERJNG8zZg",
+      "published_at": "2026-11-16T08:00:00Z",
+      "raw_snippet": "中国电信：5G定制专网 赋能智慧矿山 国务院国有资产监督管理委员会",
+      "topics": [
+        "智能矿山"
+      ],
+      "summary_zh": "中国电信：5G定制专网 赋能智慧矿山 国务院国有资产监督管理委员会",
+      "key_points": [
+        "来源口径：中国矿山安监与政策 · 智能矿山",
+        "信号属性：中性跟踪观察",
+        "核心要点：中国电信：5G定制专网 赋能智慧矿山 国务院国有资产监督管理委员会"
       ],
       "metrics_cited": [],
       "stance": "neutral",
@@ -1802,6 +2392,54 @@
       "is_ai_summarized": false
     },
     {
+      "id": "fe64f8cdd7e5eecf",
+      "camp": "mining_china",
+      "source_id": "cn_smart_mining_industry",
+      "source_name": "中国智能矿山与无人矿卡",
+      "short_name": "中国矿山",
+      "title": "智慧矿山的“中国方案” - Sohu",
+      "title_zh": "智慧矿山的“中国方案” - Sohu",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9vaDlJaks5RHNHU0cwNUdRNnAxNFZOQjJEaUpGa0lQSmRsbDVBM2huMm9uYUhOdi1xUWRTb0FGUXJfWHM5YkhyNE1JeXhwdVhMVDRYM254SQ",
+      "published_at": "2026-11-13T08:00:00Z",
+      "raw_snippet": "智慧矿山的“中国方案” Sohu",
+      "topics": [
+        "智能矿山"
+      ],
+      "summary_zh": "智慧矿山的“中国方案” Sohu",
+      "key_points": [
+        "来源口径：中国智能矿山与无人矿卡 · 智能矿山",
+        "信号属性：中性跟踪观察",
+        "核心要点：智慧矿山的“中国方案” Sohu"
+      ],
+      "metrics_cited": [],
+      "stance": "neutral",
+      "is_ai_summarized": false
+    },
+    {
+      "id": "b2e2f2bcff8917f5",
+      "camp": "mining_china",
+      "source_id": "cn_smart_mining_industry",
+      "source_name": "中国智能矿山与无人矿卡",
+      "short_name": "中国矿山",
+      "title": "智慧矿山的“中国方案” - 京报网",
+      "title_zh": "智慧矿山的“中国方案” - 京报网",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBiUDRSRXpuRng4Ty1uT25zbzZqTTRYeGVraV9WeFgzY0x4dkFuZ3VPdnhybXRhajhuS3dfMk9WVUtjTHBySFlDQnBFTHFNV1NKNVhmTk1DaTc3ZmRCQ1lNWHVWeHFiVlFURlE5VjQtVmR0dw",
+      "published_at": "2026-11-13T08:00:00Z",
+      "raw_snippet": "智慧矿山的“中国方案” 京报网",
+      "topics": [
+        "智能矿山"
+      ],
+      "summary_zh": "智慧矿山的“中国方案” 京报网",
+      "key_points": [
+        "来源口径：中国智能矿山与无人矿卡 · 智能矿山",
+        "信号属性：中性跟踪观察",
+        "核心要点：智慧矿山的“中国方案” 京报网"
+      ],
+      "metrics_cited": [],
+      "stance": "neutral",
+      "is_ai_summarized": false
+    },
+    {
       "id": "bb4b4f8c90a2ea4a",
       "camp": "wall_street",
       "source_id": "goldman_sachs",
@@ -1901,6 +2539,54 @@
       ],
       "metrics_cited": [],
       "stance": "policy",
+      "is_ai_summarized": false
+    },
+    {
+      "id": "e59fbd6f9319b585",
+      "camp": "mining_global",
+      "source_id": "global_smart_mining",
+      "source_name": "全球智能矿山前沿",
+      "short_name": "全球矿业",
+      "title": "Eight years underground: Six lessons from Agnico Eagle’s autonomous haulage journey at LaRonde LZ5 - Canadian Mining Journal",
+      "title_zh": "[全球矿业] Eight years underground: Six lessons from Agnico Eagle’s autonomous haulage journey at LaRonde LZ5 - Canadian Mining Journal",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQcmdfWDR5Rm9qbXVqLUo3dTNfYU1zNUZXUlRZa2MyY3hvM0dyakF3cTEzMzVOU3BTNC1CYUMzRlVNQ0dwMUdFek1oXzBsTzRBX2hXeXEyQmRsM0pvd3ZCVEI1YWI1UHJJNE0wVDNuTnpJSXpsR0dkbWVSTGJKZU5LQzRxQUJpWDNQYU9xbHRVQ1JVNHNVd2pwNGUxSnRFeXhZWFFXazRxVXhvaUFaNHRITlFDQ0Z5Si1xbzh1WV9QeGlUSmlOZlJ6blRjcGU0T1RaWVVibGhCTjgydzRKWXIzQlpkS2VaNjg",
+      "published_at": "2026-11-10T08:00:00Z",
+      "raw_snippet": "Eight years underground: Six lessons from Agnico Eagle’s autonomous haulage journey at LaRonde LZ5 Canadian Mining Journal",
+      "topics": [
+        "智能矿山"
+      ],
+      "summary_zh": "全球智能矿山前沿聚焦「智能矿山」，倾向中性跟踪观察。原文摘要：Eight years underground: Six lessons from Agnico Eagle’s autonomous haulage journey at LaRonde LZ5 Canadian Mining Journal",
+      "key_points": [
+        "机构与主题：全球智能矿山前沿 · 智能矿山",
+        "核心立场：中性跟踪观察",
+        "原文核心线索：Eight years underground: Six lessons from Agnico Eagle’s autonomous haulage journey at LaRonde LZ5 Canadian Mining Journal"
+      ],
+      "metrics_cited": [],
+      "stance": "neutral",
+      "is_ai_summarized": false
+    },
+    {
+      "id": "e7d08660ad1be5ea",
+      "camp": "mining_global",
+      "source_id": "global_smart_mining",
+      "source_name": "全球智能矿山前沿",
+      "short_name": "全球矿业",
+      "title": "60 Autonomous Electric Haul Trucks Achieve Site-Wide Operation at 5,400M Copper Mine - Fuel Cells Works",
+      "title_zh": "[全球矿业] 60 Autonomous Electric Haul Trucks Achieve Site-Wide Operation at 5,400M Copper Mine - Fuel Cells Works",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNbFc5UHRxQlpCcGZWSm5LNDkyeVFBVnBnRmJGcEdHX05RVGdMSXJ2TUFMRXNCQllBeTg5anFTdE1SOGs1S0E3VFQySFNPSTF4WUVFRml2cTlHcTlwVF95bUx4aVpjdTNTS2t3Qnp3eVhlaGROSzRRQ2tKbk04WUtRVlBWUzFKLUo1Z1FnVEpVVEtiOEFHSERTeVFybVhtM3BuUENNUzZiRkhxYXFxeGRUUmx5TWp0WGRJSldVZW9sUjAtYnNKQWdSZkRSUQ",
+      "published_at": "2026-11-09T08:00:00Z",
+      "raw_snippet": "60 Autonomous Electric Haul Trucks Achieve Site-Wide Operation at 5,400M Copper Mine Fuel Cells Works",
+      "topics": [
+        "智能矿山"
+      ],
+      "summary_zh": "全球智能矿山前沿聚焦「智能矿山」，倾向中性跟踪观察。原文摘要：60 Autonomous Electric Haul Trucks Achieve Site-Wide Operation at 5,400M Copper Mine Fuel Cells Works",
+      "key_points": [
+        "机构与主题：全球智能矿山前沿 · 智能矿山",
+        "核心立场：中性跟踪观察",
+        "原文核心线索：60 Autonomous Electric Haul Trucks Achieve Site-Wide Operation at 5,400M Copper Mine Fuel Cells Works"
+      ],
+      "metrics_cited": [],
+      "stance": "neutral",
       "is_ai_summarized": false
     },
     {
@@ -2032,6 +2718,30 @@
       "is_ai_summarized": false
     },
     {
+      "id": "94403cedd76e3a19",
+      "camp": "mining_china",
+      "source_id": "cn_smart_mining_industry",
+      "source_name": "中国智能矿山与无人矿卡",
+      "short_name": "中国矿山",
+      "title": "无人驾驶矿卡规模化落地 矿山安全水平根本性提升 巨龙铜业打造高寒高海拔矿山新样板 - 中国有色网",
+      "title_zh": "无人驾驶矿卡规模化落地 矿山安全水平根本性提升 巨龙铜业打造高寒高海拔矿山新样板 - 中国有色网",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8tdTBKbWN5b3NOLVVTSzdleXZad2J5QlpiLTZqXzROUUdUam9SWHZON2cxOHl2MXEyanFRY3h1VGNBeFZKMWthOFdBRHdRQnV6Y0dGQjFHTktoVnl1",
+      "published_at": "2026-11-05T08:00:00Z",
+      "raw_snippet": "无人驾驶矿卡规模化落地 矿山安全水平根本性提升 巨龙铜业打造高寒高海拔矿山新样板 中国有色网",
+      "topics": [
+        "智能矿山"
+      ],
+      "summary_zh": "无人驾驶矿卡规模化落地 矿山安全水平根本性提升 巨龙铜业打造高寒高海拔矿山新样板 中国有色网",
+      "key_points": [
+        "来源口径：中国智能矿山与无人矿卡 · 智能矿山",
+        "信号属性：中性跟踪观察",
+        "核心要点：无人驾驶矿卡规模化落地 矿山安全水平根本性提升 巨龙铜业打造高寒高海拔矿山新样板 中国有色网"
+      ],
+      "metrics_cited": [],
+      "stance": "neutral",
+      "is_ai_summarized": false
+    },
+    {
       "id": "14b2a770b1cb46ef",
       "camp": "wall_street",
       "source_id": "goldman_sachs",
@@ -2104,6 +2814,54 @@
       "is_ai_summarized": false
     },
     {
+      "id": "6f634e6b72571056",
+      "camp": "mining_global",
+      "source_id": "global_mining_reports",
+      "source_name": "国际矿业咨询研报 (McKinsey/Deloitte/PwC/IEA)",
+      "short_name": "国际矿业研报",
+      "title": "Pathways to decarbonisation | Steel",
+      "title_zh": "[国际矿业研报] Pathways to decarbonisation | Steel",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNURWSzZVa1MxMTh3ZzRLUjFFcEgyb2tTTnVZbnNfSWthM3hiVWZ0Z0RMeUMxeTNDaXI0eE8wUjZFdWtFdjVvYWF0YTFBbmktWURYbWhIdnRscTJ3NUVqUGYtM3NCTE1sNXM2cVRBbFlBdnNkc0dzZmV6RHlCbndfSGV1T0ljOF80cTNyYg",
+      "published_at": "2026-11-03T15:23:27Z",
+      "raw_snippet": "Deloitte",
+      "topics": [
+        "智能矿山"
+      ],
+      "summary_zh": "国际矿业咨询研报 (McKinsey/Deloitte/PwC/IEA)聚焦「智能矿山」，倾向中性跟踪观察。原文摘要：Deloitte",
+      "key_points": [
+        "机构与主题：国际矿业咨询研报 (McKinsey/Deloitte/PwC/IEA) · 智能矿山",
+        "核心立场：中性跟踪观察",
+        "原文核心线索：Deloitte"
+      ],
+      "metrics_cited": [],
+      "stance": "neutral",
+      "is_ai_summarized": false
+    },
+    {
+      "id": "50f3a9c4b3a12fec",
+      "camp": "mining_china",
+      "source_id": "cn_smart_mining_industry",
+      "source_name": "中国智能矿山与无人矿卡",
+      "short_name": "中国矿山",
+      "title": "以智慧矿山建设助推砂石行业数字化转型_行业新闻 - 全球矿产资源网",
+      "title_zh": "以智慧矿山建设助推砂石行业数字化转型_行业新闻 - 全球矿产资源网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE53U0J6YzhtQlh1SE5YZzdNZ1Zja1NzeGM2ZncwV0NrYmZKNGx6cWRXNnlqUWt4NjlqNlY5SzQyNGZvdVZvaDhjOU1DRlNDaWFXRmpRaWxjaW9GX1c2MndjZnA2RzZfZzFUQXo2ZVhqUGxQckM3RHVGZmZCVzhMZUU",
+      "published_at": "2026-11-03T08:00:00Z",
+      "raw_snippet": "以智慧矿山建设助推砂石行业数字化转型_行业新闻 全球矿产资源网",
+      "topics": [
+        "智能矿山"
+      ],
+      "summary_zh": "以智慧矿山建设助推砂石行业数字化转型_行业新闻 全球矿产资源网",
+      "key_points": [
+        "来源口径：中国智能矿山与无人矿卡 · 智能矿山",
+        "信号属性：中性跟踪观察",
+        "核心要点：以智慧矿山建设助推砂石行业数字化转型_行业新闻 全球矿产资源网"
+      ],
+      "metrics_cited": [],
+      "stance": "neutral",
+      "is_ai_summarized": false
+    },
+    {
       "id": "f9652c9610c1871e",
       "camp": "wall_street",
       "source_id": "jp_morgan",
@@ -2122,6 +2880,78 @@
         "机构与主题：摩根大通 J.P. Morgan · 地缘与贸易",
         "核心立场：中性跟踪观察",
         "原文核心线索：J.P. Morgan"
+      ],
+      "metrics_cited": [],
+      "stance": "neutral",
+      "is_ai_summarized": false
+    },
+    {
+      "id": "c86b665169db54f2",
+      "camp": "mining_global",
+      "source_id": "global_mining_reports",
+      "source_name": "国际矿业咨询研报 (McKinsey/Deloitte/PwC/IEA)",
+      "short_name": "国际矿业研报",
+      "title": "What’s happening this week in economics?",
+      "title_zh": "[国际矿业研报] What’s happening this week in economics?",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOb0VZUU04cGt5bXR3d0U3MjUzVUw0MWlqbWg5aEw1OVl3YzMxUjFuSVluaEFYM3ZxbEtCZnpWeDJVeEY3NGtiR1Jhb2RIYVpnSlBISjJIN25rOFZoUHV1eTBEdTNtUkpGWUptXzVpdHpBUEt2bkNsMkVGblJ3Vnh1WGNSZllrS3Z1SUZ6RnRib3BQbnVIbjBnZGFIaEdxQkVHMHBxY1dhSmQ5M0VnTTFkQThEOGJjSkhvQ0V4YWxNUzI",
+      "published_at": "2026-11-03T08:00:00Z",
+      "raw_snippet": "Deloitte",
+      "topics": [
+        "智能矿山"
+      ],
+      "summary_zh": "国际矿业咨询研报 (McKinsey/Deloitte/PwC/IEA)聚焦「智能矿山」，倾向中性跟踪观察。原文摘要：Deloitte",
+      "key_points": [
+        "机构与主题：国际矿业咨询研报 (McKinsey/Deloitte/PwC/IEA) · 智能矿山",
+        "核心立场：中性跟踪观察",
+        "原文核心线索：Deloitte"
+      ],
+      "metrics_cited": [],
+      "stance": "neutral",
+      "is_ai_summarized": false
+    },
+    {
+      "id": "819b27181848a65c",
+      "camp": "mining_global",
+      "source_id": "global_smart_mining",
+      "source_name": "全球智能矿山前沿",
+      "short_name": "全球矿业",
+      "title": "North Korean coal officials tour Chinese mining firm amid modernization drive - NK News",
+      "title_zh": "[全球矿业] North Korean coal officials tour Chinese mining firm amid modernization drive - NK News",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE04UVlsWXhwQ3U3YjZxNGdWSmNqekxFS1JmUTlVSG93UlR1SEZWUldOaVFFYUl5YWZlMXM0ZjZGVkZ5MjdaVzgw",
+      "published_at": "2026-11-02T08:00:00Z",
+      "raw_snippet": "North Korean coal officials tour Chinese mining firm amid modernization drive NK News",
+      "topics": [
+        "智能矿山"
+      ],
+      "summary_zh": "全球智能矿山前沿聚焦「智能矿山」，倾向中性跟踪观察。原文摘要：North Korean coal officials tour Chinese mining firm amid modernization drive NK News",
+      "key_points": [
+        "机构与主题：全球智能矿山前沿 · 智能矿山",
+        "核心立场：中性跟踪观察",
+        "原文核心线索：North Korean coal officials tour Chinese mining firm amid modernization drive NK News"
+      ],
+      "metrics_cited": [],
+      "stance": "neutral",
+      "is_ai_summarized": false
+    },
+    {
+      "id": "a234d0d4ac79a161",
+      "camp": "mining_china",
+      "source_id": "cn_smart_mining_industry",
+      "source_name": "中国智能矿山与无人矿卡",
+      "short_name": "中国矿山",
+      "title": "内蒙古：智慧矿山开足马力 保障冬季能源供应 - 中新经纬",
+      "title_zh": "内蒙古：智慧矿山开足马力 保障冬季能源供应 - 中新经纬",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5pVkZsS3NjWEstX1B5cGc2clltNmp5OEJ6bVZjZmkzOWtMY1hvV3YxNU82cW95dGZyN2s1aDVndVlodi0wWmNEdmFGaXE4c3dCQlZBeUY2cDVlOTJ6Mno5b3p0WUg",
+      "published_at": "2026-11-02T08:00:00Z",
+      "raw_snippet": "内蒙古：智慧矿山开足马力 保障冬季能源供应 中新经纬",
+      "topics": [
+        "智能矿山"
+      ],
+      "summary_zh": "内蒙古：智慧矿山开足马力 保障冬季能源供应 中新经纬",
+      "key_points": [
+        "来源口径：中国智能矿山与无人矿卡 · 智能矿山",
+        "信号属性：中性跟踪观察",
+        "核心要点：内蒙古：智慧矿山开足马力 保障冬季能源供应 中新经纬"
       ],
       "metrics_cited": [],
       "stance": "neutral",
@@ -2176,6 +3006,30 @@
       "is_ai_summarized": false
     },
     {
+      "id": "5eddb4645c567992",
+      "camp": "mining_global",
+      "source_id": "global_mining_reports",
+      "source_name": "国际矿业咨询研报 (McKinsey/Deloitte/PwC/IEA)",
+      "short_name": "国际矿业研报",
+      "title": "Turning America’s dredged sediment from a disposal problem into a domestic asset",
+      "title_zh": "[国际矿业研报] Turning America’s dredged sediment from a disposal problem into a domestic asset",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSUFrOGk5OTFnV0pmdjN1dTd0TVE3RkRCekp5bHk3Tm42Wk5tc1FDRGROOWRDT2xra1pwemkwMEVQZ0Z3bGpma2lNNnFEYWc2a2d2YW43dVJKN1hQTmJFdTBvLXZtZXFkWVZJcEFva0tzVUtDcVhXeW9YbUhmcTNmWVJEZ2ljNS1jTFZySDFDbkhDbzIxOXg0cThtUWU3NVFxMWk4dFBPc1cxRTN1dzBNTnAtdw",
+      "published_at": "2026-10-30T07:00:00Z",
+      "raw_snippet": "Deloitte",
+      "topics": [
+        "智能矿山"
+      ],
+      "summary_zh": "国际矿业咨询研报 (McKinsey/Deloitte/PwC/IEA)聚焦「智能矿山」，倾向中性跟踪观察。原文摘要：Deloitte",
+      "key_points": [
+        "机构与主题：国际矿业咨询研报 (McKinsey/Deloitte/PwC/IEA) · 智能矿山",
+        "核心立场：中性跟踪观察",
+        "原文核心线索：Deloitte"
+      ],
+      "metrics_cited": [],
+      "stance": "neutral",
+      "is_ai_summarized": false
+    },
+    {
       "id": "029a1a0662e05701",
       "camp": "wall_street",
       "source_id": "morgan_stanley",
@@ -2194,6 +3048,78 @@
         "机构与主题：摩根士丹利 Morgan Stanley · AI与科技",
         "核心立场：中性跟踪观察",
         "原文核心线索：Morgan Stanley"
+      ],
+      "metrics_cited": [],
+      "stance": "neutral",
+      "is_ai_summarized": false
+    },
+    {
+      "id": "df4558764a7513f3",
+      "camp": "mining_global",
+      "source_id": "global_smart_mining",
+      "source_name": "全球智能矿山前沿",
+      "short_name": "全球矿业",
+      "title": "Tether pimps Mining Development Kit to connect mining, AI, whatever - CoinGeek",
+      "title_zh": "[全球矿业] Tether pimps Mining Development Kit to connect mining, AI, whatever - CoinGeek",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTFp1WFFsNUl5YXotc2NjRHRYUlJRNVhVR29faTFYanU4Y2lJODJjSzZtNnlaUUNkYmxNUjBKUWVmNGFmQ09FQ3ZsWHZMSzlWYnVDMTd0RVVUR0ZiT3hDbTJ2dEE5RjFnSlpvMXpEcUZCNTlCd05YNFIwUmxzYl9XWlNtRDFubTczdWg5LW13X1o",
+      "published_at": "2026-10-28T07:00:00Z",
+      "raw_snippet": "Tether pimps Mining Development Kit to connect mining, AI, whatever CoinGeek",
+      "topics": [
+        "智能矿山"
+      ],
+      "summary_zh": "全球智能矿山前沿聚焦「智能矿山」，倾向中性跟踪观察。原文摘要：Tether pimps Mining Development Kit to connect mining, AI, whatever CoinGeek",
+      "key_points": [
+        "机构与主题：全球智能矿山前沿 · 智能矿山",
+        "核心立场：中性跟踪观察",
+        "原文核心线索：Tether pimps Mining Development Kit to connect mining, AI, whatever CoinGeek"
+      ],
+      "metrics_cited": [],
+      "stance": "neutral",
+      "is_ai_summarized": false
+    },
+    {
+      "id": "16f13fdb8bb8a110",
+      "camp": "mining_global",
+      "source_id": "global_smart_mining",
+      "source_name": "全球智能矿山前沿",
+      "short_name": "全球矿业",
+      "title": "Robot dogs and facial recognition software are making copper mining safer in Utah - Utah Business",
+      "title_zh": "[全球矿业] Robot dogs and facial recognition software are making copper mining safer in Utah - Utah Business",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZ0lDLU1kQ054UXMzZ3ZHOWpYS1RsN3I2bjZpdU9taWZ1QXc3bGZ2TVFWOTkzOVQwV1dwdW82V29YZlZHLVlaaUZXWjBDcGJ4TDYwLTdsR3JMSV9rUEwxV1BBbTJEendmU0l3MFQ1WXpJSGd4ZXlDbHlJel96M0U1c1lxMHp3S3dSbkh1ekI0MEgycERmQ3FxRGhfcld5NlVFU0lTcmV1MTZubF9kS2JoUjRnNjByeEk",
+      "published_at": "2026-10-27T07:00:00Z",
+      "raw_snippet": "Robot dogs and facial recognition software are making copper mining safer in Utah Utah Business",
+      "topics": [
+        "智能矿山"
+      ],
+      "summary_zh": "全球智能矿山前沿聚焦「智能矿山」，倾向中性跟踪观察。原文摘要：Robot dogs and facial recognition software are making copper mining safer in Utah Utah Business",
+      "key_points": [
+        "机构与主题：全球智能矿山前沿 · 智能矿山",
+        "核心立场：中性跟踪观察",
+        "原文核心线索：Robot dogs and facial recognition software are making copper mining safer in Utah Utah Business"
+      ],
+      "metrics_cited": [],
+      "stance": "neutral",
+      "is_ai_summarized": false
+    },
+    {
+      "id": "aa561e2a55ba20c8",
+      "camp": "mining_global",
+      "source_id": "global_smart_mining",
+      "source_name": "全球智能矿山前沿",
+      "short_name": "全球矿业",
+      "title": "This week from Virginia Tech: Mining, AI and dairy cows, Hokie Hike - Roanoke Times",
+      "title_zh": "[全球矿业] This week from Virginia Tech: Mining, AI and dairy cows, Hokie Hike - Roanoke Times",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcU9ENVVSVlFjc3dleFR5VGZQbzE0eFZNUUx1SVRPQjA3ZDkyMWdsTWppVENxSHlEalhsX1dqeXpoQ2hJQ01KblNodVpoYmpaeHp2d3gwY2x2RXJzc0MyeW9reG9CTU5vbkZkdDB4N2NrUjZ5VF82dWVlMXhVYTdQby0yWTJHc1pnMlBPNnkyU3A4S1hSS3NZdWoyRlpwWUtsVkpCdTZOano2TGtvb1dnRzNjS3VaZWM0cHJSa25R",
+      "published_at": "2026-10-27T07:00:00Z",
+      "raw_snippet": "This week from Virginia Tech: Mining, AI and dairy cows, Hokie Hike Roanoke Times",
+      "topics": [
+        "智能矿山"
+      ],
+      "summary_zh": "全球智能矿山前沿聚焦「智能矿山」，倾向中性跟踪观察。原文摘要：This week from Virginia Tech: Mining, AI and dairy cows, Hokie Hike Roanoke Times",
+      "key_points": [
+        "机构与主题：全球智能矿山前沿 · 智能矿山",
+        "核心立场：中性跟踪观察",
+        "原文核心线索：This week from Virginia Tech: Mining, AI and dairy cows, Hokie Hike Roanoke Times"
       ],
       "metrics_cited": [],
       "stance": "neutral",
@@ -2222,6 +3148,54 @@
       ],
       "metrics_cited": [],
       "stance": "policy",
+      "is_ai_summarized": false
+    },
+    {
+      "id": "b9a7a33e2e6d9fe7",
+      "camp": "mining_china",
+      "source_id": "cn_smart_mining_industry",
+      "source_name": "中国智能矿山与无人矿卡",
+      "short_name": "中国矿山",
+      "title": "智慧矿山入选6部委首批AI标志性重大应用场景，20多家领军单位产学研用协同 - Jiemian.com",
+      "title_zh": "智慧矿山入选6部委首批AI标志性重大应用场景，20多家领军单位产学研用协同 - Jiemian.com",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA1M3l1bHFDM0ZCTkdSeUVzVS05ZEhwcmdjWl93ZzFXTlBjcnFSd1NJdHFTVlZ5SEkzanh3WE5aaWZGeUl3RHRva3V2Tk53YTVPUFZCZWc2MVI",
+      "published_at": "2026-10-25T07:00:00Z",
+      "raw_snippet": "智慧矿山入选6部委首批AI标志性重大应用场景，20多家领军单位产学研用协同 Jiemian.com",
+      "topics": [
+        "智能矿山"
+      ],
+      "summary_zh": "智慧矿山入选6部委首批AI标志性重大应用场景，20多家领军单位产学研用协同 Jiemian.com",
+      "key_points": [
+        "来源口径：中国智能矿山与无人矿卡 · 智能矿山",
+        "信号属性：中性跟踪观察",
+        "核心要点：智慧矿山入选6部委首批AI标志性重大应用场景，20多家领军单位产学研用协同 Jiemian.com"
+      ],
+      "metrics_cited": [],
+      "stance": "neutral",
+      "is_ai_summarized": false
+    },
+    {
+      "id": "eecf2fa5e1138d4b",
+      "camp": "mining_china",
+      "source_id": "cn_smart_mining_industry",
+      "source_name": "中国智能矿山与无人矿卡",
+      "short_name": "中国矿山",
+      "title": "矿山生产向绿向智转型 无人驾驶矿卡海内外订单纷至沓来 - 凤凰网",
+      "title_zh": "矿山生产向绿向智转型 无人驾驶矿卡海内外订单纷至沓来 - 凤凰网",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5FZWVyMTNlTHpNWnZ3ZlcyUGl1Z3R6N3dUak5JUTFUM2d1dHVoeHpvWkxkQUwtVV83UTJkSFoweUlReW5IdENnTG4zTWE",
+      "published_at": "2026-10-25T07:00:00Z",
+      "raw_snippet": "矿山生产向绿向智转型 无人驾驶矿卡海内外订单纷至沓来 凤凰网",
+      "topics": [
+        "智能矿山"
+      ],
+      "summary_zh": "矿山生产向绿向智转型 无人驾驶矿卡海内外订单纷至沓来 凤凰网",
+      "key_points": [
+        "来源口径：中国智能矿山与无人矿卡 · 智能矿山",
+        "信号属性：中性跟踪观察",
+        "核心要点：矿山生产向绿向智转型 无人驾驶矿卡海内外订单纷至沓来 凤凰网"
+      ],
+      "metrics_cited": [],
+      "stance": "neutral",
       "is_ai_summarized": false
     },
     {
@@ -2267,6 +3241,54 @@
         "机构与主题：摩根士丹利 Morgan Stanley · AI与科技",
         "核心立场：中性跟踪观察",
         "原文核心线索：Morgan Stanley"
+      ],
+      "metrics_cited": [],
+      "stance": "neutral",
+      "is_ai_summarized": false
+    },
+    {
+      "id": "19e62d6967a5ab1c",
+      "camp": "mining_global",
+      "source_id": "global_smart_mining",
+      "source_name": "全球智能矿山前沿",
+      "short_name": "全球矿业",
+      "title": "Exyn joins DOE autonomous mining project - Metal Tech News",
+      "title_zh": "[全球矿业] Exyn joins DOE autonomous mining project - Metal Tech News",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNY3F3UWthZ0paMk9mdTJ2VHJhaGhuT0UzVEQ4NFlBczk4dWhWMFBBMHpXb2ZlZy0wRnNNWERyZFZqQ1pQa2RDZEpNeGFtR1dfSmVqV3lwTzRzVl9UUlh3YU1ScGJWc0ZOZV9kWldCVXhIOE9BaElYUG4yUF9jdnNvQUk1dkgyaktHT2NhSVk4aURQekNzVGdWMGd6RUZxby1vNXNHRzF4TUdnNVdrV0E",
+      "published_at": "2026-10-20T07:00:00Z",
+      "raw_snippet": "Exyn joins DOE autonomous mining project Metal Tech News",
+      "topics": [
+        "智能矿山"
+      ],
+      "summary_zh": "全球智能矿山前沿聚焦「智能矿山」，倾向中性跟踪观察。原文摘要：Exyn joins DOE autonomous mining project Metal Tech News",
+      "key_points": [
+        "机构与主题：全球智能矿山前沿 · 智能矿山",
+        "核心立场：中性跟踪观察",
+        "原文核心线索：Exyn joins DOE autonomous mining project Metal Tech News"
+      ],
+      "metrics_cited": [],
+      "stance": "neutral",
+      "is_ai_summarized": false
+    },
+    {
+      "id": "b0a45d300bd2f7e0",
+      "camp": "mining_china",
+      "source_id": "cn_smart_mining_industry",
+      "source_name": "中国智能矿山与无人矿卡",
+      "short_name": "中国矿山",
+      "title": "智慧矿山、脑机接口，首批标志性重大应用场景项目清单公布 - 21财经",
+      "title_zh": "智慧矿山、脑机接口，首批标志性重大应用场景项目清单公布 - 21财经",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWkd1VGRkVmVDY3oxYld3S3J6S2Z6Wno1MENWeG11d3l1VHFaT0M1YXVYWC1NendMcExxay05Q0dXMG5HQ21vT0h6N3dpUWp3R2FoQU00dnUyN0JHUlE2QnRHS0Z3Q3NqOXJQcGc3N2lMcmlxMHVoV2t6Nm5XUndCb3h0VUNaMWhVdjctQ0luZw",
+      "published_at": "2026-10-20T07:00:00Z",
+      "raw_snippet": "智慧矿山、脑机接口，首批标志性重大应用场景项目清单公布 21财经",
+      "topics": [
+        "智能矿山"
+      ],
+      "summary_zh": "智慧矿山、脑机接口，首批标志性重大应用场景项目清单公布 21财经",
+      "key_points": [
+        "来源口径：中国智能矿山与无人矿卡 · 智能矿山",
+        "信号属性：中性跟踪观察",
+        "核心要点：智慧矿山、脑机接口，首批标志性重大应用场景项目清单公布 21财经"
       ],
       "metrics_cited": [],
       "stance": "neutral",
@@ -2321,6 +3343,54 @@
       "is_ai_summarized": false
     },
     {
+      "id": "e496534710f7e570",
+      "camp": "mining_global",
+      "source_id": "global_smart_mining",
+      "source_name": "全球智能矿山前沿",
+      "short_name": "全球矿业",
+      "title": "John Deere Teases Modular Autonomous Dump Truck - Equipment World",
+      "title_zh": "[全球矿业] John Deere Teases Modular Autonomous Dump Truck - Equipment World",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOaU05SFZHeVRjM0ZTcTFRT1E4TUtzMVVPU2JoMXROYVF6bHZ2SXBGbF9JMjBHLWltNWlpc09iZ0NfUEVvR1lPN2VHNkhBN3U3WU1DeFBPTVoxUVJRRTlVc0duWUZFNTNaV1hLUWduUmlQdVRJVE5CUDlNMUc5bjZpc1dHSnM5QnFZeXZoTWtGZGQ3d195QWVYdUdPR1gzb1RCUm4tdXh6MktiR1JCSWJLRFE2Snh2LVE1d2pld1B6MHNMb3hCeFZHZ2txSEF0V3ZlcGduWUpPYm9NckZETHdLdnF3",
+      "published_at": "2026-10-09T07:00:00Z",
+      "raw_snippet": "John Deere Teases Modular Autonomous Dump Truck Equipment World",
+      "topics": [
+        "智能矿山"
+      ],
+      "summary_zh": "全球智能矿山前沿聚焦「智能矿山」，倾向中性跟踪观察。原文摘要：John Deere Teases Modular Autonomous Dump Truck Equipment World",
+      "key_points": [
+        "机构与主题：全球智能矿山前沿 · 智能矿山",
+        "核心立场：中性跟踪观察",
+        "原文核心线索：John Deere Teases Modular Autonomous Dump Truck Equipment World"
+      ],
+      "metrics_cited": [],
+      "stance": "neutral",
+      "is_ai_summarized": false
+    },
+    {
+      "id": "b558ccbac5fdfc34",
+      "camp": "mining_china",
+      "source_id": "cn_smart_mining_policy",
+      "source_name": "中国矿山安监与政策",
+      "short_name": "矿山政策",
+      "title": "内蒙古推进智慧矿山建设",
+      "title_zh": "内蒙古推进智慧矿山建设",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPQzlGMk83UUxMSjJVclVxWklhUEh5MFFpMTIteE5xczgweVp3V1NaamUxbnMxc0RxTk5QSXJIdE00LUNpbTByMHU0VnBId1FkNWUwUENmYjlMem04c0I4b3JwQzJvZkxyRWdJR2dHSjJsY2N1WGxZaGpObEtzcFUyU2xLcw",
+      "published_at": "2026-10-08T07:00:00Z",
+      "raw_snippet": "新华网",
+      "topics": [
+        "智能矿山"
+      ],
+      "summary_zh": "新华网",
+      "key_points": [
+        "来源口径：中国矿山安监与政策 · 智能矿山",
+        "信号属性：中性跟踪观察",
+        "核心要点：新华网"
+      ],
+      "metrics_cited": [],
+      "stance": "neutral",
+      "is_ai_summarized": false
+    },
+    {
       "id": "ee5a036a74caf34b",
       "camp": "wall_street",
       "source_id": "morgan_stanley",
@@ -2367,6 +3437,54 @@
       ],
       "metrics_cited": [],
       "stance": "bullish",
+      "is_ai_summarized": false
+    },
+    {
+      "id": "d30fee84608b6b8c",
+      "camp": "mining_global",
+      "source_id": "global_mining_reports",
+      "source_name": "国际矿业咨询研报 (McKinsey/Deloitte/PwC/IEA)",
+      "short_name": "国际矿业研报",
+      "title": "Beyond geology: Turning mineral endowments into investment opportunities",
+      "title_zh": "[国际矿业研报] Beyond geology: Turning mineral endowments into investment opportunities",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVFJfakZGX216aHVlTlBvQVBkQ1pHQnFHU2NEMGpGa3dtMEFwY251OExFMW5LTUhjQngyOHFVd1JmenlDYTdnUUlPTzFhbllqNG1tVlFtc3Y5cXJURlpVMXBVOVBfTVpBNkhuODhiNFNDZC1mYjVfSnZpTF9fRktMa080eWptdnNtbm1LQTE4WE9xYW4zWmdqZVdqUk9yc1doV0EyUnZmSVJhbVUzWWVhdkRmbExkSi10c0JySg",
+      "published_at": "2026-09-25T07:00:00Z",
+      "raw_snippet": "Deloitte",
+      "topics": [
+        "智能矿山"
+      ],
+      "summary_zh": "国际矿业咨询研报 (McKinsey/Deloitte/PwC/IEA)聚焦「智能矿山」，倾向中性跟踪观察。原文摘要：Deloitte",
+      "key_points": [
+        "机构与主题：国际矿业咨询研报 (McKinsey/Deloitte/PwC/IEA) · 智能矿山",
+        "核心立场：中性跟踪观察",
+        "原文核心线索：Deloitte"
+      ],
+      "metrics_cited": [],
+      "stance": "neutral",
+      "is_ai_summarized": false
+    },
+    {
+      "id": "09a05cc5f36edc02",
+      "camp": "mining_global",
+      "source_id": "global_mining_reports",
+      "source_name": "国际矿业咨询研报 (McKinsey/Deloitte/PwC/IEA)",
+      "short_name": "国际矿业研报",
+      "title": "Harnessing AI to make mining safer",
+      "title_zh": "[国际矿业研报] Harnessing AI to make mining safer",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTE9fYmIyY05aVmZldktmemJOVGg1STkycVlvTHdOOWtzV19EeF83RDlSUTIxa2tzeEtLOHVPbW5CMFNUX21fTHNSRTNnZ1VkLWlKUXA3SWNEc3lwRHdKY1FQMkdjTmZzSWkyQUJZNjBkTUtsb1JHbFhQemdRd0FlcnZTb3F6ZnFhZDNQTDl0djE0aU1JaFM4M0JDX1NrNVFZM2o4",
+      "published_at": "2026-09-23T07:00:00Z",
+      "raw_snippet": "McKinsey & Company",
+      "topics": [
+        "智能矿山"
+      ],
+      "summary_zh": "国际矿业咨询研报 (McKinsey/Deloitte/PwC/IEA)聚焦「智能矿山」，倾向中性跟踪观察。原文摘要：McKinsey & Company",
+      "key_points": [
+        "机构与主题：国际矿业咨询研报 (McKinsey/Deloitte/PwC/IEA) · 智能矿山",
+        "核心立场：中性跟踪观察",
+        "原文核心线索：McKinsey & Company"
+      ],
+      "metrics_cited": [],
+      "stance": "neutral",
       "is_ai_summarized": false
     },
     {
@@ -2442,6 +3560,57 @@
       "is_ai_summarized": false
     },
     {
+      "id": "4631578f432206eb",
+      "camp": "mining_global",
+      "source_id": "global_mining_reports",
+      "source_name": "国际矿业咨询研报 (McKinsey/Deloitte/PwC/IEA)",
+      "short_name": "国际矿业研报",
+      "title": "Deloitte WA Index: Market cap of WA listed entities up 36% in FY26",
+      "title_zh": "[国际矿业研报] Deloitte WA Index: Market cap of WA listed entities up 36% in FY26",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWmhoS2xTektjM2xLZUg1bF9tOWNVXzlWSElZdVBJMF9YZk1fYUttbzk5Mzh4VkVFR2p1RWpldHRsU2NVQnEzX0dPNFdhQTRiRjNsYVkwZGVleXo5cmM4dVU1cmo3OE45ZnJVTmRyS001NXI2clloNi1XOEZQZlBYdmhybUdXWXAwM1lLZGc5QVRkSl9tRGxocDRFZmdHVHYtN25CdXAwdkllejBF",
+      "published_at": "2026-08-03T07:00:00Z",
+      "raw_snippet": "Deloitte",
+      "topics": [
+        "智能矿山"
+      ],
+      "summary_zh": "国际矿业咨询研报 (McKinsey/Deloitte/PwC/IEA)聚焦「智能矿山」，倾向中性跟踪观察。原文摘要：Deloitte 文中提及数据：36%。",
+      "key_points": [
+        "机构与主题：国际矿业咨询研报 (McKinsey/Deloitte/PwC/IEA) · 智能矿山",
+        "核心立场：中性跟踪观察",
+        "原文核心线索：Deloitte",
+        "文中明确数字：36%"
+      ],
+      "metrics_cited": [
+        "36%"
+      ],
+      "stance": "neutral",
+      "is_ai_summarized": false
+    },
+    {
+      "id": "dab6ceee054dbbb4",
+      "camp": "mining_global",
+      "source_id": "global_mining_reports",
+      "source_name": "国际矿业咨询研报 (McKinsey/Deloitte/PwC/IEA)",
+      "short_name": "国际矿业研报",
+      "title": "2026 Aerospace and Defense Industry Outlook: Midyear update",
+      "title_zh": "[国际矿业研报] 2026 Aerospace and Defense Industry Outlook: Midyear update",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxORmZVT1VXa1dlTDd4OUp1ZXNYOURTc1huVXJmOGo3alNxNjkyaFNUT2V3UlhqMFRnVFBCcE1fcGNqOXZ0NE9DMElLN19oc29ZRXhDSE15NHllSzRibk9uTUc5MW12WDhBYnhaOUNSX3FiV2RsTlhNZjNaM18xc0NfNkVCVkFfenp6cldqdFpfWG1oM21BbjJfWmtpMkhWWXllemVzX2dFejhqOW5vbzNmQ1VHMXROVmVsTGs3djZJekRJWFk",
+      "published_at": "2026-08-03T07:00:00Z",
+      "raw_snippet": "Deloitte",
+      "topics": [
+        "智能矿山"
+      ],
+      "summary_zh": "国际矿业咨询研报 (McKinsey/Deloitte/PwC/IEA)聚焦「智能矿山」，倾向中性跟踪观察。原文摘要：Deloitte",
+      "key_points": [
+        "机构与主题：国际矿业咨询研报 (McKinsey/Deloitte/PwC/IEA) · 智能矿山",
+        "核心立场：中性跟踪观察",
+        "原文核心线索：Deloitte"
+      ],
+      "metrics_cited": [],
+      "stance": "neutral",
+      "is_ai_summarized": false
+    },
+    {
       "id": "bf29730299a81e81",
       "camp": "wall_street",
       "source_id": "blackrock_bii",
@@ -2466,6 +3635,30 @@
       "is_ai_summarized": false
     },
     {
+      "id": "7bd8e9613e194987",
+      "camp": "mining_global",
+      "source_id": "global_mining_reports",
+      "source_name": "国际矿业咨询研报 (McKinsey/Deloitte/PwC/IEA)",
+      "short_name": "国际矿业研报",
+      "title": "African bedrock: How the continent’s minerals can help power the world",
+      "title_zh": "[国际矿业研报] African bedrock: How the continent’s minerals can help power the world",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPdzVNekVrVUdramI2QW5RS3JYMVpkeS1wb09RcU5sWDExQ181eXVleTQxcllzQjRwazZzek0yd2FXdWtpcmJoWThnUGpZaHJreWkxWWVKcjB2ZktJMHl2RVB4ZUI1bkR0WEhwbGZHWURxbWhVcVl3MmRZY3hHY3JzVXpTTjRtTlVmVXZiNnFWQVE1a3Zqc2ltbnB4RU9zOFVjOTVURFY3UXhOeVBWMWM0QkZGTEV6eXc2VFc0ai03NDdNQlp1ZEpZYmpZdjc5aEM2",
+      "published_at": "2026-06-29T07:00:00Z",
+      "raw_snippet": "McKinsey & Company",
+      "topics": [
+        "智能矿山"
+      ],
+      "summary_zh": "国际矿业咨询研报 (McKinsey/Deloitte/PwC/IEA)聚焦「智能矿山」，倾向中性跟踪观察。原文摘要：McKinsey & Company",
+      "key_points": [
+        "机构与主题：国际矿业咨询研报 (McKinsey/Deloitte/PwC/IEA) · 智能矿山",
+        "核心立场：中性跟踪观察",
+        "原文核心线索：McKinsey & Company"
+      ],
+      "metrics_cited": [],
+      "stance": "neutral",
+      "is_ai_summarized": false
+    },
+    {
       "id": "316d2adaaa7e4cbe",
       "camp": "wall_street",
       "source_id": "blackrock_bii",
@@ -2484,6 +3677,54 @@
         "机构与主题：贝莱德智库 BlackRock BII · 宏观与增长",
         "核心立场：中性跟踪观察",
         "原文核心线索：BlackRock"
+      ],
+      "metrics_cited": [],
+      "stance": "neutral",
+      "is_ai_summarized": false
+    },
+    {
+      "id": "71b30007eeffd5bb",
+      "camp": "mining_china",
+      "source_id": "cn_smart_mining_policy",
+      "source_name": "中国矿山安监与政策",
+      "short_name": "矿山政策",
+      "title": "智慧矿山“安”行：一座铁矿的无人革新",
+      "title_zh": "智慧矿山“安”行：一座铁矿的无人革新",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPYU1rYVd4TjhjQXJhYzNOYVc0UzVzX1RySWNWUm1YbkNmSUZfeU1tdFdhLUZHT25MeXJyOHIxWklib3V2V3pEM3BVVEhKZkhEZXlxcFZWVGFOcmRMN19waldVTGRUOE1DYndJeVNzMV9yX0luRHBnXzF1Vmg5akQyLWhaRXF0SHp4MFc5ZDh4dVhicXdfUmMwNE9R",
+      "published_at": "2026-06-10T07:00:00Z",
+      "raw_snippet": "新华网客户端",
+      "topics": [
+        "智能矿山"
+      ],
+      "summary_zh": "新华网客户端",
+      "key_points": [
+        "来源口径：中国矿山安监与政策 · 智能矿山",
+        "信号属性：中性跟踪观察",
+        "核心要点：新华网客户端"
+      ],
+      "metrics_cited": [],
+      "stance": "neutral",
+      "is_ai_summarized": false
+    },
+    {
+      "id": "c9aa135b82268e5c",
+      "camp": "mining_global",
+      "source_id": "global_mining_reports",
+      "source_name": "国际矿业咨询研报 (McKinsey/Deloitte/PwC/IEA)",
+      "short_name": "国际矿业研报",
+      "title": "Tanzania’s Budget 2026/27 : A new era of value addition and economic transformation",
+      "title_zh": "[国际矿业研报] Tanzania’s Budget 2026/27 : A new era of value addition and economic transformation",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQOTBFUkNfT19Oc1gxYmhGSk5IVmE2SDg4dVRIVnBEVnpEMF9uTW1YbEpOaUN0VEtERXZ2enp1S0E0RmZ3VERsd3cwZG1ITkpXM3BmeU5mdlhlOV9oRGowUGh2WXoydEZ5UzlMdlRMREl6QUh0U3ZOZUVZdzJJVHVjVUNuemV6bjdDNkJnRnRHZURfNXZfTzFDMGlkZVc2N2pPbk41LW5raWdIX3FwN2hER0VLd2Q3RVV4YkV4S3l4c0ktR091T0JzNw",
+      "published_at": "2026-06-08T07:00:00Z",
+      "raw_snippet": "Deloitte",
+      "topics": [
+        "智能矿山"
+      ],
+      "summary_zh": "国际矿业咨询研报 (McKinsey/Deloitte/PwC/IEA)聚焦「智能矿山」，倾向中性跟踪观察。原文摘要：Deloitte",
+      "key_points": [
+        "机构与主题：国际矿业咨询研报 (McKinsey/Deloitte/PwC/IEA) · 智能矿山",
+        "核心立场：中性跟踪观察",
+        "原文核心线索：Deloitte"
       ],
       "metrics_cited": [],
       "stance": "neutral",
@@ -2708,6 +3949,30 @@
       "is_ai_summarized": false
     },
     {
+      "id": "c7bf0b1f9133a662",
+      "camp": "mining_china",
+      "source_id": "cn_smart_mining_policy",
+      "source_name": "中国矿山安监与政策",
+      "short_name": "矿山政策",
+      "title": "国家矿山安全监察局青海局下沉矿区 推进矿山智能化建设 - 国家矿山安全监察局",
+      "title_zh": "国家矿山安全监察局青海局下沉矿区 推进矿山智能化建设 - 国家矿山安全监察局",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9iVmpVek5TRF91ck9yUUxlNHJNcGNReWp2amE0ZTZZRTVDZ1BnMzFTZ1dkSHJGdDNLU2dObU1Kclo5aXhnbW5UR1pkcWowV1pYeEQtaGlIdmxBUlMyUFlKZno0cHRXNGkxazR0eGU2SFprN0dJc0Nsbmp1dDNzdw",
+      "published_at": "2024-12-30T08:00:00Z",
+      "raw_snippet": "国家矿山安全监察局青海局下沉矿区 推进矿山智能化建设 国家矿山安全监察局",
+      "topics": [
+        "智能矿山"
+      ],
+      "summary_zh": "国家矿山安全监察局青海局下沉矿区 推进矿山智能化建设 国家矿山安全监察局",
+      "key_points": [
+        "来源口径：中国矿山安监与政策 · 智能矿山",
+        "信号属性：中性跟踪观察",
+        "核心要点：国家矿山安全监察局青海局下沉矿区 推进矿山智能化建设 国家矿山安全监察局"
+      ],
+      "metrics_cited": [],
+      "stance": "neutral",
+      "is_ai_summarized": false
+    },
+    {
       "id": "f2485d6bef5ca007",
       "camp": "wall_street",
       "source_id": "bridgewater",
@@ -2854,6 +4119,54 @@
       "is_ai_summarized": false
     },
     {
+      "id": "25e849a13f706548",
+      "camp": "mining_china",
+      "source_id": "cn_smart_mining_policy",
+      "source_name": "中国矿山安监与政策",
+      "short_name": "矿山政策",
+      "title": "《矿山智能化标准体系框架》发布 - 国家矿山安全监察局",
+      "title_zh": "《矿山智能化标准体系框架》发布 - 国家矿山安全监察局",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTTdmYXZ4X1dCY0dFeEo2LWppTGQ0V0pMRU5qcHZlelNLYTVfSUVGd2RXQjhMNjBGQlJWaXp4cW9fSS1vVDhwR2QxeFhfTm0xcU5Na0l4SlRsUDRFalp6R2I3NmdtM1dQaEdDVUUtVUZNaERXTkVPVlBYYm85WnJjYjhyZw",
+      "published_at": "2023-08-15T07:00:00Z",
+      "raw_snippet": "《矿山智能化标准体系框架》发布 国家矿山安全监察局",
+      "topics": [
+        "智能矿山"
+      ],
+      "summary_zh": "《矿山智能化标准体系框架》发布 国家矿山安全监察局",
+      "key_points": [
+        "来源口径：中国矿山安监与政策 · 智能矿山",
+        "信号属性：政策与官方数据口径",
+        "核心要点：《矿山智能化标准体系框架》发布 国家矿山安全监察局"
+      ],
+      "metrics_cited": [],
+      "stance": "policy",
+      "is_ai_summarized": false
+    },
+    {
+      "id": "7ba104c7e247948c",
+      "camp": "mining_china",
+      "source_id": "cn_smart_mining_policy",
+      "source_name": "中国矿山安监与政策",
+      "short_name": "矿山政策",
+      "title": "小保当矿业：打造5G+智能化煤矿“新样板” - 国家矿山安全监察局",
+      "title_zh": "小保当矿业：打造5G+智能化煤矿“新样板” - 国家矿山安全监察局",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNN0U0cXlRMUgxSVpFbUtoRjA4WWNYSGpYX3o0MUdTM3c1WWljYzgyZkEyWkVIRVNlYWUzU3FOQmdjZzdraThrQm9leEVuQnBZU1dMMzlDVXFpWHJ4ZjNnMDl1SzNuTHozdU9jcFh5ejFHT2dVTjF1ZHRNdTgtRVItZl9xWHM3M3JaeUVQWDNqTE1PSzAzWTlaTDQ5U0w",
+      "published_at": "2023-07-31T07:00:00Z",
+      "raw_snippet": "小保当矿业：打造5G+智能化煤矿“新样板” 国家矿山安全监察局",
+      "topics": [
+        "智能矿山"
+      ],
+      "summary_zh": "小保当矿业：打造5G+智能化煤矿“新样板” 国家矿山安全监察局",
+      "key_points": [
+        "来源口径：中国矿山安监与政策 · 智能矿山",
+        "信号属性：中性跟踪观察",
+        "核心要点：小保当矿业：打造5G+智能化煤矿“新样板” 国家矿山安全监察局"
+      ],
+      "metrics_cited": [],
+      "stance": "neutral",
+      "is_ai_summarized": false
+    },
+    {
       "id": "f6782b7bb155f8bb",
       "camp": "wall_street",
       "source_id": "jp_morgan",
@@ -2920,6 +4233,54 @@
         "机构与主题：桥水 Bridgewater · 宏观与增长",
         "核心立场：中性跟踪观察",
         "原文核心线索：The Tightening Cycle Is Approaching Stage 3: Guideposts We’re Watching Bridgewater Associates"
+      ],
+      "metrics_cited": [],
+      "stance": "neutral",
+      "is_ai_summarized": false
+    },
+    {
+      "id": "c12a90f881dc10f9",
+      "camp": "mining_china",
+      "source_id": "cn_smart_mining_policy",
+      "source_name": "中国矿山安监与政策",
+      "short_name": "矿山政策",
+      "title": "矿山智能化建设国家矿山安全监察局 - 国家矿山安全监察局",
+      "title_zh": "矿山智能化建设国家矿山安全监察局 - 国家矿山安全监察局",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1BWC0tQkgzN1lNalAtZmtudldrNjRZcG1BdHdxQTVSUU9YS21UcURJSWFhRGJjVWtpTno3UG1xMlBtSGl2ZGt6MGhiMXRiMkFwS3pHNzhyeDN2bC1Wc0JQWUUtZXE1OV83WVpna0lqc25uc3MtdTg1WmpUbjJ1Zw",
+      "published_at": "2022-08-02T12:22:51Z",
+      "raw_snippet": "矿山智能化建设国家矿山安全监察局 国家矿山安全监察局",
+      "topics": [
+        "智能矿山"
+      ],
+      "summary_zh": "矿山智能化建设国家矿山安全监察局 国家矿山安全监察局",
+      "key_points": [
+        "来源口径：中国矿山安监与政策 · 智能矿山",
+        "信号属性：中性跟踪观察",
+        "核心要点：矿山智能化建设国家矿山安全监察局 国家矿山安全监察局"
+      ],
+      "metrics_cited": [],
+      "stance": "neutral",
+      "is_ai_summarized": false
+    },
+    {
+      "id": "2a6efc85c03867b7",
+      "camp": "mining_china",
+      "source_id": "cn_smart_mining_policy",
+      "source_name": "中国矿山安监与政策",
+      "short_name": "矿山政策",
+      "title": "三部门联合公告有色金属行业智能矿山建设指南 - 国家矿山安全监察局",
+      "title_zh": "三部门联合公告有色金属行业智能矿山建设指南 - 国家矿山安全监察局",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYUFQWUVvZ0tmYXk0Tmt4TkZ0ek9nTm01MXN2MWswbWlKVG5meXRrNVVfMmlMNk9wMFRBR3R0NmJNak5iUGhnek1FVHJtZ3F1a2M5ZlluYzVyYzVJQmdWbk85NW1nb2U4YVdNR3AtRDZLUS1LWHhlcWY3dTBZdVhHT2Fja2wyaXV6UjdoYVJaZ3pNQUNfOW1hWg",
+      "published_at": "2021-07-16T08:16:10Z",
+      "raw_snippet": "三部门联合公告有色金属行业智能矿山建设指南 国家矿山安全监察局",
+      "topics": [
+        "智能矿山"
+      ],
+      "summary_zh": "三部门联合公告有色金属行业智能矿山建设指南 国家矿山安全监察局",
+      "key_points": [
+        "来源口径：中国矿山安监与政策 · 智能矿山",
+        "信号属性：中性跟踪观察",
+        "核心要点：三部门联合公告有色金属行业智能矿山建设指南 国家矿山安全监察局"
       ],
       "metrics_cited": [],
       "stance": "neutral",
@@ -3071,6 +4432,21 @@
     }
   ],
   "specials": [
+    {
+      "id": "b3ac74b7f7f2f93a",
+      "title": "智能矿山双视角研报精选：全球 AI 降本浪潮与中国规模化落地对照",
+      "subtitle": "综合麦肯锡 / 德勤 / PwC / IEA 2025–2026 国际研报与国家矿山安监局核心政策、无人矿卡一线动态整理",
+      "published_at": "2026-11-29T04:25:00Z",
+      "source_label": "智能矿山研报专刊",
+      "topics": [
+        "智能矿山",
+        "AI与科技",
+        "能源与大宗"
+      ],
+      "summary_zh": "系统梳理麦肯锡、德勤、普华永道、IEA 最新矿业智能化研报核心发现，对照中国矿安〔2024〕42号、矿安综〔2025〕20号政策指标与超 4000 台无人驾驶矿卡落地实况，呈现全球与中国智能矿山演进路径差异与跟踪框架。",
+      "body_md": "# 智能矿山双视角研报精选：全球 AI 降本浪潮与中国规模化落地对照\n\n> 注：本专刊全部数据、文号与研报结论均来自 2024–2026 年公开权威研报、部委文件与本站实时抓取的一手行业动态，绝不编造未披露数据，仅作个人行业与学术研究参考。\n\n## 一、全球智能矿山权威研报精选（2025–2026）\n\n- **麦肯锡（McKinsey & Company）《Global Materials Perspective》与 AI 安全专题**：直指行业“生产力悖论”——尽管自动化投入持续加码，全球矿业整体劳动生产率仍显滞后。但 AI 正跨过单点试点进入利润表（P&L）兑现阶段：在**磨矿浮选控制、停机检修优化、预测性维护**三大场景，龙头矿企已验证可带来 **10%–15% 的 EBITDA 提升潜力**；同时依托视觉疲劳监测与地压预警强化一线安全。官方门户：[McKinsey Metals & Mining](https://www.mckinsey.com/industries/metals-and-mining/our-insights)\n- **德勤（Deloitte）《Tracking the Trends 2025 / 2026》（第 17–18 版）**：2026 版核心主题由“竞争”转向**跨界生态协作**，指出智能矿山成败关键不在单套软件采购，而在于重塑运营模式、打通长期割裂的 **IT（信息技术）与 OT（运营技术）**。报告将 **AI 辅助勘探、下一代数字核心（ERP）、智慧运营、生成式 AI 重塑矿业人力结构**以及关键矿产国家安全列为最高优先级。官方门户：[Deloitte Global](https://www.deloitte.com)\n- **普华永道（PwC）《Mine 2026: Ambition to Action》**：统计全球前 40 大矿企营收突破 **9090 亿美元**、净利润达 **1200 亿美元**（黄金与铜为核心驱动）。调研显示约 **60%** 矿企已将机器学习与 AI 应用于运营脱碳（能耗监测、车队调度与预测性维护），但强调 AI 真正瓶颈在于**领导力变革与一线工程复合人才培养**。官方门户：[PwC Global](https://www.pwc.com)\n- **国际能源署（IEA）关键矿产与低碳开采框架**：面向 2040 年全球能源转型对铜、锂、镍、稀土的持续高需求，IEA 强调新增矿山与深部资源开发必须依托**远程集控中心、矿用装备电动化与无人驾驶矿卡系统（AHS）**，在控制碳排的同时保障深部高危作业安全。官方门户：[IEA](https://www.iea.org)\n- **全球一线动态速览（2026 年 11 月）**：国际矿业媒体 [International Mining](https://im-mining.com/) 与行业跟踪显示，矿用物联网连接节点预计到 2030 年翻倍至 **310 万个**；世界银行启动 **5000 万美元**气候智能型矿业（Climate-Smart Mining）基金；矿山 AI Agent 与百吨级无驾驶室无人矿卡成为最新产品焦点。\n\n## 二、中国智能矿山政策体系与产业落地实况\n\n- **顶层总纲《关于深入推进矿山智能化建设促进矿山安全发展的指导意见》（矿安〔2024〕42号）**：由国家矿山安全监察局、应急管理部、发改委、工信部等七部门联合印发，锚定 **2026 年阶段性刚性目标**：全国煤矿智能化产能占比 **不低于 60%**、智能化工作面常态化运行率 **不低于 80%**；煤矿与非煤矿山危险繁重岗位智能装备或机器人替代率分别 **不低于 30%、20%**，井下人员减少 **10% 以上**。官方门户：[国家矿山安全监察局](https://www.chinamine-safety.gov.cn/)\n- **非煤矿山标准补齐《金属非金属矿山智能化建设指南（2025年版）》（矿安综〔2025〕20号）**：2025 年 12 月印发，填补金属非金属矿山顶层设计空白。文件按**露天矿与地下矿**两大场景，系统规范信息基础、地质保障、开采设计、采矿作业、运输作业、辅助生产、安全监控、综合管控平台等**十大业务系统**，推行“一矿一策、分类分级”。\n- **2026 年最新重心转向“常态化实用”与场景开放**：2026 年 11 月国家矿山安监局公开详解“智慧矿山建设”标志性重大应用场景培育，新疆等重点产区同步发文督导**智能化煤矿常态化运行**，行业考核从“建成验收”全面转向“真用、常用、减人有效”。\n- **露天矿无人驾驶矿卡进入规模爆发期**：国内无人驾驶矿卡保有量由 2024 年约 **2500 台**跃升至 2025–2026 年**突破 4000 台**，纯电/混动无驾驶室原生车加速量产。**方案商**（易控智驾 07687.HK 升级 ORCASTRA 并推出矿山 AI Agent、中科慧拓、踏歌智行）与**主机厂**（三一重工推出百吨级无驾驶室无人矿卡、徐工、临工、山河智能）正形成“前装量产 + 车路云图运营 + 出海”闭环。\n\n## 三、全球 vs 中国智能矿山路径核心对比\n\n- **核心驱动力**：海外巨头（力拓、必和必拓、FMG 等）主要受**高人工成本、偏远矿区招工难、ESG 脱碳与单矿 ROI**驱动；中国由**本质安全红线（减人增安）+ 政策考核 + 新能源装备供应链优势**共同驱动。\n- **场景与技术优势**：海外在超大型露天铁矿/铜矿 AHS 车队长期运维、AI 选矿浮选优化方面积累深厚，但老矿 IT/OT 割裂较严重；中国在 **5G 井下专网覆盖、新能源无人矿卡规模化部署、非煤矿山十大系统标准化与矿山大模型探索**上推进节奏全球领先。\n- **未来 12 个月关键观察点**：1）2026 年底全国煤矿 **60%** 智能化产能与 **80%** 常态化运行率验收成色；2）《金属非金属矿山智能化建设指南（2025年版）》在金属矿地下/露天场景的落地示范；3）中国无人矿卡与成套智能装备在澳大利亚、非洲、南美矿区的海外商业化突破。\n\n## 四、如何继续往本专栏补充你的专属矿山研报\n\n1. 你手头有麦肯锡/券商/行业协会的智能矿山 PDF 研报，直接放进 `D:\\macro-brief\\content\\inbox\\`，站点下次构建会自动解析入库；\n2. 用网页版 Gemini **Deep Research** 针对特定方向（例如“地下金属矿无轨装备遥控 vs 全自主技术路线”或“露天矿纯电无人矿卡 TCO 测算”）跑完深度报告并导出 Google Docs，告诉我后我可以一键拉取并自动发布为新的**智能矿山深度专刊**。",
+      "origin_url": ""
+    },
     {
       "id": "317d7e378aa72a87",
       "title": "首期双视角专刊：股市波动、利率转向与 AI 资本周期的中外口径对照",

@@ -1,4 +1,4 @@
-import { BookOpenText, Building2, Landmark, Scale } from 'lucide-react';
+import { BookOpenText, Building2, Cpu, Landmark, Scale } from 'lucide-react';
 import type { ActiveTab } from '../types/brief';
 
 interface BottomNavProps {
@@ -10,6 +10,7 @@ const ITEMS: { id: ActiveTab; label: string; Icon: typeof Scale }[] = [
   { id: 'dual', label: '双视角', Icon: Scale },
   { id: 'wall_street', label: '华尔街', Icon: Building2 },
   { id: 'china_official', label: '央视权威', Icon: Landmark },
+  { id: 'smart_mining', label: '智能矿山', Icon: Cpu },
   { id: 'specials', label: '深度专刊', Icon: BookOpenText },
 ];
 
@@ -24,7 +25,7 @@ export function BottomNav({ activeTab, onTabChange }: BottomNavProps) {
         paddingBottom: 'env(safe-area-inset-bottom, 0px)',
       }}
     >
-      <div className="mx-auto grid max-w-lg grid-cols-4">
+      <div className="mx-auto grid max-w-lg grid-cols-5">
         {ITEMS.map(({ id, label, Icon }) => {
           const active = activeTab === id;
           return (
@@ -38,7 +39,9 @@ export function BottomNav({ activeTab, onTabChange }: BottomNavProps) {
                 color: active
                   ? id === 'china_official'
                     ? 'var(--accent-cn)'
-                    : 'var(--accent-ws)'
+                    : id === 'smart_mining'
+                      ? 'var(--accent-mining)'
+                      : 'var(--accent-ws)'
                   : 'var(--text-muted)',
               }}
             >

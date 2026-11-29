@@ -62,5 +62,37 @@
     "status": "ok",
     "fetched_count": 18,
     "error_message": ""
+  },
+  {
+    "source_id": "global_smart_mining",
+    "source_name": "全球智能矿山前沿",
+    "camp": "mining_global",
+    "status": "ok",
+    "fetched_count": 15,
+    "error_message": ""
+  },
+  {
+    "source_id": "global_mining_reports",
+    "source_name": "国际矿业咨询研报 (McKinsey/Deloitte/PwC/IEA)",
+    "camp": "mining_global",
+    "status": "ok",
+    "fetched_count": 12,
+    "error_message": ""
+  },
+  {
+    "source_id": "cn_smart_mining_policy",
+    "source_name": "中国矿山安监与政策",
+    "camp": "mining_china",
+    "status": "ok",
+    "fetched_count": 15,
+    "error_message": ""
+  },
+  {
+    "source_id": "cn_smart_mining_industry",
+    "source_name": "中国智能矿山与无人矿卡",
+    "camp": "mining_china",
+    "status": "ok",
+    "fetched_count": 15,
+    "error_message": ""
   }
 ]

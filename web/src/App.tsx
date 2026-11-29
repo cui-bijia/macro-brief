@@ -23,6 +23,7 @@ export function App({ initialBundle }: AppProps) {
   const [query, setQuery] = useState('');
   const [selectedTopic, setSelectedTopic] = useState('全部');
   const [selectedSource, setSelectedSource] = useState('全部机构');
+  const [miningScope, setMiningScope] = useState<'all' | 'mining_global' | 'mining_china'>('all');
   const [savedOnly, setSavedOnly] = useState(false);
   const [detailItem, setDetailItem] = useState<SourceItem | null>(null);
   const [detailSpecial, setDetailSpecial] = useState<SpecialReport | null>(null);
@@ -90,6 +91,10 @@ export function App({ initialBundle }: AppProps) {
   const handleTabChange = (tab: ActiveTab) => {
     setActiveTab(tab);
     setSelectedSource('全部机构');
+    setMiningScope('all');
+    if (tab === 'smart_mining') {
+      setSelectedTopic('全部');
+    }
     setSavedOnly(false);
   };
 
@@ -124,11 +129,47 @@ export function App({ initialBundle }: AppProps) {
     if (activeTab === 'china_official') {
       return bundle.items.filter((i) => i.camp === 'china_official');
     }
+    if (activeTab === 'smart_mining') {
+      return bundle.items.filter((i) => {
+        if (i.camp !== 'mining_global' && i.camp !== 'mining_china') return false;
+        if (miningScope !== 'all' && i.camp !== miningScope) return false;
+        return true;
+      });
+    }
     if (activeTab === 'specials') {
       return bundle.items.filter((i) => i.camp === 'personal_import');
     }
     return bundle.items;
-  }, [bundle, activeTab, savedOnly, bookmarks]);
+  }, [bundle, activeTab, savedOnly, bookmarks, miningScope]);
+
+  const allMiningItems = useMemo(() => {
+    if (!bundle) return [];
+    return bundle.items.filter((i) => i.camp === 'mining_global' || i.camp === 'mining_china');
+  }, [bundle]);
+
+  const miningCounts = useMemo(() => {
+    const globalCount = allMiningItems.filter((i) => i.camp === 'mining_global').length;
+    const chinaCount = allMiningItems.filter((i) => i.camp === 'mining_china').length;
+    return { all: allMiningItems.length, global: globalCount, china: chinaCount };
+  }, [allMiningItems]);
+
+  const miningDualBrief = useMemo(() => {
+    if (!bundle) return null;
+    const brief = bundle.dual_briefs.find((b) => b.topic === '智能矿山') ?? null;
+    if (!brief || !qLower) return brief;
+    const hay = `${brief.topic} ${brief.headline} ${brief.wall_street_angle} ${brief.china_official_angle} ${brief.divergence_note}`.toLowerCase();
+    return hay.includes(qLower) ? brief : null;
+  }, [bundle, qLower]);
+
+  const miningSpecials = useMemo(() => {
+    if (!bundle) return [];
+    return bundle.specials.filter((s) => {
+      if (!s.topics.includes('智能矿山')) return false;
+      if (!qLower) return true;
+      const hay = `${s.title} ${s.subtitle} ${s.summary_zh} ${s.body_md}`.toLowerCase();
+      return hay.includes(qLower);
+    });
+  }, [bundle, qLower]);
 
   const availableSources = useMemo(() => {
     return Array.from(new Set(campItems.map((i) => i.short_name)));
@@ -188,6 +229,7 @@ export function App({ initialBundle }: AppProps) {
         generatedAt={bundle.generated_at}
         wallStreetCount={bundle.stats.wall_street_count}
         chinaCount={bundle.stats.china_official_count}
+        smartMiningCount={bundle.stats.smart_mining_count ?? allMiningItems.length}
         bookmarkCount={bookmarks.length}
         savedOnly={savedOnly}
         onToggleSavedOnly={() => setSavedOnly((v) => !v)}
@@ -199,10 +241,14 @@ export function App({ initialBundle }: AppProps) {
         <FilterBar
           query={query}
           onQueryChange={setQuery}
-          topics={bundle.topics}
+          topics={activeTab === 'smart_mining' ? [] : bundle.topics}
           selectedTopic={selectedTopic}
           onSelectTopic={setSelectedTopic}
-          sources={activeTab === 'wall_street' || activeTab === 'china_official' ? availableSources : undefined}
+          sources={
+            activeTab === 'wall_street' || activeTab === 'china_official' || activeTab === 'smart_mining'
+              ? availableSources
+              : undefined
+          }
           selectedSource={selectedSource}
           onSelectSource={setSelectedSource}
         />
@@ -262,6 +308,85 @@ export function App({ initialBundle }: AppProps) {
                 />
               ))
             )}
+          </section>
+        ) : activeTab === 'smart_mining' ? (
+          <section aria-label="全球与中国智能矿山专栏" className="space-y-5">
+            {miningDualBrief && (
+              <DualViewCard
+                brief={miningDualBrief}
+                itemsById={itemsById}
+                onSelectItem={setDetailItem}
+              />
+            )}
+
+            {miningSpecials.length > 0 && (
+              <div className="space-y-3">
+                <h2 className="font-editorial text-base font-bold">智能矿山权威研报与专刊</h2>
+                <div className="grid grid-cols-1 gap-3 md:grid-cols-2">
+                  {miningSpecials.map((rep) => (
+                    <SpecialCard key={rep.id} report={rep} onOpen={setDetailSpecial} />
+                  ))}
+                </div>
+              </div>
+            )}
+
+            <div className="space-y-3">
+              <div className="flex flex-wrap items-center justify-between gap-2">
+                <h2 className="font-editorial text-base font-bold">全球与中国智能矿山最新动态</h2>
+                <div className="flex gap-1.5" role="group" aria-label="矿山视角切换">
+                  {(
+                    [
+                      { id: 'all', label: `全部 (${miningCounts.all})` },
+                      { id: 'mining_global', label: `全球矿山 (${miningCounts.global})` },
+                      { id: 'mining_china', label: `中国矿山 (${miningCounts.china})` },
+                    ] as const
+                  ).map((opt) => {
+                    const active = miningScope === opt.id;
+                    return (
+                      <button
+                        key={opt.id}
+                        type="button"
+                        onClick={() => {
+                          setMiningScope(opt.id);
+                          setSelectedSource('全部机构');
+                        }}
+                        aria-pressed={active}
+                        className="rounded-full border px-2.5 py-1 text-xs font-medium"
+                        style={{
+                          borderColor: active ? 'var(--accent-mining)' : 'var(--border-hairline)',
+                          backgroundColor: active ? 'var(--accent-mining-soft)' : 'var(--bg-surface)',
+                          color: active ? 'var(--accent-mining)' : 'var(--text-secondary)',
+                        }}
+                      >
+                        {opt.label}
+                      </button>
+                    );
+                  })}
+                </div>
+              </div>
+
+              {filteredItems.length === 0 ? (
+                <div
+                  role="status"
+                  className="rounded-xl border px-4 py-10 text-center text-sm"
+                  style={{ backgroundColor: 'var(--bg-surface)', borderColor: 'var(--border-hairline)', color: 'var(--text-muted)' }}
+                >
+                  当前筛选条件下暂无智能矿山动态，试试切换「全部」或清空关键词。
+                </div>
+              ) : (
+                <div className="grid grid-cols-1 gap-3 md:grid-cols-2">
+                  {filteredItems.map((item) => (
+                    <SourceCard
+                      key={item.id}
+                      item={item}
+                      bookmarked={bookmarks.includes(item.id)}
+                      onToggleBookmark={toggleBookmark}
+                      onOpenDetail={setDetailItem}
+                    />
+                  ))}
+                </div>
+              )}
+            </div>
           </section>
         ) : activeTab === 'specials' ? (
           <section aria-label="深度专刊与个人导入研报" className="space-y-5">

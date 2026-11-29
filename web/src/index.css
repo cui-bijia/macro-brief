@@ -15,6 +15,8 @@
   --accent-cn-soft: #fef2f2;
   --accent-personal: #047857;
   --accent-personal-soft: #ecfdf5;
+  --accent-mining: #b45309;
+  --accent-mining-soft: #fef3c7;
 }
 
 .dark {
@@ -32,6 +34,8 @@
   --accent-cn-soft: #3a191c;
   --accent-personal: #34d399;
   --accent-personal-soft: #113027;
+  --accent-mining: #fbbf24;
+  --accent-mining-soft: #3b2810;
 }
 
 * {

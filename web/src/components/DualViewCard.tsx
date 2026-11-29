@@ -15,6 +15,10 @@ export function DualViewCard({ brief, itemsById, onSelectItem }: DualViewCardPro
     .map((id) => itemsById.get(id))
     .filter((x): x is SourceItem => Boolean(x));
 
+  const isSmartMining = brief.topic === '智能矿山';
+  const leftLabel = isSmartMining ? '全球智能矿山与国际研报' : '华尔街巨头口径';
+  const rightLabel = isSmartMining ? '中国智能矿山与政策动态' : '央视与国内权威口径';
+
   return (
     <article
       className="overflow-hidden rounded-xl border"
@@ -48,7 +52,7 @@ export function DualViewCard({ brief, itemsById, onSelectItem }: DualViewCardPro
         <div className="p-4" style={{ borderColor: 'var(--border-hairline)' }}>
           <div className="flex items-center gap-1.5 text-xs font-semibold" style={{ color: 'var(--accent-ws)' }}>
             <Building2 className="h-3.5 w-3.5" aria-hidden="true" />
-            <span>华尔街巨头口径</span>
+            <span>{leftLabel}</span>
           </div>
           <p className="mt-2 text-sm leading-relaxed" style={{ color: 'var(--text-primary)' }}>
             {brief.wall_street_angle}
@@ -74,7 +78,7 @@ export function DualViewCard({ brief, itemsById, onSelectItem }: DualViewCardPro
         <div className="p-4" style={{ borderColor: 'var(--border-hairline)' }}>
           <div className="flex items-center gap-1.5 text-xs font-semibold" style={{ color: 'var(--accent-cn)' }}>
             <Landmark className="h-3.5 w-3.5" aria-hidden="true" />
-            <span>央视与国内权威口径</span>
+            <span>{rightLabel}</span>
           </div>
           <p className="mt-2 text-sm leading-relaxed" style={{ color: 'var(--text-primary)' }}>
             {brief.china_official_angle}

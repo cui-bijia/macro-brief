@@ -3,7 +3,7 @@
     "id": "3cd8e70171d1007f",
     "topic": "宏观与增长",
     "headline": "宏观与增长：高盛、摩根大通 vs 央视经济 双视角聚焦",
-    "updated_at": "2026-11-29T04:21:04Z",
+    "updated_at": "2026-11-29T04:31:19Z",
     "wall_street_angle": "高盛、摩根大通近期在「宏观与增长」方向重点讨论：《European Stocks Are Forecast to Rise in 2027 Even as Earnings Growth Slows》；《The Outlook for Retail Stocks as Black Friday Approaches》。核心偏重全球资产定价、市场波动应对与跨区配置风险。",
     "china_official_angle": "央视经济同期围绕「宏观与增长」重点释放：《大幅提升、高速增长！ “数”看中国经济肌体中稳稳生长的市场活力》；《三个维度透视前10个月规上工业利润走势》。核心偏重宏观基本面韧性、政策落地节奏与实体产业数据。",
     "divergence_note": "外资机构侧重市场预期交易与全球传导链条，国内权威口径侧重中长期政策落地与实体经济指标；建议结合下方两方一手原文交叉核对时间差与数据基数。",
@@ -25,10 +25,35 @@
     "is_ai_generated": false
   },
   {
+    "id": "21b400ab949c5a77",
+    "topic": "智能矿山",
+    "headline": "智能矿山：全球矿业 vs 矿山政策、中国矿山 全球与中国双视角",
+    "updated_at": "2026-11-29T04:31:19Z",
+    "wall_street_angle": "全球矿业前沿与国际研报（全球矿业）近期聚焦：《EACON announces significant ORCASTRA upgrades plus new mining AI agent - International Mining》；《EACON Group (SEHK:7687) Signed An Autonomous Mining Agreement - Yahoo Finance》。核心偏重矿山 AI 安全与降本、自动化采运装备（AHS）、关键矿产与 IT/OT 融合。",
+    "china_official_angle": "中国矿山政策与产业一线（矿山政策、中国矿山）同期聚焦：《兰花集团伯方煤矿系统化推进智慧矿山建设》；《国家矿山安监局答海报新闻：培育和开放“智慧矿山建设”场景，推动人工智能等新技术落地 - 海报新闻》。核心偏重国家矿山安监局智能化标准落地、露天矿无人驾驶矿卡集群与井下减人增安。",
+    "divergence_note": "海外巨头与国际咨询（McKinsey/Deloitte/PwC/IEA）偏重存量大型矿山单点 ROI、AI 选矿与预测性维护及脱碳；中国路径在顶层安全政策强牵引下，露天矿新能源无人矿卡集群与智能化煤矿规模化落地节奏领先全球。",
+    "watch_points": [
+      "重点跟踪全球无人矿卡（AHS）出货量与中国煤矿/非煤矿山智能化常态化运行率",
+      "对照《金属非金属矿山智能化建设指南（2025年版）》与中国露天矿无人矿卡商业化进展",
+      "点击顶部/底部「智能矿山」专栏，可一键查阅全球与中国动态流及精选权威研报专刊"
+    ],
+    "wall_street_item_ids": [
+      "3781a3de55521355",
+      "13ec2e46e9d26871",
+      "8bdc64fc265e00ef"
+    ],
+    "china_official_item_ids": [
+      "7a4ea994d00bd3f5",
+      "bc23e20e6372daee",
+      "caf3fcb6c8cc4ac6"
+    ],
+    "is_ai_generated": false
+  },
+  {
     "id": "6cef72fec3cd54c0",
     "topic": "AI与科技",
     "headline": "AI与科技：高盛、摩根士丹利 vs 央视经济、央视财经 双视角聚焦",
-    "updated_at": "2026-11-29T04:21:04Z",
+    "updated_at": "2026-11-29T04:31:19Z",
     "wall_street_angle": "高盛、摩根士丹利近期在「AI与科技」方向重点讨论：《What Will Determine the Durability of the AI Investment Cycle?》；《Is the AI Investment Cycle Durable?》。核心偏重全球资产定价、市场波动应对与跨区配置风险。",
     "china_official_angle": "央视经济、央视财经同期围绕「AI与科技」重点释放：《从手工取样到智能智造 仿真花“开”出亿级大市场》；《冬菜上市“蔬”写乡村新“途”景 科技支撑成为蔬菜产业提质增效“新引擎”》。核心偏重宏观基本面韧性、政策落地节奏与实体产业数据。",
     "divergence_note": "外资机构侧重市场预期交易与全球传导链条，国内权威口径侧重中长期政策落地与实体经济指标；建议结合下方两方一手原文交叉核对时间差与数据基数。",
@@ -45,7 +70,7 @@
     "china_official_item_ids": [
       "bbee87d58392897f",
       "500c152cf06b3068",
-      "fa8c8031049f21ba"
+      "78a11682d7cb52aa"
     ],
     "is_ai_generated": false
   },
@@ -53,9 +78,9 @@
     "id": "7ca321248b23afce",
     "topic": "股市与资产配置",
     "headline": "股市与资产配置：高盛 vs 央视财经 双视角聚焦",
-    "updated_at": "2026-11-29T04:21:04Z",
+    "updated_at": "2026-11-29T04:31:19Z",
     "wall_street_angle": "高盛近期在「股市与资产配置」方向重点讨论：《How Hedge Funds Are Navigating Stock Market Volatility》；《Japanese Stocks Are Projected to Rally Again in the Coming Year》。核心偏重全球资产定价、市场波动应对与跨区配置风险。",
-    "china_official_angle": "央视财经同期围绕「股市与资产配置」重点释放：《[天下财经]记者观察：稳股市“国家队”和长钱怎么发力？》；《冬菜上市“蔬”写乡村新“途”景 科技支撑成为蔬菜产业提质增效“新引擎”》。核心偏重宏观基本面韧性、政策落地节奏与实体产业数据。",
+    "china_official_angle": "央视财经同期围绕「股市与资产配置」重点释放：《冬菜上市“蔬”写乡村新“途”景 科技支撑成为蔬菜产业提质增效“新引擎”》。核心偏重宏观基本面韧性、政策落地节奏与实体产业数据。",
     "divergence_note": "外资机构侧重市场预期交易与全球传导链条，国内权威口径侧重中长期政策落地与实体经济指标；建议结合下方两方一手原文交叉核对时间差与数据基数。",
     "watch_points": [
       "重点跟踪「股市与资产配置」后续官方月度数据与投行下一次展望修正",
@@ -68,7 +93,6 @@
       "3ba73ccfc48572c0"
     ],
     "china_official_item_ids": [
-      "4a2b7fdbdbb48247",
       "500c152cf06b3068"
     ],
     "is_ai_generated": false
@@ -76,14 +100,14 @@
   {
     "id": "560b57953c1de9e5",
     "topic": "地缘与贸易",
-    "headline": "地缘与贸易：摩根士丹利、高盛、贝莱德 vs 央视经济 双视角聚焦",
-    "updated_at": "2026-11-29T04:21:04Z",
+    "headline": "地缘与贸易：摩根士丹利、高盛、贝莱德 vs 央视财经、央视经济 双视角聚焦",
+    "updated_at": "2026-11-29T04:31:19Z",
     "wall_street_angle": "摩根士丹利、高盛、贝莱德近期在「地缘与贸易」方向重点讨论：《AI Investing After the Midterms Dip》；《The US Midterms: Reshaping the Stock Market》。核心偏重全球资产定价、市场波动应对与跨区配置风险。",
-    "china_official_angle": "央视经济同期围绕「地缘与贸易」重点释放：《黄河流域9省区进出口总值连续20个月超5000亿元》；《国际科技创新中心指数2026发布 北京首次跃升全球第二》。核心偏重宏观基本面韧性、政策落地节奏与实体产业数据。",
+    "china_official_angle": "央视财经、央视经济同期围绕「地缘与贸易」重点释放：《[正点财经]马斯克：SpaceX未来市值可能达当前全球经济规模百万倍》；《黄河流域9省区进出口总值连续20个月超5000亿元》。核心偏重宏观基本面韧性、政策落地节奏与实体产业数据。",
     "divergence_note": "外资机构侧重市场预期交易与全球传导链条，国内权威口径侧重中长期政策落地与实体经济指标；建议结合下方两方一手原文交叉核对时间差与数据基数。",
     "watch_points": [
       "核对双方最新引用的量化指标：20个月, 5000亿元, 10个月, 6.26万亿元",
-      "对比 摩根士丹利 原文假设与 央视经济 政策表述是否存在预期差",
+      "对比 摩根士丹利 原文假设与 央视财经 政策表述是否存在预期差",
       "如需深度研判，可将相关原文导出 Google Docs 后由本地 Antigravity 生成深度专刊"
     ],
     "wall_street_item_ids": [
@@ -92,9 +116,9 @@
       "af55d53b6e85ce38"
     ],
     "china_official_item_ids": [
+      "7efc57c9419a720c",
       "62e4a4a26aac39e6",
-      "78a11682d7cb52aa",
-      "85bc0c7e4defa7c0"
+      "78a11682d7cb52aa"
     ],
     "is_ai_generated": false
   },
@@ -102,7 +126,7 @@
     "id": "ddb95aaf68fb8803",
     "topic": "能源与大宗",
     "headline": "能源与大宗：摩根大通、高盛 vs 统计局/央行、央视经济 双视角聚焦",
-    "updated_at": "2026-11-29T04:21:04Z",
+    "updated_at": "2026-11-29T04:31:19Z",
     "wall_street_angle": "摩根大通、高盛近期在「能源与大宗」方向重点讨论：《What El Niño Means for Markets, Businesses and Investors》；《Oil Is Estimated to Ease in 2027 as Suppliers Adapt to Hormuz Disruption》。核心偏重全球资产定价、市场波动应对与跨区配置风险。",
     "china_official_angle": "统计局/央行、央视经济同期围绕「能源与大宗」重点释放：《流通领域重要生产资料市场价格变动情况》；《国家统计局：1—10月份规模以上工业企业利润保持较快增长》。核心偏重宏观基本面韧性、政策落地节奏与实体产业数据。",
     "divergence_note": "外资机构侧重市场预期交易与全球传导链条，国内权威口径侧重中长期政策落地与实体经济指标；建议结合下方两方一手原文交叉核对时间差与数据基数。",
@@ -127,7 +151,7 @@
     "id": "44d383bb145b989b",
     "topic": "利率与央行",
     "headline": "利率与央行：桥水 vs 央视经济 双视角聚焦",
-    "updated_at": "2026-11-29T04:21:04Z",
+    "updated_at": "2026-11-29T04:31:19Z",
     "wall_street_angle": "桥水近期在「利率与央行」方向重点讨论：《Tracking and Assessing Monetary Policy 3 Around the World - Bridgewater Associates》；《Yield Curve Control: What It Is, Who Is Doing It, and What It Means - Bridgewater Associates》。核心偏重全球资产定价、市场波动应对与跨区配置风险。",
     "china_official_angle": "央视经济同期围绕「利率与央行」重点释放：《事关存贷款利率，央行最新发布！》。核心偏重宏观基本面韧性、政策落地节奏与实体产业数据。",
     "divergence_note": "外资机构侧重市场预期交易与全球传导链条，国内权威口径侧重中长期政策落地与实体经济指标；建议结合下方两方一手原文交叉核对时间差与数据基数。",

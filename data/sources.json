@@ -98,6 +98,70 @@
       "homepage": "https://www.stats.gov.cn/",
       "max_items": 18,
       "enabled": true
+    },
+    {
+      "id": "global_smart_mining",
+      "name": "全球智能矿山前沿",
+      "short_name": "全球矿业",
+      "camp": "mining_global",
+      "kind": "rss",
+      "url": "https://news.google.com/rss/search?q=(%22smart+mining%22+OR+%22autonomous+mining%22+OR+%22digital+mining%22+OR+%22mining+AI%22+OR+%22autonomous+haulage%22)+when:60d&hl=en-US&gl=US&ceid=US:en",
+      "fallback_rss": [
+        "https://im-mining.com/feed/",
+        "https://www.bing.com/news/search?q=autonomous+mining+trucks&format=rss"
+      ],
+      "homepage": "https://im-mining.com/",
+      "default_topics": ["智能矿山"],
+      "max_items": 15,
+      "enabled": true
+    },
+    {
+      "id": "global_mining_reports",
+      "name": "国际矿业咨询研报 (McKinsey/Deloitte/PwC/IEA)",
+      "short_name": "国际矿业研报",
+      "camp": "mining_global",
+      "kind": "rss",
+      "url": "https://news.google.com/rss/search?q=(site:mckinsey.com/industries/metals-and-mining+OR+site:deloitte.com+mining+OR+site:pwc.com+mining+OR+site:iea.org+minerals)+when:180d&hl=en-US&gl=US&ceid=US:en",
+      "fallback_rss": [
+        "https://www.bing.com/news/search?q=McKinsey+mining+AI&format=rss",
+        "https://www.bing.com/news/search?q=smart+mining+AI&format=rss"
+      ],
+      "homepage": "https://www.mckinsey.com/industries/metals-and-mining/our-insights",
+      "default_topics": ["智能矿山"],
+      "max_items": 12,
+      "enabled": true
+    },
+    {
+      "id": "cn_smart_mining_policy",
+      "name": "中国矿山安监与政策",
+      "short_name": "矿山政策",
+      "camp": "mining_china",
+      "kind": "rss",
+      "url": "https://news.google.com/rss/search?q=(site:gov.cn+OR+site:nea.gov.cn+OR+site:chinamine-safety.gov.cn+OR+site:mnr.gov.cn+OR+site:cctv.com+OR+site:xinhuanet.com)+(%E6%99%BA%E8%83%BD%E7%9F%BF%E5%B1%B1+OR+%E6%99%BA%E6%85%A7%E7%9F%BF%E5%B1%B1+OR+%E7%9F%BF%E5%B1%B1%E6%99%BA%E8%83%BD%E5%8C%96+OR+%E6%99%BA%E8%83%BD%E5%8C%96%E7%85%A4%E7%9F%BF)&hl=zh-CN&gl=CN&ceid=CN:zh-Hans",
+      "fallback_rss": [
+        "https://www.bing.com/news/search?q=%E6%99%BA%E6%85%A7%E7%9F%BF%E5%B1%B1&format=rss",
+        "https://www.bing.com/news/search?q=%E7%9F%BF%E5%B1%B1%E6%99%BA%E8%83%BD%E5%8C%96&format=rss"
+      ],
+      "homepage": "https://www.chinamine-safety.gov.cn/",
+      "default_topics": ["智能矿山"],
+      "max_items": 15,
+      "enabled": true
+    },
+    {
+      "id": "cn_smart_mining_industry",
+      "name": "中国智能矿山与无人矿卡",
+      "short_name": "中国矿山",
+      "camp": "mining_china",
+      "kind": "rss",
+      "url": "https://news.google.com/rss/search?q=(%22%E6%99%BA%E8%83%BD%E7%9F%BF%E5%B1%B1%22+OR+%22%E6%99%BA%E6%85%A7%E7%9F%BF%E5%B1%B1%22+OR+%22%E7%9F%BF%E5%B1%B1%E6%99%BA%E8%83%BD%E5%8C%96%22+OR+%22%E6%97%A0%E4%BA%BA%E9%A9%BE%E9%A9%B6%E7%9F%BF%E5%8D%A1%22)+when:60d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans",
+      "fallback_rss": [
+        "https://www.bing.com/news/search?q=%E6%97%A0%E4%BA%BA%E9%A9%BE%E9%A9%B6+%E7%9F%BF%E5%8D%A1&format=rss",
+        "https://www.bing.com/news/search?q=%E6%99%BA%E8%83%BD%E7%9F%BF%E5%B1%B1&format=rss"
+      ],
+      "homepage": "https://www.chinamine-safety.gov.cn/",
+      "default_topics": ["智能矿山"],
+      "max_items": 15,
+      "enabled": true
     }
   ]
 }

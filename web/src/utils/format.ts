@@ -34,6 +34,12 @@ export function getCampMeta(camp: Camp): {
   if (camp === 'china_official') {
     return { label: '央视/权威', accentVar: 'var(--accent-cn)', softVar: 'var(--accent-cn-soft)' };
   }
+  if (camp === 'mining_global') {
+    return { label: '全球矿山', accentVar: 'var(--accent-ws)', softVar: 'var(--accent-ws-soft)' };
+  }
+  if (camp === 'mining_china') {
+    return { label: '中国矿山', accentVar: 'var(--accent-cn)', softVar: 'var(--accent-cn-soft)' };
+  }
   return { label: '个人研报', accentVar: 'var(--accent-personal)', softVar: 'var(--accent-personal-soft)' };
 }
 

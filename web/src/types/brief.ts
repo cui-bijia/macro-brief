@@ -1,6 +1,6 @@
-export type Camp = 'wall_street' | 'china_official' | 'personal_import';
+export type Camp = 'wall_street' | 'china_official' | 'mining_global' | 'mining_china' | 'personal_import';
 export type Stance = 'bullish' | 'cautious' | 'neutral' | 'policy';
-export type ActiveTab = 'dual' | 'wall_street' | 'china_official' | 'specials';
+export type ActiveTab = 'dual' | 'wall_street' | 'china_official' | 'smart_mining' | 'specials';
 
 export interface SourceItem {
   id: string;
@@ -63,6 +63,7 @@ export interface SiteBundle {
     total_items: number;
     wall_street_count: number;
     china_official_count: number;
+    smart_mining_count?: number;
     personal_import_count: number;
     dual_brief_count: number;
     special_count: number;

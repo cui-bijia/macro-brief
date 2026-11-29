@@ -102,7 +102,7 @@ def strip_html(raw: str) -> str:
 def clean_source_suffix(title: str) -> str:
     cleaned = html.unescape(title).strip()
     cleaned = re.sub(
-        r"\s*[-|–—]\s*(Goldman Sachs|J\.?P\.?\s*Morgan|Morgan Stanley|BlackRock|Bridgewater|央视网|经济频道|国家统计局|中国人民银行|中国政府网)\s*$",
+        r"\s*[-|–—]\s*(Goldman Sachs|J\.?P\.?\s*Morgan|Morgan Stanley|BlackRock|Bridgewater|McKinsey\s*&\s*Company|Deloitte|PwC|International Energy Agency|IEA|央视网|经济频道|国家统计局|中国人民银行|中国政府网|新华网[^\s-]*|人民网)\s*$",
         "",
         cleaned,
         flags=re.I,
@@ -199,10 +199,11 @@ def parse_rss_bytes(raw_xml: bytes, source_cfg: dict[str, Any]) -> list[SourceIt
                 source_name=source_cfg["name"],
                 short_name=source_cfg["short_name"],
                 title=title,
-                title_zh=title if source_cfg["camp"] == "china_official" else "",
+                title_zh=title if source_cfg["camp"] in {"china_official", "mining_china"} else "",
                 url=url,
                 published_at=pub_at,
                 raw_snippet=desc[:500],
+                topics=list(source_cfg.get("default_topics", [])),
             )
         )
         if len(items) >= max_items:

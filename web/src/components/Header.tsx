@@ -8,6 +8,7 @@ interface HeaderProps {
   generatedAt: string;
   wallStreetCount: number;
   chinaCount: number;
+  smartMiningCount: number;
   bookmarkCount: number;
   savedOnly: boolean;
   onToggleSavedOnly: () => void;
@@ -19,6 +20,7 @@ const DESKTOP_TABS: { id: ActiveTab; label: string }[] = [
   { id: 'dual', label: '双视角对比' },
   { id: 'wall_street', label: '华尔街巨头' },
   { id: 'china_official', label: '央视与权威' },
+  { id: 'smart_mining', label: '智能矿山' },
   { id: 'specials', label: '深度专刊' },
 ];
 
@@ -28,6 +30,7 @@ export function Header({
   generatedAt,
   wallStreetCount,
   chinaCount,
+  smartMiningCount,
   bookmarkCount,
   savedOnly,
   onToggleSavedOnly,
@@ -64,7 +67,8 @@ export function Header({
               </span>
             </div>
             <p className="tabular-nums mt-0.5 text-xs" style={{ color: 'var(--text-muted)' }}>
-              更新于 {formatDateTimeCN(generatedAt)} · 外资 {wallStreetCount} · 央视/权威 {chinaCount}
+              更新于 {formatDateTimeCN(generatedAt)} · 外资 {wallStreetCount} · 权威 {chinaCount}
+              {smartMiningCount > 0 ? ` · 矿山 ${smartMiningCount}` : ''}
             </p>
           </div>
 

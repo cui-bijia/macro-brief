@@ -7,7 +7,7 @@ import re
 from typing import Literal
 from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
 
-Camp = Literal["wall_street", "china_official", "personal_import"]
+Camp = Literal["wall_street", "china_official", "mining_global", "mining_china", "personal_import"]
 Stance = Literal["bullish", "cautious", "neutral", "policy"]
 
 TRACKING_PARAMS = {

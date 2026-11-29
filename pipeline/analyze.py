@@ -53,6 +53,12 @@ TOPIC_RULES: list[tuple[str, list[str]]] = [
         "china", "europe", "supply chain", "sanctions", "贸易", "关税", "外贸", "出口",
         "跨境", "出海", "国际", "一带一路", "自贸", "全球",
     ]),
+    ("智能矿山", [
+        "smart mining", "autonomous mining", "digital mining", "mining", "haulage",
+        "mining truck", "open-pit", "minerals", "metallurgy", "智能矿山", "智慧矿山",
+        "矿山智能化", "智能化煤矿", "非煤矿山", "矿山", "煤矿", "矿卡", "无人驾驶矿卡",
+        "采矿", "矿井", "露天矿", "选矿", "掘进", "矿业",
+    ]),
 ]
 
 BULLISH_HINTS = [
@@ -103,7 +109,7 @@ def is_macro_relevant(item: SourceItem) -> bool:
 
 def detect_stance(title: str, snippet: str, camp: str) -> Stance:
     haystack = f"{title} {snippet}".lower()
-    if camp == "china_official" and any(k in haystack for k in POLICY_HINTS):
+    if camp in {"china_official", "mining_china"} and any(k in haystack for k in POLICY_HINTS):
         return "policy"
     cautious_score = sum(1 for k in CAUTIOUS_HINTS if k in haystack)
     bullish_score = sum(1 for k in BULLISH_HINTS if k in haystack)
@@ -137,7 +143,7 @@ def build_rule_summary(item: SourceItem, topics: list[str], stance: Stance, metr
     title_zh = item.title_zh or item.title
     snippet = item.raw_snippet.strip()
 
-    if item.camp == "wall_street":
+    if item.camp in {"wall_street", "mining_global"}:
         topic_str = "、".join(topics)
         if not item.title_zh:
             title_zh = f"[{item.short_name}] {item.title}"
@@ -224,9 +230,9 @@ def build_dual_briefs(items: list[SourceItem], api_key: str = "") -> tuple[list[
         if not is_macro_relevant(item):
             continue
         for topic in item.topics:
-            if item.camp == "wall_street":
+            if item.camp in {"wall_street", "mining_global"}:
                 by_topic_ws.setdefault(topic, []).append(item)
-            elif item.camp == "china_official":
+            elif item.camp in {"china_official", "mining_china"}:
                 by_topic_cn.setdefault(topic, []).append(item)
 
     candidate_topics = [
@@ -242,9 +248,14 @@ def build_dual_briefs(items: list[SourceItem], api_key: str = "") -> tuple[list[
     ai_used = False
     ts = now_utc_iso()
 
-    for topic in candidate_topics[:6]:
-        ws_list = by_topic_ws[topic][:3]
-        cn_list = by_topic_cn[topic][:3]
+    for topic in candidate_topics[:8]:
+        ws_pool = by_topic_ws[topic]
+        cn_pool = by_topic_cn[topic]
+        if topic == "智能矿山":
+            ws_pool = sorted(ws_pool, key=lambda x: (1 if x.camp == "mining_global" else 0, x.published_at), reverse=True)
+            cn_pool = sorted(cn_pool, key=lambda x: (1 if x.camp == "mining_china" else 0, x.published_at), reverse=True)
+        ws_list = ws_pool[:3]
+        cn_list = cn_pool[:3]
 
         ai_result = try_gemini_enrich_dual_brief(topic, ws_list, cn_list, api_key) if api_key else None
         if ai_result:
@@ -255,6 +266,33 @@ def build_dual_briefs(items: list[SourceItem], api_key: str = "") -> tuple[list[
             divergence = str(ai_result["divergence_note"])
             watch_points = [str(w) for w in ai_result["watch_points"]][:4]
             is_ai = True
+        elif topic == "智能矿山":
+            ws_names = "、".join(dict.fromkeys(x.short_name for x in ws_list))
+            cn_names = "、".join(dict.fromkeys(x.short_name for x in cn_list))
+            ws_titles = "；".join(f"《{x.title}》" for x in ws_list[:2])
+            cn_titles = "；".join(f"《{x.title}》" for x in cn_list[:2])
+
+            headline = f"智能矿山：{ws_names} vs {cn_names} 全球与中国双视角"
+            ws_angle = f"全球矿业前沿与国际研报（{ws_names}）近期聚焦：{ws_titles}。核心偏重矿山 AI 安全与降本、自动化采运装备（AHS）、关键矿产与 IT/OT 融合。"
+            cn_angle = f"中国矿山政策与产业一线（{cn_names}）同期聚焦：{cn_titles}。核心偏重国家矿山安监局智能化标准落地、露天矿无人驾驶矿卡集群与井下减人增安。"
+            divergence = (
+                "海外巨头与国际咨询（McKinsey/Deloitte/PwC/IEA）偏重存量大型矿山单点 ROI、AI 选矿与预测性维护及脱碳；"
+                "中国路径在顶层安全政策强牵引下，露天矿新能源无人矿卡集群与智能化煤矿规模化落地节奏领先全球。"
+            )
+            metrics_pool = []
+            for x in ws_list + cn_list:
+                metrics_pool.extend(x.metrics_cited)
+            metric_watch = (
+                f"核对全球与中国矿山最新引用指标：{', '.join(list(dict.fromkeys(metrics_pool))[:4])}"
+                if metrics_pool
+                else "重点跟踪全球无人矿卡（AHS）出货量与中国煤矿/非煤矿山智能化常态化运行率"
+            )
+            watch_points = [
+                metric_watch,
+                "对照《金属非金属矿山智能化建设指南（2025年版）》与中国露天矿无人矿卡商业化进展",
+                "点击顶部/底部「智能矿山」专栏，可一键查阅全球与中国动态流及精选权威研报专刊",
+            ]
+            is_ai = False
         else:
             ws_names = "、".join(dict.fromkeys(x.short_name for x in ws_list))
             cn_names = "、".join(dict.fromkeys(x.short_name for x in cn_list))
@@ -352,6 +390,7 @@ def run_analyze(
             "total_items": len(enriched),
             "wall_street_count": sum(1 for x in enriched if x.camp == "wall_street"),
             "china_official_count": sum(1 for x in enriched if x.camp == "china_official"),
+            "smart_mining_count": sum(1 for x in enriched if x.camp in {"mining_global", "mining_china"}),
             "personal_import_count": sum(1 for x in enriched if x.camp == "personal_import"),
             "dual_brief_count": len(dual_briefs),
             "special_count": len(specials),
