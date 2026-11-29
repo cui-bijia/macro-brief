@@ -76,7 +76,7 @@ export function DetailModal({ item, special, onClose }: DetailModalProps) {
       }}
     >
       <div
-        className="max-h-[88vh] w-full max-w-2xl overflow-y-auto rounded-t-2xl border p-5 sm:rounded-2xl"
+        className="max-h-[88vh] w-full max-w-3xl overflow-y-auto rounded-t-2xl border p-5 sm:rounded-2xl"
         style={{
           backgroundColor: 'var(--bg-surface)',
           borderColor: 'var(--border-hairline)',
@@ -208,9 +208,94 @@ export function DetailModal({ item, special, onClose }: DetailModalProps) {
               }
               if (blk.type === 'h3') {
                 return (
-                  <h4 key={i} className="pt-1 text-sm font-semibold">
+                  <h4 key={i} className="pt-1.5 text-sm font-bold" style={{ color: 'var(--text-primary)' }}>
                     {blk.text}
                   </h4>
+                );
+              }
+              if (blk.type === 'h4') {
+                return (
+                  <h5 key={i} className="pt-1 text-xs font-bold tracking-wide" style={{ color: 'var(--accent-ws)' }}>
+                    {blk.text}
+                  </h5>
+                );
+              }
+              if (blk.type === 'image') {
+                return (
+                  <figure
+                    key={i}
+                    className="my-3 overflow-hidden rounded-xl border"
+                    style={{ borderColor: 'var(--border-hairline)', backgroundColor: 'var(--bg-subtle)' }}
+                  >
+                    <a href={blk.src} target="_blank" rel="noopener noreferrer" className="block">
+                      <img
+                        src={blk.src}
+                        alt={blk.alt}
+                        loading="lazy"
+                        className="h-auto w-full object-contain bg-white"
+                      />
+                    </a>
+                    <figcaption
+                      className="flex items-center justify-between gap-2 px-3 py-2 text-[11px]"
+                      style={{ color: 'var(--text-muted)' }}
+                    >
+                      <span>{blk.alt}</span>
+                      <a
+                        href={blk.src}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="shrink-0 font-medium underline"
+                        style={{ color: 'var(--accent-ws)' }}
+                      >
+                        原图缩放
+                      </a>
+                    </figcaption>
+                  </figure>
+                );
+              }
+              if (blk.type === 'table') {
+                return (
+                  <div
+                    key={i}
+                    className="my-3 overflow-x-auto rounded-xl border"
+                    style={{ borderColor: 'var(--border-hairline)' }}
+                  >
+                    <table className="w-full border-collapse text-left text-xs leading-relaxed">
+                      <thead>
+                        <tr style={{ backgroundColor: 'var(--bg-subtle)' }}>
+                          {blk.headers.map((h, hi) => (
+                            <th
+                              key={hi}
+                              className="whitespace-nowrap border-b px-3 py-2 font-semibold"
+                              style={{ borderColor: 'var(--border-hairline)', color: 'var(--text-primary)' }}
+                            >
+                              {renderInlineMarkdown(h)}
+                            </th>
+                          ))}
+                        </tr>
+                      </thead>
+                      <tbody>
+                        {blk.rows.map((row, ri) => (
+                          <tr
+                            key={ri}
+                            style={{
+                              backgroundColor: ri % 2 === 1 ? 'var(--bg-subtle)' : 'var(--bg-surface)',
+                            }}
+                          >
+                            {blk.headers.map((_, ci) => (
+                              <td
+                                key={ci}
+                                className="tabular-nums min-w-[110px] border-b px-3 py-2 align-top"
+                                style={{ borderColor: 'var(--border-hairline)', color: 'var(--text-secondary)' }}
+                              >
+                                {renderInlineMarkdown(row[ci] ?? '')}
+                              </td>
+                            ))}
+                          </tr>
+                        ))}
+                      </tbody>
+                    </table>
+                  </div>
                 );
               }
               if (blk.type === 'quote') {

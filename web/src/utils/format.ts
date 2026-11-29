@@ -53,22 +53,62 @@ export function getStanceLabel(stance: Stance): string {
   return map[stance] ?? '中性跟踪';
 }
 
-export interface MarkdownBlock {
-  type: 'h2' | 'h3' | 'quote' | 'li' | 'p';
-  text: string;
+export type MarkdownBlock =
+  | { type: 'h2' | 'h3' | 'h4' | 'quote' | 'li' | 'p'; text: string }
+  | { type: 'image'; alt: string; src: string }
+  | { type: 'table'; headers: string[]; rows: string[][] };
+
+function splitTableRow(line: string): string[] {
+  const trimmed = line.trim().replace(/^\|/, '').replace(/\|$/, '');
+  return trimmed.split('|').map((cell) => cell.trim());
 }
 
-/** Lightweight, XSS-safe Markdown block parser for curated special reports. */
+function isTableSeparator(line: string): boolean {
+  const cells = splitTableRow(line);
+  return cells.length > 0 && cells.every((c) => /^:?-{2,}:?$/.test(c));
+}
+
+/** Lightweight, XSS-safe Markdown block parser for curated special reports (headings, lists, quotes, images, tables). */
 export function parseSimpleMarkdown(md: string): MarkdownBlock[] {
   const lines = md.split(/\r?\n/);
   const blocks: MarkdownBlock[] = [];
-  for (const raw of lines) {
-    const line = raw.trim();
+
+  for (let i = 0; i < lines.length; i += 1) {
+    const line = lines[i].trim();
     if (!line || line.startsWith('# ')) continue;
+
+    // Markdown image on its own line (only allow safe local ./images/ or https:// URLs)
+    const imgMatch = /^!\[([^\]]*)\]\((\.\/images\/[^)\s]+|https?:\/\/[^)\s]+)\)$/.exec(line);
+    if (imgMatch) {
+      blocks.push({ type: 'image', alt: imgMatch[1].trim() || '结构化示意图', src: imgMatch[2].trim() });
+      continue;
+    }
+
+    // Markdown pipe table (header + separator + data rows)
+    if (
+      line.startsWith('|') &&
+      i + 1 < lines.length &&
+      lines[i + 1].trim().startsWith('|') &&
+      isTableSeparator(lines[i + 1].trim())
+    ) {
+      const headers = splitTableRow(line);
+      const rows: string[][] = [];
+      i += 2;
+      while (i < lines.length && lines[i].trim().startsWith('|')) {
+        rows.push(splitTableRow(lines[i].trim()));
+        i += 1;
+      }
+      i -= 1;
+      blocks.push({ type: 'table', headers, rows });
+      continue;
+    }
+
     if (line.startsWith('## ')) {
       blocks.push({ type: 'h2', text: line.slice(3).trim() });
     } else if (line.startsWith('### ')) {
       blocks.push({ type: 'h3', text: line.slice(4).trim() });
+    } else if (line.startsWith('#### ')) {
+      blocks.push({ type: 'h4', text: line.slice(5).trim() });
     } else if (line.startsWith('> ')) {
       blocks.push({ type: 'quote', text: line.slice(2).trim() });
     } else if (line.startsWith('- ') || /^\d+\.\s+/.test(line)) {

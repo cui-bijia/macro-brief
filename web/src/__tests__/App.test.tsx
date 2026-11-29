@@ -144,7 +144,19 @@ const MOCK_BUNDLE: SiteBundle = {
       source_label: '智能矿山研报专刊',
       topics: ['智能矿山'],
       summary_zh: '全球与中国智能矿山权威研报与政策汇总。',
-      body_md: '# 智能矿山研报\n\n- 官方门户：[国家矿山安全监察局](https://www.chinamine-safety.gov.cn/)',
+      body_md: [
+        '# 智能矿山研报',
+        '',
+        '#### 核心架构图与数据表',
+        '',
+        '![智慧矿山四层全景架构](./images/specials/smart-mining-4layer-arch.png)',
+        '',
+        '| 方案 | 吨公里TCO | 较柴油降幅 |',
+        '| :--- | :--- | :--- |',
+        '| **纯电无人换电** | 0.54元 | **-44.9%** |',
+        '',
+        '- 官方门户：[国家矿山安全监察局](https://www.chinamine-safety.gov.cn/)',
+      ].join('\n'),
       origin_url: '',
     },
   ],
@@ -222,11 +234,15 @@ describe('MacroBrief App', () => {
     expect(screen.queryByText('[全球矿业] Sany unveils cab-less 100-tonne autonomous mining truck')).not.toBeInTheDocument();
     expect(screen.getByText('国家矿山安监局详解智慧矿山重大应用场景')).toBeInTheDocument();
 
-    // Open Smart Mining special report and verify clickable https link
+    // Open Smart Mining special report and verify clickable https link, responsive table, and diagram image
     fireEvent.click(screen.getByRole('button', { name: '阅读全文' }));
     const dialog = screen.getByRole('dialog');
     const link = within(dialog).getByRole('link', { name: '国家矿山安全监察局' });
     expect(link).toHaveAttribute('href', 'https://www.chinamine-safety.gov.cn/');
     expect(link).toHaveAttribute('target', '_blank');
+    expect(within(dialog).getByRole('table')).toBeInTheDocument();
+    expect(within(dialog).getByText('-44.9%').tagName).toBe('STRONG');
+    const img = within(dialog).getByRole('img', { name: '智慧矿山四层全景架构' });
+    expect(img).toHaveAttribute('src', './images/specials/smart-mining-4layer-arch.png');
   });
 });
