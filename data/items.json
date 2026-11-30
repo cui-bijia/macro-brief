@@ -1,5 +1,402 @@
 [
   {
+    "id": "63a3a1e2d89030d8",
+    "camp": "china_official",
+    "source_id": "cctv_economy_jsonp",
+    "source_name": "央视网经济频道",
+    "short_name": "央视经济",
+    "title": "中消协等三部门发布消费提示：警惕上门维修计价陷阱",
+    "title_zh": "中消协等三部门发布消费提示：警惕上门维修计价陷阱",
+    "url": "https://jingji.cctv.com/2026/11/30/ARTIyXKuyZktocFM9raPSwR4261130.shtml",
+    "published_at": "2026-11-30T10:16:16Z",
+    "raw_snippet": "上门维修涵盖家电维修、家具维修、管道疏通、防水补漏等服务品类，由于服务在消费者家中完成，存在事前难以比价、过程难以留证、事后难以追责的特点。近年来，上门维修领域消费纠纷呈上升趋势，其中计价环节成为消费纠纷最集中的环节，“只报单价不报总价”“低价引流后按量加价”等不规范经营行为问题突出，侵害了消费者的知情权与公平交易权。",
+    "topics": [
+      "宏观与增长"
+    ],
+    "summary_zh": "上门维修涵盖家电维修、家具维修、管道疏通、防水补漏等服务品类，由于服务在消费者家中完成，存在事前难以比价、过程难以留证、事后难以追责的特点。近年来，上门维修领域消费纠纷呈上升趋势，其中计价环节成为消费纠纷最集中的环节，“只报单价不报总价”“低价引流后按量加价”等不规范经营行为问题突出，侵害了消费者的知情权与公平交易权。",
+    "key_points": [
+      "来源口径：央视网经济频道 · 宏观与增长",
+      "信号属性：政策与官方数据口径",
+      "核心要点：上门维修涵盖家电维修、家具维修、管道疏通、防水补漏等服务品类，由于服务在消费者家中完成，存在事前难以比价、过程难以留证、事后难以追责的特点。近年来，上门维修领域消费纠纷呈上升趋势，其中计价环节成为消费纠纷最集中的环节，“只报单价不报总价”“低价引流后按量加价”等不规范经营行为问题"
+    ],
+    "metrics_cited": [],
+    "stance": "policy",
+    "is_ai_summarized": false
+  },
+  {
+    "id": "08b9061eddc89185",
+    "camp": "china_official",
+    "source_id": "cctv_economy_jsonp",
+    "source_name": "央视网经济频道",
+    "short_name": "央视经济",
+    "title": "国家统计局：11月份制造业采购经理指数有所回升",
+    "title_zh": "国家统计局：11月份制造业采购经理指数有所回升",
+    "url": "https://jingji.cctv.com/2026/11/30/ARTI7XoR079KpFCVi8DMkyqn261130.shtml",
+    "published_at": "2026-11-30T09:40:27Z",
+    "raw_snippet": "2026年11月30日国家统计局服务业调查中心和中国物流与采购联合会发布了中国采购经理指数。对此，国家统计局服务业调查中心首席统计师霍丽慧进行了解读。",
+    "topics": [
+      "宏观与增长"
+    ],
+    "summary_zh": "2026年11月30日国家统计局服务业调查中心和中国物流与采购联合会发布了中国采购经理指数。对此，国家统计局服务业调查中心首席统计师霍丽慧进行了解读。",
+    "key_points": [
+      "来源口径：央视网经济频道 · 宏观与增长",
+      "信号属性：政策与官方数据口径",
+      "核心要点：2026年11月30日国家统计局服务业调查中心和中国物流与采购联合会发布了中国采购经理指数。对此，国家统计局服务业调查中心首席统计师霍丽慧进行了解读。"
+    ],
+    "metrics_cited": [],
+    "stance": "policy",
+    "is_ai_summarized": false
+  },
+  {
+    "id": "58783b52cc0cf927",
+    "camp": "china_official",
+    "source_id": "cctv_economy_jsonp",
+    "source_name": "央视网经济频道",
+    "short_name": "央视经济",
+    "title": "国家统计局：11月中国制造业采购经理指数（PMI）为49.4%",
+    "title_zh": "国家统计局：11月中国制造业采购经理指数（PMI）为49.4%",
+    "url": "https://jingji.cctv.com/2026/11/30/ARTInkswHL3WL4wn9UhzDFPk261130.shtml",
+    "published_at": "2026-11-30T09:40:14Z",
+    "raw_snippet": "11月30日，国家统计局服务业调查中心、中国物流与采购联合会发布2026年11月中国采购经理指数运行情况。",
+    "topics": [
+      "宏观与增长"
+    ],
+    "summary_zh": "11月30日，国家统计局服务业调查中心、中国物流与采购联合会发布2026年11月中国采购经理指数运行情况。 披露关键数据：49.4%。",
+    "key_points": [
+      "来源口径：央视网经济频道 · 宏观与增长",
+      "信号属性：政策与官方数据口径",
+      "核心要点：11月30日，国家统计局服务业调查中心、中国物流与采购联合会发布2026年11月中国采购经理指数运行情况。",
+      "文中明确数字：49.4%"
+    ],
+    "metrics_cited": [
+      "49.4%"
+    ],
+    "stance": "policy",
+    "is_ai_summarized": false
+  },
+  {
+    "id": "881449cedb062d80",
+    "camp": "china_official",
+    "source_id": "cctv_economy_jsonp",
+    "source_name": "央视网经济频道",
+    "short_name": "央视经济",
+    "title": "明日起个税专项附加扣除开始确认！这些易错点要注意",
+    "title_zh": "明日起个税专项附加扣除开始确认！这些易错点要注意",
+    "url": "https://jingji.cctv.com/2026/11/30/ARTIDw4jrcU8C78RhOcvMlat261130.shtml",
+    "published_at": "2026-11-30T05:04:24Z",
+    "raw_snippet": "明日（12月1日）起，一年一度的个人所得税专项附加扣除信息确认开始啦！12月1日至12月31日，纳税人可通过个人所得税App确认2027年度专项附加扣除信息。如何确认？哪些信息需要修改？一起了解。",
+    "topics": [
+      "宏观与增长"
+    ],
+    "summary_zh": "明日（12月1日）起，一年一度的个人所得税专项附加扣除信息确认开始啦！12月1日至12月31日，纳税人可通过个人所得税App确认2027年度专项附加扣除信息。如何确认？哪些信息需要修改？一起了解。",
+    "key_points": [
+      "来源口径：央视网经济频道 · 宏观与增长",
+      "信号属性：中性跟踪观察",
+      "核心要点：明日（12月1日）起，一年一度的个人所得税专项附加扣除信息确认开始啦！12月1日至12月31日，纳税人可通过个人所得税App确认2027年度专项附加扣除信息。如何确认？哪些信息需要修改？一起了解。"
+    ],
+    "metrics_cited": [],
+    "stance": "neutral",
+    "is_ai_summarized": false
+  },
+  {
+    "id": "c6f55de918f57ec3",
+    "camp": "china_official",
+    "source_id": "cctv_economy_jsonp",
+    "source_name": "央视网经济频道",
+    "short_name": "央视经济",
+    "title": "蓄势聚能阔步行——11月全国各地经济社会发展观察",
+    "title_zh": "蓄势聚能阔步行——11月全国各地经济社会发展观察",
+    "url": "https://jingji.cctv.com/2026/11/30/ARTIVvXYP0C08U9nB5cgXlrc261129.shtml",
+    "published_at": "2026-11-30T04:56:06Z",
+    "raw_snippet": "新华社北京11月29日电 题：蓄势聚能阔步行——11月全国各地经济社会发展观察 新华社记者刘彤、张璇、丁乐 消费新空间持续拓宽，先进制造新活力涌动，绿色生产力加快培育，外贸保持强劲增长态势……11月以来，全国各地不断增强发展动力活力，推动经济持续向新向优向好发展。 观察之一：智能消费亮点纷呈 “3、2、1，上Token（词元）！”在某网红直播间里，仅半小时，近10万份千问办公Token月卡售罄。今年“双十一”电商大促，Token以独立品类在多个电商平台上架。 杭州白领王女士说，现在市面上有很多大模型、办公平台，通过电商，她像充话费、买视频会员一样，订购了一份大模型的Token。",
+    "topics": [
+      "宏观与增长",
+      "AI与科技",
+      "地缘与贸易"
+    ],
+    "summary_zh": "新华社北京11月29日电 题：蓄势聚能阔步行——11月全国各地经济社会发展观察 新华社记者刘彤、张璇、丁乐 消费新空间持续拓宽，先进制造新活力涌动，绿色生产力加快培育，外贸保持强劲增长态势……11月以来，全国各地不断增强发展动力活力，推动经济持续向新向优向好发展。 观察之一：智能消费亮点纷呈 “3、2、1，上Token（词元）！”在某网红直播间里，仅半小时，近10万份千问办公T…",
+    "key_points": [
+      "来源口径：央视网经济频道 · 宏观与增长、AI与科技、地缘与贸易",
+      "信号属性：偏积极/关注机会",
+      "核心要点：新华社北京11月29日电 题：蓄势聚能阔步行——11月全国各地经济社会发展观察 新华社记者刘彤、张璇、丁乐 消费新空间持续拓宽，先进制造新活力涌动，绿色生产力加快培育，外贸保持强劲增长态势……11月以来，全国各地不断增强发展动力活力，推动经济持续向新向优向好发展。 观察之一：智能"
+    ],
+    "metrics_cited": [],
+    "stance": "bullish",
+    "is_ai_summarized": false
+  },
+  {
+    "id": "1ed04faf053dfea6",
+    "camp": "mining_china",
+    "source_id": "cn_smart_mining_industry",
+    "source_name": "中国智能矿山与无人矿卡",
+    "short_name": "中国矿山",
+    "title": "中国智慧矿山建设有望带动超3000亿元市场 - 维度网",
+    "title_zh": "中国智慧矿山建设有望带动超3000亿元市场 - 维度网",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1fZ0hmXzlXMUdJdnoyUW1kQ0ZGYU9ubzk3VEI0UGZzODE0UDduUTdQZVlnTFQ5eDVuYm9fOFZIbWprVDdoUUE1cFRtMUhSLWZZcExEQlNzYkQ",
+    "published_at": "2026-11-30T02:07:00Z",
+    "raw_snippet": "中国智慧矿山建设有望带动超3000亿元市场 维度网",
+    "topics": [
+      "智能矿山"
+    ],
+    "summary_zh": "中国智慧矿山建设有望带动超3000亿元市场 维度网 披露关键数据：3000亿元。",
+    "key_points": [
+      "来源口径：中国智能矿山与无人矿卡 · 智能矿山",
+      "信号属性：中性跟踪观察",
+      "核心要点：中国智慧矿山建设有望带动超3000亿元市场 维度网",
+      "文中明确数字：3000亿元"
+    ],
+    "metrics_cited": [
+      "3000亿元"
+    ],
+    "stance": "neutral",
+    "is_ai_summarized": false
+  },
+  {
+    "id": "157f9c7fa065b418",
+    "camp": "china_official",
+    "source_id": "china_stats_pboc",
+    "source_name": "国家统计局 / 央行",
+    "short_name": "统计局/央行",
+    "title": "国家统计局将于2026年12月集中开展统计法治宣传教育活动",
+    "title_zh": "国家统计局将于2026年12月集中开展统计法治宣传教育活动",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8ySlY2ZHVLR19QRkJodGxmRnlPNEVJR0hFbDFLNm4wWG5KR2FaZUNqTnk1NmVjYVVoTnBucmN1dlFiRXpYZHJyWGRtQi1wVEMzYU8xTXlSU1RsZGlNeXZhYURvSmpoVGVBZVFVd3VVOXFNSkN3T3c",
+    "published_at": "2026-11-30T01:35:00Z",
+    "raw_snippet": "国家统计局",
+    "topics": [
+      "宏观与增长"
+    ],
+    "summary_zh": "国家统计局",
+    "key_points": [
+      "来源口径：国家统计局 / 央行 · 宏观与增长",
+      "信号属性：政策与官方数据口径",
+      "核心要点：国家统计局"
+    ],
+    "metrics_cited": [],
+    "stance": "policy",
+    "is_ai_summarized": false
+  },
+  {
+    "id": "ca8fb71b5f61feb3",
+    "camp": "china_official",
+    "source_id": "china_stats_pboc",
+    "source_name": "国家统计局 / 央行",
+    "short_name": "统计局/央行",
+    "title": "2026年11月中国采购经理指数运行情况",
+    "title_zh": "2026年11月中国采购经理指数运行情况",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAzQVhIT1pGOENSZXI1ZTNaQVoxQWxveWtmVDRIRTJjRWdvZGczM0pVajBMMWhKUnk1c2gxNkNtdnNPNFJDdU02Vm0xVEpRaWZnTnE3bTVVVUQzTFRQYWhuamVRY2VZSE5aTk9iaEVEWQ",
+    "published_at": "2026-11-30T01:30:00Z",
+    "raw_snippet": "国家统计局",
+    "topics": [
+      "宏观与增长"
+    ],
+    "summary_zh": "国家统计局",
+    "key_points": [
+      "来源口径：国家统计局 / 央行 · 宏观与增长",
+      "信号属性：政策与官方数据口径",
+      "核心要点：国家统计局"
+    ],
+    "metrics_cited": [],
+    "stance": "policy",
+    "is_ai_summarized": false
+  },
+  {
+    "id": "475ec8d9337e0367",
+    "camp": "china_official",
+    "source_id": "china_stats_pboc",
+    "source_name": "国家统计局 / 央行",
+    "short_name": "统计局/央行",
+    "title": "国家统计局服务业调查中心首席统计师霍丽慧解读2026年11月中国采购经理指数",
+    "title_zh": "国家统计局服务业调查中心首席统计师霍丽慧解读2026年11月中国采购经理指数",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBzREhlTU9HVXZmeHpGcHR1Q0l6cUIxYXlPVnFRdURPN2h3S0llVjZ5WkpjRjdxbXpwd1dWel9mNXZ6cXhuY0xkU0ZhNGJpakZlY1E2TFBrelREMGIwSURhTUpHR1NYd2JGcTBUa0UwVQ",
+    "published_at": "2026-11-30T01:30:00Z",
+    "raw_snippet": "国家统计局",
+    "topics": [
+      "宏观与增长"
+    ],
+    "summary_zh": "国家统计局",
+    "key_points": [
+      "来源口径：国家统计局 / 央行 · 宏观与增长",
+      "信号属性：政策与官方数据口径",
+      "核心要点：国家统计局"
+    ],
+    "metrics_cited": [],
+    "stance": "policy",
+    "is_ai_summarized": false
+  },
+  {
+    "id": "78f0ed052b602bba",
+    "camp": "china_official",
+    "source_id": "cctv_finance_rss",
+    "source_name": "央视财经宏观",
+    "short_name": "央视财经",
+    "title": "[朝闻天下]财经老王 A股重要调整今起实施 “稳股市”还有招",
+    "title_zh": "[朝闻天下]财经老王 A股重要调整今起实施 “稳股市”还有招",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAtb0FiUmFfVDNVdDkwNjhWTzE1cVBpNnphcW1vUXE0aVlUSlE4cERhel9OUmFoX1dpWl9RZkpHYTFkUGFRZ1pjaVVUMDFSVnR3MjVENFNRVmVvVXlNT0R6eVFjV05pcldFV1AxZXRkUk5BcDhNUnc",
+    "published_at": "2026-11-30T00:38:00Z",
+    "raw_snippet": "央视网",
+    "topics": [
+      "股市与资产配置"
+    ],
+    "summary_zh": "央视网",
+    "key_points": [
+      "来源口径：央视财经宏观 · 股市与资产配置",
+      "信号属性：中性跟踪观察",
+      "核心要点：央视网"
+    ],
+    "metrics_cited": [],
+    "stance": "neutral",
+    "is_ai_summarized": false
+  },
+  {
+    "id": "e07ce75c9e5d6c2c",
+    "camp": "china_official",
+    "source_id": "cctv_economy_jsonp",
+    "source_name": "央视网经济频道",
+    "short_name": "央视经济",
+    "title": "中国经济大讲堂 | 剖析具身智能产业新机遇",
+    "title_zh": "中国经济大讲堂 | 剖析具身智能产业新机遇",
+    "url": "https://jingji.cctv.com/2026/11/29/ARTILonXATxIrQitdn0iHVWd261129.shtml",
+    "published_at": "2026-11-29T22:53:13Z",
+    "raw_snippet": "随着具身智能加快走进真实场景，应用边界不断拓展，它撬动的将不止是单点产品创新，而是整条产业链的变革和新的产业机会。",
+    "topics": [
+      "宏观与增长",
+      "AI与科技"
+    ],
+    "summary_zh": "随着具身智能加快走进真实场景，应用边界不断拓展，它撬动的将不止是单点产品创新，而是整条产业链的变革和新的产业机会。",
+    "key_points": [
+      "来源口径：央视网经济频道 · 宏观与增长、AI与科技",
+      "信号属性：偏积极/关注机会",
+      "核心要点：随着具身智能加快走进真实场景，应用边界不断拓展，它撬动的将不止是单点产品创新，而是整条产业链的变革和新的产业机会。"
+    ],
+    "metrics_cited": [],
+    "stance": "bullish",
+    "is_ai_summarized": false
+  },
+  {
+    "id": "c435fcf5846389af",
+    "camp": "china_official",
+    "source_id": "cctv_economy_jsonp",
+    "source_name": "央视网经济频道",
+    "short_name": "央视经济",
+    "title": "A股重要调整 明起实施",
+    "title_zh": "A股重要调整 明起实施",
+    "url": "https://jingji.cctv.com/2026/11/29/ARTI5Dkg5uKWrY0rfBsE0pDD261129.shtml",
+    "published_at": "2026-11-29T19:17:01Z",
+    "raw_snippet": "融资保证金比例，是指投资者融资买入时交付的保证金与融资交易金额的比例，决定了投资者融资买入交易的杠杆倍数。",
+    "topics": [
+      "宏观与增长",
+      "股市与资产配置"
+    ],
+    "summary_zh": "融资保证金比例，是指投资者融资买入时交付的保证金与融资交易金额的比例，决定了投资者融资买入交易的杠杆倍数。",
+    "key_points": [
+      "来源口径：央视网经济频道 · 宏观与增长、股市与资产配置",
+      "信号属性：中性跟踪观察",
+      "核心要点：融资保证金比例，是指投资者融资买入时交付的保证金与融资交易金额的比例，决定了投资者融资买入交易的杠杆倍数。"
+    ],
+    "metrics_cited": [],
+    "stance": "neutral",
+    "is_ai_summarized": false
+  },
+  {
+    "id": "6ae8fc1e6e345361",
+    "camp": "china_official",
+    "source_id": "cctv_finance_rss",
+    "source_name": "央视财经宏观",
+    "short_name": "央视财经",
+    "title": "[视频]联合国发布最新《饥饿热点》报告",
+    "title_zh": "[视频]联合国发布最新《饥饿热点》报告",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9mLVVnX29lVnliX2VHd2J2WVdkUTJ3NzZFSlVlTGJTeEgzcU15TE5TR1dZLTAySzgwR01IM1NnczZMVjFxZ1BtOWVXMXBuZnF2N3hpTjFnNUpfSVktYlVDTUIwX25DQ1lGMVBqT3kzdzFHTS0yaFE",
+    "published_at": "2026-11-29T14:30:00Z",
+    "raw_snippet": "央视网",
+    "topics": [
+      "宏观与增长"
+    ],
+    "summary_zh": "央视网",
+    "key_points": [
+      "来源口径：央视财经宏观 · 宏观与增长",
+      "信号属性：政策与官方数据口径",
+      "核心要点：央视网"
+    ],
+    "metrics_cited": [],
+    "stance": "policy",
+    "is_ai_summarized": false
+  },
+  {
+    "id": "a3701c061b60e3b2",
+    "camp": "china_official",
+    "source_id": "cctv_finance_rss",
+    "source_name": "央视财经宏观",
+    "short_name": "央视财经",
+    "title": "《财经调查》 20261129 民心饮水工程为何成“摆设”",
+    "title_zh": "《财经调查》 20261129 民心饮水工程为何成“摆设”",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE01dE5LQUN6anI4VzROMlNsQlFsZ1BoNXR4clFhbmxhWE1tMjE1eGdvMGI0b0lRUjFQNkI3WWQ5UXVGeEtmU25lSkFUcGg4MERxMHRCZXF1U3hybGJyVXVsWjV3VmxTazJtUDBEaDlLakpid3BvSUE",
+    "published_at": "2026-11-29T12:54:00Z",
+    "raw_snippet": "央视网",
+    "topics": [
+      "宏观与增长"
+    ],
+    "summary_zh": "央视网",
+    "key_points": [
+      "来源口径：央视财经宏观 · 宏观与增长",
+      "信号属性：中性跟踪观察",
+      "核心要点：央视网"
+    ],
+    "metrics_cited": [],
+    "stance": "neutral",
+    "is_ai_summarized": false
+  },
+  {
+    "id": "5fba16110654d4c8",
+    "camp": "china_official",
+    "source_id": "cctv_finance_rss",
+    "source_name": "央视财经宏观",
+    "short_name": "央视财经",
+    "title": "[正点财经]第二十八届高交会意向成交与投融资额超1750亿元",
+    "title_zh": "[正点财经]第二十八届高交会意向成交与投融资额超1750亿元",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE02LUdNcmpDUlhpZ0ZCTWdUV0dqbVVXaEhpYkJDWm5uU0M3WV9jbDRYc2dYT3RRVms1QjVYUld0dENvVHAtbkl1ellsRDYzQjlram9vOE4xOVdFM2pJUXQ5bjRMbEhyWVh3ZHNkcTNGRTBDaTNCM0E",
+    "published_at": "2026-11-29T08:24:00Z",
+    "raw_snippet": "央视网",
+    "topics": [
+      "宏观与增长"
+    ],
+    "summary_zh": "央视网 披露关键数据：1750亿元。",
+    "key_points": [
+      "来源口径：央视财经宏观 · 宏观与增长",
+      "信号属性：中性跟踪观察",
+      "核心要点：央视网",
+      "文中明确数字：1750亿元"
+    ],
+    "metrics_cited": [
+      "1750亿元"
+    ],
+    "stance": "neutral",
+    "is_ai_summarized": false
+  },
+  {
+    "id": "2467aeed8a7da169",
+    "camp": "china_official",
+    "source_id": "cctv_finance_rss",
+    "source_name": "央视财经宏观",
+    "short_name": "央视财经",
+    "title": "以“赛事经济”点燃文旅消费新引擎 全民健身新场景激活文旅融合新动能",
+    "title_zh": "以“赛事经济”点燃文旅消费新引擎 全民健身新场景激活文旅融合新动能",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5pNEZyem9sWlM2UWJMMGcyc3dMWGI3STRkbU80bWZ3UFR0TmMzT2h3NHczYlBhYU5WTDlWQUdsbTNNZXVxVmNSRUpxRUpxTklWREQzbUs4UWdiRm95Q3RFUHowNWRteEFMRnN1SF9meHE5TmlTelQydg",
+    "published_at": "2026-11-29T07:32:01Z",
+    "raw_snippet": "央视网",
+    "topics": [
+      "宏观与增长"
+    ],
+    "summary_zh": "央视网",
+    "key_points": [
+      "来源口径：央视财经宏观 · 宏观与增长",
+      "信号属性：中性跟踪观察",
+      "核心要点：央视网"
+    ],
+    "metrics_cited": [],
+    "stance": "neutral",
+    "is_ai_summarized": false
+  },
+  {
     "id": "05f9223c80ef3d54",
     "camp": "china_official",
     "source_id": "cctv_economy_jsonp",
@@ -77,6 +474,102 @@
     "is_ai_summarized": false
   },
   {
+    "id": "e0b741da6f527d1d",
+    "camp": "china_official",
+    "source_id": "cctv_finance_rss",
+    "source_name": "央视财经宏观",
+    "short_name": "央视财经",
+    "title": "[天下财经]从外国人“扫货”行李箱看中国制造价值链向中高端提升",
+    "title_zh": "[天下财经]从外国人“扫货”行李箱看中国制造价值链向中高端提升",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5FdWR5ZGxlbmsySTlMMkowQmY5VjNOcGlDbWFYYml6UUR4LV9QdVdxbzl3QzdaSW00azN0S2lteFZQckFoUWU2OG5pSTdxRFRvZnl0cHVkcVlKX285TVBhTENnYWNuQmhiUTdNUWlqSTRhTFp6dGc",
+    "published_at": "2026-11-29T01:54:05Z",
+    "raw_snippet": "央视网",
+    "topics": [
+      "宏观与增长"
+    ],
+    "summary_zh": "央视网",
+    "key_points": [
+      "来源口径：央视财经宏观 · 宏观与增长",
+      "信号属性：中性跟踪观察",
+      "核心要点：央视网"
+    ],
+    "metrics_cited": [],
+    "stance": "neutral",
+    "is_ai_summarized": false
+  },
+  {
+    "id": "cb5f3e24af575dbb",
+    "camp": "china_official",
+    "source_id": "cctv_finance_rss",
+    "source_name": "央视财经宏观",
+    "short_name": "央视财经",
+    "title": "《每周质量报告》 20261129 “寂静”的丹水河",
+    "title_zh": "《每周质量报告》 20261129 “寂静”的丹水河",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9Za0NXWnZvQkxaR1pUS0pEaTFWdmJibzhnYlFhaTd2UnY0Z3VnX1pOT2FkWkc2cmZDU2hXTktiaFVOOGVCc3NTSDhOeDJ6ZHBXcFY4VE05b2JUeVVhWTE2eUpXM3o3SUJVYlhKN01xN29oanVMVEE",
+    "published_at": "2026-11-29T01:54:05Z",
+    "raw_snippet": "央视网",
+    "topics": [
+      "宏观与增长"
+    ],
+    "summary_zh": "央视网",
+    "key_points": [
+      "来源口径：央视财经宏观 · 宏观与增长",
+      "信号属性：中性跟踪观察",
+      "核心要点：央视网"
+    ],
+    "metrics_cited": [],
+    "stance": "neutral",
+    "is_ai_summarized": false
+  },
+  {
+    "id": "8ae1920256dc77d0",
+    "camp": "china_official",
+    "source_id": "cctv_finance_rss",
+    "source_name": "央视财经宏观",
+    "short_name": "央视财经",
+    "title": "[正点财经]新闻特写：外国观众眼中的高交会",
+    "title_zh": "[正点财经]新闻特写：外国观众眼中的高交会",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5reHpLaHhGSk1GSVpCVVNVM3Z1MG1YTF82X0s3dTZVc3RhY2dxaUtZWFJWWVNIU3JWVVJBQUJoTUhPRTZqSVY1eVEyWGh4Z29aSlJBOVV4Q1pzeU5ZRTNYQVpraHd1eHJjd3FkX0tVdGNmX0UxNWc",
+    "published_at": "2026-11-29T01:54:05Z",
+    "raw_snippet": "央视网",
+    "topics": [
+      "宏观与增长"
+    ],
+    "summary_zh": "央视网",
+    "key_points": [
+      "来源口径：央视财经宏观 · 宏观与增长",
+      "信号属性：中性跟踪观察",
+      "核心要点：央视网"
+    ],
+    "metrics_cited": [],
+    "stance": "neutral",
+    "is_ai_summarized": false
+  },
+  {
+    "id": "25c4e61a63d7f046",
+    "camp": "china_official",
+    "source_id": "cctv_finance_rss",
+    "source_name": "央视财经宏观",
+    "short_name": "央视财经",
+    "title": "[正点财经]《分布式数字身份互通互认应用规定》明年3月1日起施行",
+    "title_zh": "[正点财经]《分布式数字身份互通互认应用规定》明年3月1日起施行",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1zczJrNWxGY2NLT2Q5RjR5bW9NakQ4ejVpQmg1bTJqTjFqR0VaemxMZ2pjdENpNmc3MGtUdVJOQnFUSkp4VFJQa2duN1FTc1VYbzJ1T0V2U0NBYm1wQkRqMS1KMUt6Z2pOOHFlLVVvdWxHNFdtU0E",
+    "published_at": "2026-11-29T01:54:05Z",
+    "raw_snippet": "央视网",
+    "topics": [
+      "宏观与增长"
+    ],
+    "summary_zh": "央视网",
+    "key_points": [
+      "来源口径：央视财经宏观 · 宏观与增长",
+      "信号属性：中性跟踪观察",
+      "核心要点：央视网"
+    ],
+    "metrics_cited": [],
+    "stance": "neutral",
+    "is_ai_summarized": false
+  },
+  {
     "id": "4944231e00c04d5f",
     "camp": "china_official",
     "source_id": "cctv_economy_jsonp",
@@ -128,173 +621,27 @@
     "is_ai_summarized": false
   },
   {
-    "id": "c126137c1e69344a",
-    "camp": "china_official",
-    "source_id": "cctv_finance_rss",
-    "source_name": "央视财经宏观",
-    "short_name": "央视财经",
-    "title": "[天下财经]美国调查驾照信息泄露事件 或涉及上千万人 - 央视影音",
-    "title_zh": "[天下财经]美国调查驾照信息泄露事件 或涉及上千万人 - 央视影音",
-    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORzhJbl9iSTYwSEN2U3JwTWVzdVRzdXktbHVHQWtXaFBzTWJ4b2F6R3VLWDBlV3BGaWJhUjVPbEdVVktmNXhmVXlSajROV2c4Y2dxUVctbWtSLU1aSmRlRmVxLWNCMkxBc2hIdGlWSGFJR0NUZjFkbTh0dnlUcElGSVJUdjNLS3pydUhaZmxlN3ZTdw",
-    "published_at": "2026-11-28T14:30:18Z",
-    "raw_snippet": "[天下财经]美国调查驾照信息泄露事件 或涉及上千万人 央视影音",
-    "topics": [
-      "宏观与增长"
-    ],
-    "summary_zh": "[天下财经]美国调查驾照信息泄露事件 或涉及上千万人 央视影音",
-    "key_points": [
-      "来源口径：央视财经宏观 · 宏观与增长",
-      "信号属性：中性跟踪观察",
-      "核心要点：[天下财经]美国调查驾照信息泄露事件 或涉及上千万人 央视影音"
-    ],
-    "metrics_cited": [],
-    "stance": "neutral",
-    "is_ai_summarized": false
-  },
-  {
-    "id": "d8e0a44d4f277b15",
+    "id": "15d99ce39747201e",
     "camp": "china_official",
     "source_id": "china_stats_pboc",
     "source_name": "国家统计局 / 央行",
     "short_name": "统计局/央行",
-    "title": "流通领域重要生产资料市场价格变动情况",
-    "title_zh": "流通领域重要生产资料市场价格变动情况",
-    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ZVDhmOEZvQ1NjdW54bDJhb2psSl94X1FqM0lCRU5OVWZMYUwxZF9LbHdJVXZsNDJIci1WOUQwbXdUMm9FeHVXWXFkaU9LaDkwWkFobUR6cVFTdDQ1R3Fzb1pxdVo1MWRiRkI1aWxxbw",
-    "published_at": "2026-11-28T11:29:05Z",
+    "title": "社会消费品零售总额月度报告",
+    "title_zh": "社会消费品零售总额月度报告",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5QSmRHdXd3V2UxRUFTZUl2NV92OUlZZWx2Vkg1M09UbnhQQ2VQUmZTYWlPLXRlN2Y4b1B0Mldfb3RKN09GMnVFcThodXpGMVF6TVFXZ1QyVjJjTF9NZTFzbTdrNGhCM2V4UU1LZ1Q4cw",
+    "published_at": "2026-11-28T12:01:09Z",
     "raw_snippet": "国家统计局",
     "topics": [
-      "宏观与增长",
-      "能源与大宗"
+      "宏观与增长"
     ],
     "summary_zh": "国家统计局",
     "key_points": [
-      "来源口径：国家统计局 / 央行 · 宏观与增长、能源与大宗",
+      "来源口径：国家统计局 / 央行 · 宏观与增长",
       "信号属性：政策与官方数据口径",
       "核心要点：国家统计局"
     ],
     "metrics_cited": [],
     "stance": "policy",
-    "is_ai_summarized": false
-  },
-  {
-    "id": "7efc57c9419a720c",
-    "camp": "china_official",
-    "source_id": "cctv_finance_rss",
-    "source_name": "央视财经宏观",
-    "short_name": "央视财经",
-    "title": "[正点财经]马斯克：SpaceX未来市值可能达当前全球经济规模百万倍",
-    "title_zh": "[正点财经]马斯克：SpaceX未来市值可能达当前全球经济规模百万倍",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1UcFdCVHF5RktEM0g3M0dNMlZLX2g0WTQ4Yk5ObkFCTnp1NlRkQWpGbUdCWjdIRVFNbE9SUm5mbXREQXdEM0ZySlJFSldJLTlfakRiRGRZY19hMklmTTlOMXJrb05xbTVPRy05Q0hhRmdwUW9yREE",
-    "published_at": "2026-11-28T09:08:00Z",
-    "raw_snippet": "央视网",
-    "topics": [
-      "宏观与增长",
-      "地缘与贸易"
-    ],
-    "summary_zh": "央视网",
-    "key_points": [
-      "来源口径：央视财经宏观 · 宏观与增长、地缘与贸易",
-      "信号属性：中性跟踪观察",
-      "核心要点：央视网"
-    ],
-    "metrics_cited": [],
-    "stance": "neutral",
-    "is_ai_summarized": false
-  },
-  {
-    "id": "630bfc7524d22a54",
-    "camp": "china_official",
-    "source_id": "cctv_finance_rss",
-    "source_name": "央视财经宏观",
-    "short_name": "央视财经",
-    "title": "城尾乡头，搬不走的好产业",
-    "title_zh": "城尾乡头，搬不走的好产业",
-    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBGelVoRGFuRHdRUEFMMDFweThuclN4SDNOUDliWHZ6c3BScUEzbEF6WVpmVVZaVWJZUGxOc0ZjNGVwRElzUkEwQWhnck91ZWZfRFJXU2p5NTVWOG5SMEpkVHJKbm5VdklpWTA5VGZmcjRoMG1pdWdybQ",
-    "published_at": "2026-11-28T09:03:11Z",
-    "raw_snippet": "央视网",
-    "topics": [
-      "宏观与增长"
-    ],
-    "summary_zh": "央视网",
-    "key_points": [
-      "来源口径：央视财经宏观 · 宏观与增长",
-      "信号属性：中性跟踪观察",
-      "核心要点：央视网"
-    ],
-    "metrics_cited": [],
-    "stance": "neutral",
-    "is_ai_summarized": false
-  },
-  {
-    "id": "cdbbf2f74d2f57c8",
-    "camp": "china_official",
-    "source_id": "cctv_finance_rss",
-    "source_name": "央视财经宏观",
-    "short_name": "央视财经",
-    "title": "[正点财经]广东惠州：赛事拉动滨海旅游热度 消费持续升温",
-    "title_zh": "[正点财经]广东惠州：赛事拉动滨海旅游热度 消费持续升温",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5kaFBKLTNXbDhSLXJid2lGWWVPUnhNLWVoV3BDcXlieExPelEzNy11UTFUb0t6NXUzVDhkcDJZQlJIVW50WjlxNFNXZTJDWkJuSTg4ZzZXT2UzWmJVQ3Nxc2F2dXJHNUNLT3JVWU55OVlJeUhUUFE",
-    "published_at": "2026-11-28T06:28:00Z",
-    "raw_snippet": "央视网",
-    "topics": [
-      "宏观与增长"
-    ],
-    "summary_zh": "央视网",
-    "key_points": [
-      "来源口径：央视财经宏观 · 宏观与增长",
-      "信号属性：中性跟踪观察",
-      "核心要点：央视网"
-    ],
-    "metrics_cited": [],
-    "stance": "neutral",
-    "is_ai_summarized": false
-  },
-  {
-    "id": "6473b198cd82af2e",
-    "camp": "china_official",
-    "source_id": "cctv_finance_rss",
-    "source_name": "央视财经宏观",
-    "short_name": "央视财经",
-    "title": "波兰报告新增高致病性禽流感疫情",
-    "title_zh": "波兰报告新增高致病性禽流感疫情",
-    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE80SU1pd045RzdkakE3dE0zY256Y0Z3THNiTlptcHBpRXl3YVB5cGZfNjlNdVNOVTVLNmV6TEgzUE1vaVNnOXJhdTY4NE9wME1ya2RxQ3NwQ1NSZFNqcnd5dnRkX1J1Q2xKR01FWWp0eFA3SGhleTRXVg",
-    "published_at": "2026-11-28T05:31:15Z",
-    "raw_snippet": "央视网",
-    "topics": [
-      "宏观与增长"
-    ],
-    "summary_zh": "央视网",
-    "key_points": [
-      "来源口径：央视财经宏观 · 宏观与增长",
-      "信号属性：中性跟踪观察",
-      "核心要点：央视网"
-    ],
-    "metrics_cited": [],
-    "stance": "neutral",
-    "is_ai_summarized": false
-  },
-  {
-    "id": "420aa032448a88d2",
-    "camp": "china_official",
-    "source_id": "cctv_finance_rss",
-    "source_name": "央视财经宏观",
-    "short_name": "央视财经",
-    "title": "[天下财经]美国开启“黑五”购物季 消费者凌晨排队抢赠礼",
-    "title_zh": "[天下财经]美国开启“黑五”购物季 消费者凌晨排队抢赠礼",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE45VktHNmdQamNZS2R5MndnbzduYXFrMW04SXNWOVdKVnNyVkpSTnphMmsycDZDWXJUX2FhQ1dBbkdHdENheWk1YlFsVHBHVHJad3pRajZpR2doYllDWVgyWHFFSFlqalpuS1RzdHp5cThhQm45MUE",
-    "published_at": "2026-11-28T05:08:00Z",
-    "raw_snippet": "央视网",
-    "topics": [
-      "宏观与增长"
-    ],
-    "summary_zh": "央视网",
-    "key_points": [
-      "来源口径：央视财经宏观 · 宏观与增长",
-      "信号属性：中性跟踪观察",
-      "核心要点：央视网"
-    ],
-    "metrics_cited": [],
-    "stance": "neutral",
     "is_ai_summarized": false
   },
   {
@@ -316,79 +663,6 @@
       "来源口径：央视网经济频道 · AI与科技",
       "信号属性：中性跟踪观察",
       "核心要点：鲜花受季节影响较大，但有一种花不用浇水，也不会凋零，它就是仿真花。"
-    ],
-    "metrics_cited": [],
-    "stance": "neutral",
-    "is_ai_summarized": false
-  },
-  {
-    "id": "989767db9d76ee4b",
-    "camp": "china_official",
-    "source_id": "cctv_finance_rss",
-    "source_name": "央视财经宏观",
-    "short_name": "央视财经",
-    "title": "从1至10月物流运行数据透视中国经济发展亮点 微观主体经营总体稳定",
-    "title_zh": "从1至10月物流运行数据透视中国经济发展亮点 微观主体经营总体稳定",
-    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5IeHpHNGdfSHF4cGFXRm4xZkx3aGZ5a2tIYVBqSDU0UHJ1X1g5SmViaEo2TEhsaUxGeVJOTDA2Znc4d3RvUmtTd0R5S1BIS01DYm9xaUdBNDRyWFYtYlRPcHhrTjBDc3p0djNjVWgxWVJYeUoyVFhRUw",
-    "published_at": "2026-11-28T03:30:50Z",
-    "raw_snippet": "央视网",
-    "topics": [
-      "宏观与增长"
-    ],
-    "summary_zh": "央视网",
-    "key_points": [
-      "来源口径：央视财经宏观 · 宏观与增长",
-      "信号属性：中性跟踪观察",
-      "核心要点：央视网"
-    ],
-    "metrics_cited": [],
-    "stance": "neutral",
-    "is_ai_summarized": false
-  },
-  {
-    "id": "51aae314a3ccf0de",
-    "camp": "china_official",
-    "source_id": "cctv_finance_rss",
-    "source_name": "央视财经宏观",
-    "short_name": "央视财经",
-    "title": "全国一盘棋里的巨大潜能（经济新方位·八大重点任务看落实）",
-    "title_zh": "全国一盘棋里的巨大潜能（经济新方位·八大重点任务看落实）",
-    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5heldTNUI4eXliY0phVkhFaGJHX0pIWEltWFl0YkpQZGFFdnd6blNDWnBfYmZubUgyS2t6UEJmR1oxMXJWRUJmdFZsNzZ4dEpING02cDBMTVZRREtBb2FYemRRNU43UVhlN2VLbkRCWWF2QnpReEZNMg",
-    "published_at": "2026-11-28T02:48:05Z",
-    "raw_snippet": "央视网",
-    "topics": [
-      "宏观与增长"
-    ],
-    "summary_zh": "央视网",
-    "key_points": [
-      "来源口径：央视财经宏观 · 宏观与增长",
-      "信号属性：政策与官方数据口径",
-      "核心要点：央视网"
-    ],
-    "metrics_cited": [],
-    "stance": "policy",
-    "is_ai_summarized": false
-  },
-  {
-    "id": "500c152cf06b3068",
-    "camp": "china_official",
-    "source_id": "cctv_finance_rss",
-    "source_name": "央视财经宏观",
-    "short_name": "央视财经",
-    "title": "冬菜上市“蔬”写乡村新“途”景 科技支撑成为蔬菜产业提质增效“新引擎”",
-    "title_zh": "冬菜上市“蔬”写乡村新“途”景 科技支撑成为蔬菜产业提质增效“新引擎”",
-    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1uem13Sm1rWEh1MGNNMVhHQURlLS1Qbi00QmN5TU5MWTF1bXlZUWZqaDIzeExpdlNDMlEtbVY2TVdoUk9vUmpZTFE5NXM3QVktdGkyMDhoay1ma2xWYktZR3pCZlNHajJhR0owU2R0V2NDQXhLajJtZw",
-    "published_at": "2026-11-28T02:45:36Z",
-    "raw_snippet": "央视网",
-    "topics": [
-      "AI与科技",
-      "股市与资产配置"
-    ],
-    "summary_zh": "央视网",
-    "key_points": [
-      "来源口径：央视财经宏观 · AI与科技、股市与资产配置",
-      "信号属性：中性跟踪观察",
-      "核心要点：央视网"
     ],
     "metrics_cited": [],
     "stance": "neutral",
@@ -504,27 +778,27 @@
     "is_ai_summarized": false
   },
   {
-    "id": "576029f9b3bbead5",
-    "camp": "china_official",
-    "source_id": "cctv_finance_rss",
-    "source_name": "央视财经宏观",
-    "short_name": "央视财经",
-    "title": "《央视财经评论》 20261127 企业利润较快增长 推动工业经济高质量发展",
-    "title_zh": "《央视财经评论》 20261127 企业利润较快增长 推动工业经济高质量发展",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBLYUpLbk80cXZVN3NFbkR5M0MxWUNyUWhFV2U4WThsZ3hQQmdFVGpwenZHUGVwU2FNaFdDVHN3Y1ZuU1BKZTdiOVM1QkZYQTQ1NXlKM2FJNEVFQWx4bUpLRlA5cGJkVHRRbnktM2pWTTRIMHhEVUE",
-    "published_at": "2026-11-27T14:56:00Z",
-    "raw_snippet": "央视网",
+    "id": "f46337d5a4e4d445",
+    "camp": "mining_global",
+    "source_id": "global_smart_mining",
+    "source_name": "全球智能矿山前沿",
+    "short_name": "全球矿业",
+    "title": "EACON ORCASTRA upgrades and mining AI agent: deployment and planning notes for engineers - Geomechanics.io",
+    "title_zh": "[全球矿业] EACON ORCASTRA upgrades and mining AI agent: deployment and planning notes for engineers - Geomechanics.io",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOT0hEOHBCb1g2cHBpYkxLMnJsbjNXSGI4SHFjQ0Uza0FWdUV2SEFKaVRGSXRIWjZCM29oMFVUdi1iaGVENkU2U3h1ZVY0ZjdFVUZPaFY4TGxTelRMOG1pRWtlQ0s5QWlkUzlacXRnWlVlRzRvLTl5Nk4wQnc2RUZsVTRERWFzRzhYNm5waVNnTldPYWktdVJDUzdHSFJrWG8wMGI1UjJuYVZSUXBLbFFyOEE1WGpJMjJ5UW5KblRIN3ZleGM1Ynhn",
+    "published_at": "2026-11-27T12:38:22Z",
+    "raw_snippet": "EACON ORCASTRA upgrades and mining AI agent: deployment and planning notes for engineers Geomechanics.io",
     "topics": [
-      "宏观与增长"
+      "智能矿山"
     ],
-    "summary_zh": "央视网",
+    "summary_zh": "全球智能矿山前沿聚焦「智能矿山」，倾向中性跟踪观察。原文摘要：EACON ORCASTRA upgrades and mining AI agent: deployment and planning notes for engineers Geomechanics.io",
     "key_points": [
-      "来源口径：央视财经宏观 · 宏观与增长",
-      "信号属性：偏积极/关注机会",
-      "核心要点：央视网"
+      "机构与主题：全球智能矿山前沿 · 智能矿山",
+      "核心立场：中性跟踪观察",
+      "原文核心线索：EACON ORCASTRA upgrades and mining AI agent: deployment and planning notes for engineers Geomechanics.io"
     ],
     "metrics_cited": [],
-    "stance": "bullish",
+    "stance": "neutral",
     "is_ai_summarized": false
   },
   {
@@ -552,24 +826,24 @@
     "is_ai_summarized": false
   },
   {
-    "id": "bc23e20e6372daee",
+    "id": "f4a1693cde6c247e",
     "camp": "mining_china",
     "source_id": "cn_smart_mining_industry",
     "source_name": "中国智能矿山与无人矿卡",
     "short_name": "中国矿山",
-    "title": "国家矿山安监局答海报新闻：培育和开放“智慧矿山建设”场景，推动人工智能等新技术落地 - 海报新闻",
-    "title_zh": "国家矿山安监局答海报新闻：培育和开放“智慧矿山建设”场景，推动人工智能等新技术落地 - 海报新闻",
-    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5NYTBQd3NMNjZxOVBUQ0FCdUViV3RZdTBZQUl5WEgtVTVodVB3OFhyYlJvc21ZMW9Oc0JzQ2o5WV9zWWJyQVBPLWd1VXBPME0",
+    "title": "培育和开放“智慧矿山建设”场景，推动人工智能等新技术落地 - 海报新闻",
+    "title_zh": "培育和开放“智慧矿山建设”场景，推动人工智能等新技术落地 - 海报新闻",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9oNzJhd21Nc2Q0X2Q0MEY0ZGRiZXlFblRCWGlSLThjNEthOVpLUm82U0ZFU1V0Y3JlNGdWZUpKNms5U2hSYjlQM3RWYUdLWEc5",
     "published_at": "2026-11-27T11:52:00Z",
-    "raw_snippet": "国家矿山安监局答海报新闻：培育和开放“智慧矿山建设”场景，推动人工智能等新技术落地 海报新闻",
+    "raw_snippet": "培育和开放“智慧矿山建设”场景，推动人工智能等新技术落地 海报新闻",
     "topics": [
       "智能矿山"
     ],
-    "summary_zh": "国家矿山安监局答海报新闻：培育和开放“智慧矿山建设”场景，推动人工智能等新技术落地 海报新闻",
+    "summary_zh": "培育和开放“智慧矿山建设”场景，推动人工智能等新技术落地 海报新闻",
     "key_points": [
       "来源口径：中国智能矿山与无人矿卡 · 智能矿山",
       "信号属性：中性跟踪观察",
-      "核心要点：国家矿山安监局答海报新闻：培育和开放“智慧矿山建设”场景，推动人工智能等新技术落地 海报新闻"
+      "核心要点：培育和开放“智慧矿山建设”场景，推动人工智能等新技术落地 海报新闻"
     ],
     "metrics_cited": [],
     "stance": "neutral",
@@ -760,49 +1034,96 @@
     "is_ai_summarized": false
   },
   {
-    "id": "54a100a6e5d1d3fd",
+    "id": "e67c4bccc7da6dda",
     "camp": "china_official",
-    "source_id": "cctv_finance_rss",
-    "source_name": "央视财经宏观",
-    "short_name": "央视财经",
-    "title": "打造消费新优势 “雄厚产业基础+完备产供链”筑牢首发经济“护城河”",
-    "title_zh": "打造消费新优势 “雄厚产业基础+完备产供链”筑牢首发经济“护城河”",
-    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE83WWhrb3FrWnFlOVh3cmdRUVZodm16clpyUEZGTlVoSEZxSFJOZnZwa09Bb3R4MXdzT3ZSWFFxYzI4dEZBZ0tUOWk1b3BsM1lzcHdQWHg3NmZFSTZBd29TNmxzcTBnMEJISExxOFVOOUVIU0FJXzFiTw",
-    "published_at": "2026-11-27T03:29:08Z",
-    "raw_snippet": "央视网",
+    "source_id": "china_stats_pboc",
+    "source_name": "国家统计局 / 央行",
+    "short_name": "统计局/央行",
+    "title": "党建聚合力统计助发展",
+    "title_zh": "党建聚合力统计助发展",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPNHdneXllS0dESk1BSU02NFBFOUFCWW8yZm9YYVk4YjA5emFieTFVY2ozWEtDOTFrdkItT1hZU3RKRERfbEVzUzMwU293Y1lrN0JqMURNc3hla29wVXRieGVpWHRZT2hoVGZVVkVxZERPaTg5VHdiQTNqeFBkVE5iMVpoZy1zR0JWbFE",
+    "published_at": "2026-11-27T03:11:11Z",
+    "raw_snippet": "国家统计局",
     "topics": [
       "宏观与增长"
     ],
-    "summary_zh": "央视网",
+    "summary_zh": "国家统计局",
     "key_points": [
-      "来源口径：央视财经宏观 · 宏观与增长",
-      "信号属性：中性跟踪观察",
-      "核心要点：央视网"
+      "来源口径：国家统计局 / 央行 · 宏观与增长",
+      "信号属性：政策与官方数据口径",
+      "核心要点：国家统计局"
     ],
     "metrics_cited": [],
-    "stance": "neutral",
+    "stance": "policy",
     "is_ai_summarized": false
   },
   {
-    "id": "78a11682d7cb52aa",
+    "id": "bc927317055eed27",
     "camp": "china_official",
-    "source_id": "cctv_economy_jsonp",
-    "source_name": "央视网经济频道",
-    "short_name": "央视经济",
-    "title": "国际科技创新中心指数2026发布 北京首次跃升全球第二",
-    "title_zh": "国际科技创新中心指数2026发布 北京首次跃升全球第二",
-    "url": "https://jingji.cctv.com/2026/11/27/ARTI5Mkj1EQJG6l0apVdT9ih261126.shtml",
-    "published_at": "2026-11-27T02:46:01Z",
-    "raw_snippet": "记者从2026科技创新中心与科研城市论坛获悉，《国际科技创新中心指数2026》（GIHI2026）正式发布，旧金山—圣何塞蝉联第一，北京首次跃升全球第二。",
+    "source_id": "china_stats_pboc",
+    "source_name": "国家统计局 / 央行",
+    "short_name": "统计局/央行",
+    "title": "标准研制加速冲刺，6G还有多远",
+    "title_zh": "标准研制加速冲刺，6G还有多远",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPcFBfOWllQzJqeENvRUowZjFfVHFKU2dxY3V3bVhmS1g3ZkgzLWJRZURHb1V6UnRZbW1PS0otdUllX2l1QmhjZnhRNW9UWVBjYlJGZ2Y4TVNtdzR5R3ZzVTBTNzAtT0IxSFE3YWhJVC1HWTV0VHVCQjhwU2lGRUs4UkJjelQ5ajM2eXc",
+    "published_at": "2026-11-27T03:08:33Z",
+    "raw_snippet": "国家统计局",
     "topics": [
-      "AI与科技",
-      "地缘与贸易"
+      "宏观与增长"
     ],
-    "summary_zh": "记者从2026科技创新中心与科研城市论坛获悉，《国际科技创新中心指数2026》（GIHI2026）正式发布，旧金山—圣何塞蝉联第一，北京首次跃升全球第二。",
+    "summary_zh": "国家统计局",
     "key_points": [
-      "来源口径：央视网经济频道 · AI与科技、地缘与贸易",
+      "来源口径：国家统计局 / 央行 · 宏观与增长",
       "信号属性：政策与官方数据口径",
-      "核心要点：记者从2026科技创新中心与科研城市论坛获悉，《国际科技创新中心指数2026》（GIHI2026）正式发布，旧金山—圣何塞蝉联第一，北京首次跃升全球第二。"
+      "核心要点：国家统计局"
+    ],
+    "metrics_cited": [],
+    "stance": "policy",
+    "is_ai_summarized": false
+  },
+  {
+    "id": "888d4941ba6054e3",
+    "camp": "china_official",
+    "source_id": "china_stats_pboc",
+    "source_name": "国家统计局 / 央行",
+    "short_name": "统计局/央行",
+    "title": "调查人的冬日剪影",
+    "title_zh": "调查人的冬日剪影",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNeXFwOUt4TU4zdlgxczZJdFYyQ1FPaDB5Z3c5djY3RXlBNUZjeFllZ3NVRkhDTTdJNFdHV2FOM1VNRFNkblhPNHAyY3Y2QXNRVzR3eTR5QnRCNUFDUXZuc0pQX2NDclhSSlV0aEdhbFBLNVE3RV9OVlh5MTg3ajNuNzBLNG5ldjEzWHc",
+    "published_at": "2026-11-27T03:08:16Z",
+    "raw_snippet": "国家统计局",
+    "topics": [
+      "宏观与增长"
+    ],
+    "summary_zh": "国家统计局",
+    "key_points": [
+      "来源口径：国家统计局 / 央行 · 宏观与增长",
+      "信号属性：政策与官方数据口径",
+      "核心要点：国家统计局"
+    ],
+    "metrics_cited": [],
+    "stance": "policy",
+    "is_ai_summarized": false
+  },
+  {
+    "id": "7818d16dd3c4246b",
+    "camp": "china_official",
+    "source_id": "china_stats_pboc",
+    "source_name": "国家统计局 / 央行",
+    "short_name": "统计局/央行",
+    "title": "构筑新优势释放新活力",
+    "title_zh": "构筑新优势释放新活力",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQM1N0SXdQaTBhbFp4YnZpU1VDZm1SNGxERWFrRWJLeWNodFpHWE1rYXc2VG5RZGxtQ2dpSGtMRWN5MUx5YTJiZ3BUeS13d0M2RUlfbW1CQ0kxVERnU3R1THhwV3Zrc1FYTW9pR1RWT1JrT29xUkNXQ2JmcDJYQ0NGdkhyU1Vodk0tWHc",
+    "published_at": "2026-11-27T03:07:58Z",
+    "raw_snippet": "国家统计局",
+    "topics": [
+      "宏观与增长"
+    ],
+    "summary_zh": "国家统计局",
+    "key_points": [
+      "来源口径：国家统计局 / 央行 · 宏观与增长",
+      "信号属性：政策与官方数据口径",
+      "核心要点：国家统计局"
     ],
     "metrics_cited": [],
     "stance": "policy",
@@ -860,31 +1181,6 @@
     "is_ai_summarized": false
   },
   {
-    "id": "0c09e9cfd4093698",
-    "camp": "china_official",
-    "source_id": "cctv_economy_jsonp",
-    "source_name": "央视网经济频道",
-    "short_name": "央视经济",
-    "title": "中国经济看“新”丨人工智能训练师走俏，具身智能产业“解锁”新图景",
-    "title_zh": "中国经济看“新”丨人工智能训练师走俏，具身智能产业“解锁”新图景",
-    "url": "https://jingji.cctv.com/2026/11/26/ARTIswj2zeAST5w42HPqcXWF261126.shtml",
-    "published_at": "2026-11-26T21:38:21Z",
-    "raw_snippet": "机器人缓缓抬起手臂，一点点伸向货架上的目标商品，手指灵活开合、稳稳捏住，最后收回手臂、打开手指，将货物放入购物篮中……记者见到22岁的李必修时，他正通过手柄遥控一台人形机器人做动作，两“人”十分默契。",
-    "topics": [
-      "宏观与增长",
-      "AI与科技"
-    ],
-    "summary_zh": "机器人缓缓抬起手臂，一点点伸向货架上的目标商品，手指灵活开合、稳稳捏住，最后收回手臂、打开手指，将货物放入购物篮中……记者见到22岁的李必修时，他正通过手柄遥控一台人形机器人做动作，两“人”十分默契。",
-    "key_points": [
-      "来源口径：央视网经济频道 · 宏观与增长、AI与科技",
-      "信号属性：中性跟踪观察",
-      "核心要点：机器人缓缓抬起手臂，一点点伸向货架上的目标商品，手指灵活开合、稳稳捏住，最后收回手臂、打开手指，将货物放入购物篮中……记者见到22岁的李必修时，他正通过手柄遥控一台人形机器人做动作，两“人”十分默契。"
-    ],
-    "metrics_cited": [],
-    "stance": "neutral",
-    "is_ai_summarized": false
-  },
-  {
     "id": "13ec2e46e9d26871",
     "camp": "mining_global",
     "source_id": "global_smart_mining",
@@ -906,30 +1202,6 @@
     ],
     "metrics_cited": [],
     "stance": "neutral",
-    "is_ai_summarized": false
-  },
-  {
-    "id": "e8c5d5ed27cd3b6b",
-    "camp": "china_official",
-    "source_id": "cctv_finance_rss",
-    "source_name": "央视财经宏观",
-    "short_name": "央视财经",
-    "title": "第十八届猎车发展年会发布报告显示：用户体验正成为衡量汽车智能化水平重要标准",
-    "title_zh": "第十八届猎车发展年会发布报告显示：用户体验正成为衡量汽车智能化水平重要标准",
-    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE54VFVZWTNFWTlDem5JejJ1U1VpTzRFVWVsX3hMX3VGV0gyZVllUS1veWZEMjg5aXBiVXhJVHdWLUpDX1BrSS1qa3M2S29TeHA5c01CQk5GaUJEOVpBbmtjQUNPb05PaWtpcGQyLXFKbFZ6TWRYNWlVTw",
-    "published_at": "2026-11-26T15:36:43Z",
-    "raw_snippet": "央视网",
-    "topics": [
-      "AI与科技"
-    ],
-    "summary_zh": "央视网",
-    "key_points": [
-      "来源口径：央视财经宏观 · AI与科技",
-      "信号属性：政策与官方数据口径",
-      "核心要点：央视网"
-    ],
-    "metrics_cited": [],
-    "stance": "policy",
     "is_ai_summarized": false
   },
   {
@@ -957,51 +1229,27 @@
     "is_ai_summarized": false
   },
   {
-    "id": "85bc0c7e4defa7c0",
+    "id": "f9d36e754a8ccf3e",
     "camp": "china_official",
-    "source_id": "cctv_economy_jsonp",
-    "source_name": "央视网经济频道",
-    "short_name": "央视经济",
-    "title": "商务部等8部门印发《服务贸易发展“十五五”规划》",
-    "title_zh": "商务部等8部门印发《服务贸易发展“十五五”规划》",
-    "url": "https://jingji.cctv.com/2026/11/26/ARTIMzm1WLvujFO3bSWoNnI1261126.shtml",
-    "published_at": "2026-11-26T10:17:20Z",
-    "raw_snippet": "到2035年，全面形成服务贸易高质量发展格局，创新能力和开放水平大幅提升，我国服务贸易发展规模和国际竞争力稳居全球前列，对建成贸易强国和社会主义现代化建设的战略支撑和综合贡献进一步增强。",
+    "source_id": "cctv_finance_rss",
+    "source_name": "央视财经宏观",
+    "short_name": "央视财经",
+    "title": "共话抹茶新机遇 聚力产业国际化 ——2026首届抹茶产业国际商贸合作会成功举办",
+    "title_zh": "共话抹茶新机遇 聚力产业国际化 ——2026首届抹茶产业国际商贸合作会成功举办",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB5TVZlcEVxOHg1VW10elJUZHpZLUNxZFY1UjRJQWRkcjZkRXZCcmNpeVRkRkNab1R1RHhvY1lHN1FJZVQ4cEFZT0Fjd2dkUEhIRWg2dzJRWGRLODR0eTlMSlo0VkJOYzlFc2hvWVR0V3loSmtQYTIzRkZn",
+    "published_at": "2026-11-26T08:39:00Z",
+    "raw_snippet": "央视网",
     "topics": [
       "地缘与贸易"
     ],
-    "summary_zh": "到2035年，全面形成服务贸易高质量发展格局，创新能力和开放水平大幅提升，我国服务贸易发展规模和国际竞争力稳居全球前列，对建成贸易强国和社会主义现代化建设的战略支撑和综合贡献进一步增强。",
+    "summary_zh": "央视网",
     "key_points": [
-      "来源口径：央视网经济频道 · 地缘与贸易",
+      "来源口径：央视财经宏观 · 地缘与贸易",
       "信号属性：中性跟踪观察",
-      "核心要点：到2035年，全面形成服务贸易高质量发展格局，创新能力和开放水平大幅提升，我国服务贸易发展规模和国际竞争力稳居全球前列，对建成贸易强国和社会主义现代化建设的战略支撑和综合贡献进一步增强。"
+      "核心要点：央视网"
     ],
     "metrics_cited": [],
     "stance": "neutral",
-    "is_ai_summarized": false
-  },
-  {
-    "id": "c8287b7ebab769ff",
-    "camp": "china_official",
-    "source_id": "cctv_economy_jsonp",
-    "source_name": "央视网经济频道",
-    "short_name": "央视经济",
-    "title": "中国消费者协会发布25款儿童书包比较试验结果",
-    "title_zh": "中国消费者协会发布25款儿童书包比较试验结果",
-    "url": "https://jingji.cctv.com/2026/11/26/ARTIwdJNY17VmY88uL8Lhjpn261126.shtml",
-    "published_at": "2026-11-26T10:14:43Z",
-    "raw_snippet": "儿童书包是中小学生日常上学必备用品，其质量安全、结构设计、背负性能、材质环保性直接关系儿童骨骼健康发育、身体舒适感与使用安全。当前儿童书包市场品牌繁多、款式丰富、价格跨度大，产品质量参差不齐，存在一定安全与使用隐患。为给家长提供科学选购参考，推动行业规范提质，中国消费者协会开展了25款儿童书包比较试验。测试工作委托中联品检（北京）检验技术有限公司完成。",
-    "topics": [
-      "宏观与增长"
-    ],
-    "summary_zh": "儿童书包是中小学生日常上学必备用品，其质量安全、结构设计、背负性能、材质环保性直接关系儿童骨骼健康发育、身体舒适感与使用安全。当前儿童书包市场品牌繁多、款式丰富、价格跨度大，产品质量参差不齐，存在一定安全与使用隐患。为给家长提供科学选购参考，推动行业规范提质，中国消费者协会开展了25款儿童书包比较试验。测试工作委托中联品检（北京）检验技术有限公司完成。",
-    "key_points": [
-      "来源口径：央视网经济频道 · 宏观与增长",
-      "信号属性：政策与官方数据口径",
-      "核心要点：儿童书包是中小学生日常上学必备用品，其质量安全、结构设计、背负性能、材质环保性直接关系儿童骨骼健康发育、身体舒适感与使用安全。当前儿童书包市场品牌繁多、款式丰富、价格跨度大，产品质量参差不齐，存在一定安全与使用隐患。为给家长提供科学选购参考，推动行业规范提质，中国消费者协会开展了"
-    ],
-    "metrics_cited": [],
-    "stance": "policy",
     "is_ai_summarized": false
   },
   {
@@ -1053,51 +1301,27 @@
     "is_ai_summarized": false
   },
   {
-    "id": "bbf41f40a743d9bf",
+    "id": "15b75eb0388ff549",
     "camp": "china_official",
-    "source_id": "cctv_economy_jsonp",
-    "source_name": "央视网经济频道",
-    "short_name": "央视经济",
-    "title": "雄安高新区OPC科创社区成立 首批11家企业入驻",
-    "title_zh": "雄安高新区OPC科创社区成立 首批11家企业入驻",
-    "url": "https://jingji.cctv.com/2026/11/25/ARTIaC4bjR7SyHHYlUctgl3M261125.shtml",
-    "published_at": "2026-11-25T21:01:31Z",
-    "raw_snippet": "由雄安高新区管委会与雄安新区中关村科技园联合打造的“雄安高新区OPC科创社区”正式运营，11家OPC企业集中入驻。",
-    "topics": [
-      "AI与科技"
-    ],
-    "summary_zh": "由雄安高新区管委会与雄安新区中关村科技园联合打造的“雄安高新区OPC科创社区”正式运营，11家OPC企业集中入驻。",
-    "key_points": [
-      "来源口径：央视网经济频道 · AI与科技",
-      "信号属性：中性跟踪观察",
-      "核心要点：由雄安高新区管委会与雄安新区中关村科技园联合打造的“雄安高新区OPC科创社区”正式运营，11家OPC企业集中入驻。"
-    ],
-    "metrics_cited": [],
-    "stance": "neutral",
-    "is_ai_summarized": false
-  },
-  {
-    "id": "49d38ed983f24f84",
-    "camp": "china_official",
-    "source_id": "cctv_economy_jsonp",
-    "source_name": "央视网经济频道",
-    "short_name": "央视经济",
-    "title": "广东台山核电项目3号机组主体工程开工",
-    "title_zh": "广东台山核电项目3号机组主体工程开工",
-    "url": "https://jingji.cctv.com/2026/11/25/ARTIs3AjF0xyNkdwWBq2rTaY261125.shtml",
-    "published_at": "2026-11-25T20:57:03Z",
-    "raw_snippet": "25日，中广核广东台山核电项目3号机组开始核岛第一罐混凝土浇筑，标志着该机组主体工程正式开工，项目二期工程开始进入建设阶段。",
+    "source_id": "china_stats_pboc",
+    "source_name": "国家统计局 / 央行",
+    "short_name": "统计局/央行",
+    "title": "中国信息报2026年11月26日（第8182期）",
+    "title_zh": "中国信息报2026年11月26日（第8182期）",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQRktoV3NzczhJRGNQVXBQVjJzaTNEQVF5cVpUckR3V1h0eURWOEp4LUtzMXdkdHlERjAxTkNma0o0ZE1kMHJFN0JodWJfMVpKMmhuNHlFZjRNbVhvbllNU1ZENDRNRkhRcURPTTYyUzhEb2l4QTc0d242ZjV6T0lCRHRTSTc",
+    "published_at": "2026-11-26T00:49:00Z",
+    "raw_snippet": "国家统计局",
     "topics": [
       "宏观与增长"
     ],
-    "summary_zh": "25日，中广核广东台山核电项目3号机组开始核岛第一罐混凝土浇筑，标志着该机组主体工程正式开工，项目二期工程开始进入建设阶段。",
+    "summary_zh": "国家统计局",
     "key_points": [
-      "来源口径：央视网经济频道 · 宏观与增长",
-      "信号属性：中性跟踪观察",
-      "核心要点：25日，中广核广东台山核电项目3号机组开始核岛第一罐混凝土浇筑，标志着该机组主体工程正式开工，项目二期工程开始进入建设阶段。"
+      "来源口径：国家统计局 / 央行 · 宏观与增长",
+      "信号属性：政策与官方数据口径",
+      "核心要点：国家统计局"
     ],
     "metrics_cited": [],
-    "stance": "neutral",
+    "stance": "policy",
     "is_ai_summarized": false
   },
   {
@@ -1109,7 +1333,7 @@
     "title": "How Hedge Funds Are Navigating Stock Market Volatility",
     "title_zh": "[高盛] How Hedge Funds Are Navigating Stock Market Volatility",
     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZ0lYelJOWGtLVldWQ3VoUXQwVDRGaW5uWHhRSkp5VlhtYUNmMVF1eHRqVmZSWndkSFBfcUlxeHBuRzg4R0dQTkdFS1U0aEl0UkRPUUpnSHB5c0JfR09RQnMzWXNzeUVzd2E1aEItU2gyOFpXcHpPaWZGSlpOZHZzQm9YQk1zMFRyN3JETl9STUlOUVJtQlF6cHNPemtrOTloR2F2Nmw2NA",
-    "published_at": "2026-11-25T19:01:13Z",
+    "published_at": "2026-11-25T14:49:35Z",
     "raw_snippet": "Goldman Sachs",
     "topics": [
       "股市与资产配置"
@@ -1125,27 +1349,27 @@
     "is_ai_summarized": false
   },
   {
-    "id": "f69ea3fcdd1d1c0b",
-    "camp": "china_official",
-    "source_id": "cctv_economy_jsonp",
-    "source_name": "央视网经济频道",
-    "short_name": "央视经济",
-    "title": "新动能是一步一步闯出来的（经济新方位·八大重点任务看落实）",
-    "title_zh": "新动能是一步一步闯出来的（经济新方位·八大重点任务看落实）",
-    "url": "https://news.cctv.com/2026/11/25/ARTIrMtpUuIpHjkRBFbR9Gfw261125.shtml",
-    "published_at": "2026-11-25T18:43:36Z",
-    "raw_snippet": "2026年的中国经济，一个“新”字，格外亮眼。一年来，围绕“坚持创新驱动，加紧培育壮大新动能”重点任务，各项部署落地见效，新产业蓬勃壮大、新需求拔节生长、新旧动能转换扎实推进，高质量发展动能澎湃。",
+    "id": "b4c2c87789fcd1a5",
+    "camp": "mining_global",
+    "source_id": "global_mining_reports",
+    "source_name": "国际矿业咨询研报 (McKinsey/Deloitte/PwC/IEA)",
+    "short_name": "国际矿业研报",
+    "title": "Mining orgs take bolder stance on human-agentic workforce - Insights2Action",
+    "title_zh": "[国际矿业研报] Mining orgs take bolder stance on human-agentic workforce - Insights2Action",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNX1FZMGljeXJKaFFPRmhfQnA5Q0M3ZGR5bl9GVktFMF9IVkZ3d1hlX09lUFJhdEpGOEZselgxOXVnODJDaV9EanNIUjdvMWN4OUxtdFdQc3JxRk5vSVhGYml1M1l4ZkcxdFRlMU5YcHE0LTBCWDdLTVB2Zk1HOURCTWRpaGlLZjQ4QnVRaWdYZ2R4aExYRHRIVnFKNnFleEYtUDlWZEJsOWc4VjdDYnl5ZVQyNUdCZXpOMVE",
+    "published_at": "2026-11-25T08:00:00Z",
+    "raw_snippet": "Mining orgs take bolder stance on human-agentic workforce Insights2Action",
     "topics": [
-      "宏观与增长"
+      "智能矿山"
     ],
-    "summary_zh": "2026年的中国经济，一个“新”字，格外亮眼。一年来，围绕“坚持创新驱动，加紧培育壮大新动能”重点任务，各项部署落地见效，新产业蓬勃壮大、新需求拔节生长、新旧动能转换扎实推进，高质量发展动能澎湃。",
+    "summary_zh": "国际矿业咨询研报 (McKinsey/Deloitte/PwC/IEA)聚焦「智能矿山」，倾向中性跟踪观察。原文摘要：Mining orgs take bolder stance on human-agentic workforce Insights2Action",
     "key_points": [
-      "来源口径：央视网经济频道 · 宏观与增长",
-      "信号属性：政策与官方数据口径",
-      "核心要点：2026年的中国经济，一个“新”字，格外亮眼。一年来，围绕“坚持创新驱动，加紧培育壮大新动能”重点任务，各项部署落地见效，新产业蓬勃壮大、新需求拔节生长、新旧动能转换扎实推进，高质量发展动能澎湃。"
+      "机构与主题：国际矿业咨询研报 (McKinsey/Deloitte/PwC/IEA) · 智能矿山",
+      "核心立场：中性跟踪观察",
+      "原文核心线索：Mining orgs take bolder stance on human-agentic workforce Insights2Action"
     ],
     "metrics_cited": [],
-    "stance": "policy",
+    "stance": "neutral",
     "is_ai_summarized": false
   },
   {
@@ -1342,27 +1566,51 @@
     "is_ai_summarized": false
   },
   {
-    "id": "981168640cd2888a",
-    "camp": "mining_global",
-    "source_id": "global_smart_mining",
-    "source_name": "全球智能矿山前沿",
-    "short_name": "全球矿业",
-    "title": "Connected Mining IoT Deployments to Double to 3.1 Million by 2030 - IoT Business News",
-    "title_zh": "[全球矿业] Connected Mining IoT Deployments to Double to 3.1 Million by 2030 - IoT Business News",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWDlKN25iOHV1T0hmNTdfQWV2QmZhd3c3TXJOZHFMT0ROY2M5b2VOTmhPY0hlcGdzRUJqSlBvN2ozVElYUVpOS0pPV2lfVGl2d2tGWlNZMlZ2ak8zeHgwNDhzcUEySDBKYndvUFFaai1PS0RmRElackRseks1Tm0yaGQ4ZzYzaWtnTjV0WDF0TVQwMWF4d1Nnbk85Ui1ESzNJQjVPdjhIUDg",
-    "published_at": "2026-11-24T12:32:24Z",
-    "raw_snippet": "Connected Mining IoT Deployments to Double to 3.1 Million by 2030 IoT Business News",
+    "id": "6da406f99d7ad6ca",
+    "camp": "china_official",
+    "source_id": "china_stats_pboc",
+    "source_name": "国家统计局 / 央行",
+    "short_name": "统计局/央行",
+    "title": "墨香常相伴",
+    "title_zh": "墨香常相伴",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMEY4cFh1VjZoRzJKcVVjb0Q5RTNyMHFFTmJpbkxQNWZkRmlod0dGTWJKS3F0YV9OQ05OUmItcHFaMlROYnFtRDRfRG1uVUU1OS1sQm5LWXBuZWd5UzlOU2w5VkdDd0RiTy1VNjBibXBDV09BN3FRaTZiVzBBNmtLa3NGVEFEMm1uTUE",
+    "published_at": "2026-11-24T02:44:14Z",
+    "raw_snippet": "国家统计局",
     "topics": [
-      "智能矿山"
+      "宏观与增长"
     ],
-    "summary_zh": "全球智能矿山前沿聚焦「智能矿山」，倾向中性跟踪观察。原文摘要：Connected Mining IoT Deployments to Double to 3.1 Million by 2030 IoT Business News",
+    "summary_zh": "国家统计局",
     "key_points": [
-      "机构与主题：全球智能矿山前沿 · 智能矿山",
-      "核心立场：中性跟踪观察",
-      "原文核心线索：Connected Mining IoT Deployments to Double to 3.1 Million by 2030 IoT Business News"
+      "来源口径：国家统计局 / 央行 · 宏观与增长",
+      "信号属性：政策与官方数据口径",
+      "核心要点：国家统计局"
     ],
     "metrics_cited": [],
-    "stance": "neutral",
+    "stance": "policy",
+    "is_ai_summarized": false
+  },
+  {
+    "id": "e3249fe39b30ded5",
+    "camp": "china_official",
+    "source_id": "china_stats_pboc",
+    "source_name": "国家统计局 / 央行",
+    "short_name": "统计局/央行",
+    "title": "以廉风护统风",
+    "title_zh": "以廉风护统风",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQQi1mcXJHQUF3YV9wcGhjdDdESUVKX0NSNVhPU29ibUNoRXJkLTZmX0JUcHV3LWZ2RkxPUFFCWFBScGVWVWdQX1JmVi1ySm4yeGRNbVhlRUJkWFFDRkhsNHVqQWlENkRtRE91T2QzNDdqaW1iQUlsVHlVczhkNmVnLWFTOURWVlNYR0E",
+    "published_at": "2026-11-24T02:43:14Z",
+    "raw_snippet": "国家统计局",
+    "topics": [
+      "宏观与增长"
+    ],
+    "summary_zh": "国家统计局",
+    "key_points": [
+      "来源口径：国家统计局 / 央行 · 宏观与增长",
+      "信号属性：政策与官方数据口径",
+      "核心要点：国家统计局"
+    ],
+    "metrics_cited": [],
+    "stance": "policy",
     "is_ai_summarized": false
   },
   {
@@ -1400,30 +1648,6 @@
     "title_zh": "国家统计局近日向有关地区和部门反馈2026年常规统计督察意见",
     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA3MERlN0pUTmZuS0JmNFRJZWxJU1FudEJ1dzVMODVvUDNTUEN5N3pqaDRGNWxHSGJheFlkN0ZLZHpzMW1PZjhZRUZzVHUwNzhXLWZxV01JTFhQVkpqN0lEZGNEamg3dXFYZlFzYzhLUk0xeGtMbXc",
     "published_at": "2026-11-23T08:06:00Z",
-    "raw_snippet": "国家统计局",
-    "topics": [
-      "宏观与增长"
-    ],
-    "summary_zh": "国家统计局",
-    "key_points": [
-      "来源口径：国家统计局 / 央行 · 宏观与增长",
-      "信号属性：政策与官方数据口径",
-      "核心要点：国家统计局"
-    ],
-    "metrics_cited": [],
-    "stance": "policy",
-    "is_ai_summarized": false
-  },
-  {
-    "id": "24f3a26b2c732d7a",
-    "camp": "china_official",
-    "source_id": "china_stats_pboc",
-    "source_name": "国家统计局 / 央行",
-    "short_name": "统计局/央行",
-    "title": "国家统计局2026年常规统计督察第3统计督察组向广东省反馈统计督察意见",
-    "title_zh": "国家统计局2026年常规统计督察第3统计督察组向广东省反馈统计督察意见",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5DbG9TSVJ3ejg1RTFpQS0ybUl3azZ6ZDJmcUpoeWRBTHI3WlhIX2QzTkl1X0dHQ2laQ2xIYXNSVE5NVWhnUV9aaHZ6eWUxRjVjRHZTWVZ0MlNtbzVSNDhSMDV3dmRTYmN6NmNmQXpwY25wV3Iycmc",
-    "published_at": "2026-11-23T07:26:00Z",
     "raw_snippet": "国家统计局",
     "topics": [
       "宏观与增长"
@@ -1514,28 +1738,27 @@
     "is_ai_summarized": false
   },
   {
-    "id": "a150c70ae643a2fc",
-    "camp": "wall_street",
-    "source_id": "goldman_sachs",
-    "source_name": "高盛 Goldman Sachs",
-    "short_name": "高盛",
-    "title": "The Outlook for Retail Stocks as Black Friday Approaches",
-    "title_zh": "[高盛] The Outlook for Retail Stocks as Black Friday Approaches",
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdFZaLTVKQkRnT1hDejhCbTVSeGRGczRtMVN6TTBFSjlwNGpLUy1tZy1jNC1PbkZUMXVkR2hhakp6OG1PbHV5TWFjX2tGWFp6Vnp6Zk5HVmZCNmxhX1pJUzVfWU1OYnhlbmU3SjJtX05PcDJiYVJrS09HWGQ5bjdvUWpSa09qcVJlRFVxN0xXWUs5eXVFNm1YQWVTNTZ1VlR3WXgzZkdwTm9qUQ",
-    "published_at": "2026-11-21T04:32:09Z",
-    "raw_snippet": "Goldman Sachs",
+    "id": "219f9fd1a9225099",
+    "camp": "china_official",
+    "source_id": "china_stats_pboc",
+    "source_name": "国家统计局 / 央行",
+    "short_name": "统计局/央行",
+    "title": "让南来之水更好惠民生促发展",
+    "title_zh": "让南来之水更好惠民生促发展",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOR0Y0ZmE0b0RLLUJ3VFdlMElzRXQ4ZW80cWdGdTY2YmRMREhxQmg2U1NqTkUzRThMem9BTTBydGY2eGdBTlIyQWpaX0lNZXdQOVZPZ0sxOUpRLUg4V3lPSWlUT2dnU3gzdHRuLVh3YVNsdEJZR2htQkdQRzFIa3FwUVBUS3c0cHFsVWc",
+    "published_at": "2026-11-21T08:00:00Z",
+    "raw_snippet": "国家统计局",
     "topics": [
-      "宏观与增长",
-      "股市与资产配置"
+      "宏观与增长"
     ],
-    "summary_zh": "高盛 Goldman Sachs聚焦「宏观与增长、股市与资产配置」，倾向中性跟踪观察。原文摘要：Goldman Sachs",
+    "summary_zh": "国家统计局",
     "key_points": [
-      "机构与主题：高盛 Goldman Sachs · 宏观与增长、股市与资产配置",
-      "核心立场：中性跟踪观察",
-      "原文核心线索：Goldman Sachs"
+      "来源口径：国家统计局 / 央行 · 宏观与增长",
+      "信号属性：政策与官方数据口径",
+      "核心要点：国家统计局"
     ],
     "metrics_cited": [],
-    "stance": "neutral",
+    "stance": "policy",
     "is_ai_summarized": false
   },
   {
@@ -1557,6 +1780,31 @@
       "来源口径：中国智能矿山与无人矿卡 · 智能矿山",
       "信号属性：中性跟踪观察",
       "核心要点：张家界理意：山地无人智慧矿山场景落地 新湖南"
+    ],
+    "metrics_cited": [],
+    "stance": "neutral",
+    "is_ai_summarized": false
+  },
+  {
+    "id": "a150c70ae643a2fc",
+    "camp": "wall_street",
+    "source_id": "goldman_sachs",
+    "source_name": "高盛 Goldman Sachs",
+    "short_name": "高盛",
+    "title": "The Outlook for Retail Stocks as Black Friday Approaches",
+    "title_zh": "[高盛] The Outlook for Retail Stocks as Black Friday Approaches",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdFZaLTVKQkRnT1hDejhCbTVSeGRGczRtMVN6TTBFSjlwNGpLUy1tZy1jNC1PbkZUMXVkR2hhakp6OG1PbHV5TWFjX2tGWFp6Vnp6Zk5HVmZCNmxhX1pJUzVfWU1OYnhlbmU3SjJtX05PcDJiYVJrS09HWGQ5bjdvUWpSa09qcVJlRFVxN0xXWUs5eXVFNm1YQWVTNTZ1VlR3WXgzZkdwTm9qUQ",
+    "published_at": "2026-11-20T08:00:00Z",
+    "raw_snippet": "Goldman Sachs",
+    "topics": [
+      "宏观与增长",
+      "股市与资产配置"
+    ],
+    "summary_zh": "高盛 Goldman Sachs聚焦「宏观与增长、股市与资产配置」，倾向中性跟踪观察。原文摘要：Goldman Sachs",
+    "key_points": [
+      "机构与主题：高盛 Goldman Sachs · 宏观与增长、股市与资产配置",
+      "核心立场：中性跟踪观察",
+      "原文核心线索：Goldman Sachs"
     ],
     "metrics_cited": [],
     "stance": "neutral",
@@ -1702,6 +1950,30 @@
       "机构与主题：全球智能矿山前沿 · 智能矿山",
       "核心立场：中性跟踪观察",
       "原文核心线索：Tajikistan, US Discuss Mining, AI and Security Cooperation Caspian Post"
+    ],
+    "metrics_cited": [],
+    "stance": "neutral",
+    "is_ai_summarized": false
+  },
+  {
+    "id": "0543137b6903ec6a",
+    "camp": "mining_global",
+    "source_id": "global_smart_mining",
+    "source_name": "全球智能矿山前沿",
+    "short_name": "全球矿业",
+    "title": "Chinese firms unveil smart mining, tailings and electrification tech - Mining Magazine",
+    "title_zh": "[全球矿业] Chinese firms unveil smart mining, tailings and electrification tech - Mining Magazine",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPX3IwTXNZc1pWOGFmLV8zbkhLcmpsaVNfY25qRVRGQzJaVEpJNWVJa3hUTlVDVzk0dGdyZ0hVYnBlRzdnMk12TmVvRlZsZHpZSEt4OE9ISFcxcUppdk9LRUNhVXNaM01ra3l2QlhmRllDMnNrOGRKM20tTXY4dlBiZjQtT2lpUVJad2xMWmVQX2hGaWRkb1pFRVc2LTNQeVB6SEt0U1duUjZVQTNfaGk0ZzFnYTdDZ010eFpiU3lWOA",
+    "published_at": "2026-11-18T11:39:20Z",
+    "raw_snippet": "Chinese firms unveil smart mining, tailings and electrification tech Mining Magazine",
+    "topics": [
+      "智能矿山"
+    ],
+    "summary_zh": "全球智能矿山前沿聚焦「智能矿山」，倾向中性跟踪观察。原文摘要：Chinese firms unveil smart mining, tailings and electrification tech Mining Magazine",
+    "key_points": [
+      "机构与主题：全球智能矿山前沿 · 智能矿山",
+      "核心立场：中性跟踪观察",
+      "原文核心线索：Chinese firms unveil smart mining, tailings and electrification tech Mining Magazine"
     ],
     "metrics_cited": [],
     "stance": "neutral",
@@ -1877,30 +2149,6 @@
     "is_ai_summarized": false
   },
   {
-    "id": "320fef5cdda48192",
-    "camp": "mining_global",
-    "source_id": "global_mining_reports",
-    "source_name": "国际矿业咨询研报 (McKinsey/Deloitte/PwC/IEA)",
-    "short_name": "国际矿业研报",
-    "title": "Reimagined mining operations bring opportunity to the surface",
-    "title_zh": "[国际矿业研报] Reimagined mining operations bring opportunity to the surface",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQOVVxTGJXQjYtdmUxTHpqdkRISHpHc3FBeW01bWREaUh5YnQtZnY3NVBhMWJTOHU0blVfWk5TZHNldExlVDFoOG9jTHQyRG1mRnhUY1hvN2JfN0dyWUxzV2NVVWpsX202UUozRTI2X2stR1hZVlExOWxfSTZXVjFBUzIwR3diOTc2ZGQyNHBrNndPd0c0S2pBU0dwaFpBSGdpLV8zSlJwQzVPb1hlYmVadzB2cmlyb2s1NGF6djFDbw",
-    "published_at": "2026-11-17T08:00:00Z",
-    "raw_snippet": "Deloitte",
-    "topics": [
-      "智能矿山"
-    ],
-    "summary_zh": "国际矿业咨询研报 (McKinsey/Deloitte/PwC/IEA)聚焦「智能矿山」，倾向偏积极/关注机会。原文摘要：Deloitte",
-    "key_points": [
-      "机构与主题：国际矿业咨询研报 (McKinsey/Deloitte/PwC/IEA) · 智能矿山",
-      "核心立场：偏积极/关注机会",
-      "原文核心线索：Deloitte"
-    ],
-    "metrics_cited": [],
-    "stance": "bullish",
-    "is_ai_summarized": false
-  },
-  {
     "id": "a6c820a31b0a4a0f",
     "camp": "mining_china",
     "source_id": "cn_smart_mining_policy",
@@ -1922,6 +2170,30 @@
     ],
     "metrics_cited": [],
     "stance": "neutral",
+    "is_ai_summarized": false
+  },
+  {
+    "id": "4771cee7de61ee79",
+    "camp": "wall_street",
+    "source_id": "goldman_sachs",
+    "source_name": "高盛 Goldman Sachs",
+    "short_name": "高盛",
+    "title": "Global Macro Outlook: Steady Baseline, Downside Risks",
+    "title_zh": "[高盛] Global Macro Outlook: Steady Baseline, Downside Risks",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaUllN1FSYlhIRnY2ZmhhNzBBdEF5TWUyaXRWZ0stcTdwSFk3RWktSjhxZ0FVY1lhMDhYZFpHNXM2MVkzYWN5MXZNWk90TWdUUmRnZFVrdm9FekR0SkpPOWYxTFlmR1pxcjBwUEI2MFBkWGpGZHp1UkF6MVVoWnoyblhzRWY1NFdHX3hrS09iMm0xN2RpemdfaG9zOUlkS0pnUXpNZE9LeTZCeGtCdktmcQ",
+    "published_at": "2026-11-16T08:00:00Z",
+    "raw_snippet": "Goldman Sachs",
+    "topics": [
+      "宏观与增长"
+    ],
+    "summary_zh": "高盛 Goldman Sachs聚焦「宏观与增长」，倾向偏谨慎/提示风险。原文摘要：Goldman Sachs",
+    "key_points": [
+      "机构与主题：高盛 Goldman Sachs · 宏观与增长",
+      "核心立场：偏谨慎/提示风险",
+      "原文核心线索：Goldman Sachs"
+    ],
+    "metrics_cited": [],
+    "stance": "cautious",
     "is_ai_summarized": false
   },
   {
@@ -1972,108 +2244,6 @@
     ],
     "metrics_cited": [],
     "stance": "bullish",
-    "is_ai_summarized": false
-  },
-  {
-    "id": "60e1ef9d88c16146",
-    "camp": "china_official",
-    "source_id": "china_stats_pboc",
-    "source_name": "国家统计局 / 央行",
-    "short_name": "统计局/央行",
-    "title": "10月份国民经济运行总体平稳、向新向优",
-    "title_zh": "10月份国民经济运行总体平稳、向新向优",
-    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9xMHZRbEdwdUE2cVRIT3FfU0pBcVV4OFo3QkNKRXMyaVluTEc0d1MxUi00eXlXaVR3bGU0OW9xSzJHcDNPeTZiQnRPOVRrckRuZWlLRG1hdFJSNUgzTUFMNmVqak45eUVYRnhVOEFvYw",
-    "published_at": "2026-11-16T08:00:00Z",
-    "raw_snippet": "国家统计局",
-    "topics": [
-      "宏观与增长"
-    ],
-    "summary_zh": "国家统计局",
-    "key_points": [
-      "来源口径：国家统计局 / 央行 · 宏观与增长",
-      "信号属性：政策与官方数据口径",
-      "核心要点：国家统计局"
-    ],
-    "metrics_cited": [],
-    "stance": "policy",
-    "is_ai_summarized": false
-  },
-  {
-    "id": "20e39576f9c696be",
-    "camp": "china_official",
-    "source_id": "china_stats_pboc",
-    "source_name": "国家统计局 / 央行",
-    "short_name": "统计局/央行",
-    "title": "2026年1—10月份全国固定资产投资基本情况",
-    "title_zh": "2026年1—10月份全国固定资产投资基本情况",
-    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9QVkVXekQ1SmUwLThvRFlnRmpOdnY0WXFVTmY3SGZzZTVuc0hEUTNDUEx0OHh3TTVwV2NIRGQyMVZEcEVrLWEwMU4yZE5QX0lTc2huTlNyWlhnRlMxel9JUGplZmwwZEd5OVJoTFZEVQ",
-    "published_at": "2026-11-16T08:00:00Z",
-    "raw_snippet": "国家统计局",
-    "topics": [
-      "宏观与增长"
-    ],
-    "summary_zh": "国家统计局",
-    "key_points": [
-      "来源口径：国家统计局 / 央行 · 宏观与增长",
-      "信号属性：政策与官方数据口径",
-      "核心要点：国家统计局"
-    ],
-    "metrics_cited": [],
-    "stance": "policy",
-    "is_ai_summarized": false
-  },
-  {
-    "id": "65abc6cee197c5ec",
-    "camp": "china_official",
-    "source_id": "china_stats_pboc",
-    "source_name": "国家统计局 / 央行",
-    "short_name": "统计局/央行",
-    "title": "2026年10月份规模以上工业增加值增长4.8%",
-    "title_zh": "2026年10月份规模以上工业增加值增长4.8%",
-    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE41VEpNWThyaVRldFZlNUdpOXlUVGFPYjRXWjRfWDIzZHVJR0h6TmU5NU83T2cwZVB5UTFkYnhlM1JVdVpJWkwyOEk4QkhVNWttTGpqVDQwUWlJcE9odVR6UG5jSDc3dFNCUjNzZ2E0UWNNLVk",
-    "published_at": "2026-11-16T08:00:00Z",
-    "raw_snippet": "国家统计局",
-    "topics": [
-      "宏观与增长"
-    ],
-    "summary_zh": "国家统计局 披露关键数据：4.8%。",
-    "key_points": [
-      "来源口径：国家统计局 / 央行 · 宏观与增长",
-      "信号属性：政策与官方数据口径",
-      "核心要点：国家统计局",
-      "文中明确数字：4.8%"
-    ],
-    "metrics_cited": [
-      "4.8%"
-    ],
-    "stance": "policy",
-    "is_ai_summarized": false
-  },
-  {
-    "id": "e59d0ad9f4eba67a",
-    "camp": "china_official",
-    "source_id": "china_stats_pboc",
-    "source_name": "国家统计局 / 央行",
-    "short_name": "统计局/央行",
-    "title": "2026年1—10月份社会消费品零售总额增长1.0%",
-    "title_zh": "2026年1—10月份社会消费品零售总额增长1.0%",
-    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBkQXV0YUxiVHlvczU4VURSVnNWcERfdzhPUFdqT0NFdG9sRERhYjRySUJqOE9UNWFmRkZ4S0ItWnhnNmtXLVJWN0hyc2lIc0xJVWMtMEVBaU9JbEpnTmp5Zy14a0V0ZE5TaE5wSXRleElsNGkz",
-    "published_at": "2026-11-16T08:00:00Z",
-    "raw_snippet": "国家统计局",
-    "topics": [
-      "宏观与增长"
-    ],
-    "summary_zh": "国家统计局 披露关键数据：1.0%。",
-    "key_points": [
-      "来源口径：国家统计局 / 央行 · 宏观与增长",
-      "信号属性：政策与官方数据口径",
-      "核心要点：国家统计局",
-      "文中明确数字：1.0%"
-    ],
-    "metrics_cited": [
-      "1.0%"
-    ],
-    "stance": "policy",
     "is_ai_summarized": false
   },
   {
@@ -2299,85 +2469,6 @@
     "is_ai_summarized": false
   },
   {
-    "id": "d86fe2b00a83ec21",
-    "camp": "china_official",
-    "source_id": "china_stats_pboc",
-    "source_name": "国家统计局 / 央行",
-    "short_name": "统计局/央行",
-    "title": "2026年10月份居民消费价格同比上涨0.7%",
-    "title_zh": "2026年10月份居民消费价格同比上涨0.7%",
-    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5jeGxtMzlRTkVwLTN6N2tzX0hqX0E5ZDJDcFhqRTFGMmNKVTJxc3N6MWlURlc1eTRJSlg4Rjh4Z2wxNTJuaG8tOXdKX2R6VW5EQWtSWF9tai02bG94LUpHUV9YWnJ1dUFjSFF1ZTFxWQ",
-    "published_at": "2026-11-09T08:00:00Z",
-    "raw_snippet": "国家统计局",
-    "topics": [
-      "宏观与增长"
-    ],
-    "summary_zh": "国家统计局 披露关键数据：0.7%。",
-    "key_points": [
-      "来源口径：国家统计局 / 央行 · 宏观与增长",
-      "信号属性：政策与官方数据口径",
-      "核心要点：国家统计局",
-      "文中明确数字：0.7%"
-    ],
-    "metrics_cited": [
-      "0.7%"
-    ],
-    "stance": "policy",
-    "is_ai_summarized": false
-  },
-  {
-    "id": "60cec2ec36f39c23",
-    "camp": "china_official",
-    "source_id": "china_stats_pboc",
-    "source_name": "国家统计局 / 央行",
-    "short_name": "统计局/央行",
-    "title": "国家统计局城市司首席统计师董莉娟解读2026年10月份CPI和PPI数据",
-    "title_zh": "国家统计局城市司首席统计师董莉娟解读2026年10月份CPI和PPI数据",
-    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE45MnlDZTJBblJqUHF2VEt3YjI2WFEwaGM4THBaZGhtR1hTcE9xYXp6SVZEQ1BjeElZVllEenNiYnpZTWF1a1FCZFAyQVB2R2tHbDQ1UlZjTUVzUG01TTVLV3JQVHBhblFkS0M0ckJpUQ",
-    "published_at": "2026-11-09T08:00:00Z",
-    "raw_snippet": "国家统计局",
-    "topics": [
-      "宏观与增长"
-    ],
-    "summary_zh": "国家统计局",
-    "key_points": [
-      "来源口径：国家统计局 / 央行 · 宏观与增长",
-      "信号属性：政策与官方数据口径",
-      "核心要点：国家统计局"
-    ],
-    "metrics_cited": [],
-    "stance": "policy",
-    "is_ai_summarized": false
-  },
-  {
-    "id": "3fabd45d656c3a36",
-    "camp": "china_official",
-    "source_id": "china_stats_pboc",
-    "source_name": "国家统计局 / 央行",
-    "short_name": "统计局/央行",
-    "title": "2026年10月份工业生产者出厂价格同比上涨5.7% 环比上涨0.7%",
-    "title_zh": "2026年10月份工业生产者出厂价格同比上涨5.7% 环比上涨0.7%",
-    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ES0hvLWt1RGlJMy1sTlBiaTlXOVhRU0oxSXhqY3VtcXoxdnFCa0xfQ2xnR2pyUDJxREtDSE9rQ3Jsa1VmYUVNZjNLck96NENZM0dMV0ROWV91cGF6TFd5UV9SSmhRZGlfYklfZWFSZw",
-    "published_at": "2026-11-09T08:00:00Z",
-    "raw_snippet": "国家统计局",
-    "topics": [
-      "宏观与增长"
-    ],
-    "summary_zh": "国家统计局 披露关键数据：5.7%, 0.7%。",
-    "key_points": [
-      "来源口径：国家统计局 / 央行 · 宏观与增长",
-      "信号属性：政策与官方数据口径",
-      "核心要点：国家统计局",
-      "文中明确数字：5.7%, 0.7%"
-    ],
-    "metrics_cited": [
-      "5.7%",
-      "0.7%"
-    ],
-    "stance": "policy",
-    "is_ai_summarized": false
-  },
-  {
     "id": "70cfb7944239996b",
     "camp": "wall_street",
     "source_id": "goldman_sachs",
@@ -2399,31 +2490,6 @@
     ],
     "metrics_cited": [],
     "stance": "neutral",
-    "is_ai_summarized": false
-  },
-  {
-    "id": "cf1bef09ec714cbc",
-    "camp": "wall_street",
-    "source_id": "goldman_sachs",
-    "source_name": "高盛 Goldman Sachs",
-    "short_name": "高盛",
-    "title": "The US Midterms: Reshaping the Stock Market",
-    "title_zh": "[高盛] The US Midterms: Reshaping the Stock Market",
-    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOX1Y3QmNOQnRfM09pdmIzZVJBb281bnMteFp6My1YRHFhcjVPbWdoSGljTkNyRDU2NXBybzBndUlrVFJKSkJHRkhfdzRDNjJzb1NlWUJxS1pDT1JvdUk1akZhS1ZUVksxQ2NtUE94bi02WnA0UVpfNDJOOHpEdWlScnZiUUpFVXRaNnE5V2FjelhPbGhkS2Vz",
-    "published_at": "2026-11-06T08:00:00Z",
-    "raw_snippet": "Goldman Sachs",
-    "topics": [
-      "股市与资产配置",
-      "地缘与贸易"
-    ],
-    "summary_zh": "高盛 Goldman Sachs聚焦「股市与资产配置、地缘与贸易」，倾向政策与官方数据口径。原文摘要：Goldman Sachs",
-    "key_points": [
-      "机构与主题：高盛 Goldman Sachs · 股市与资产配置、地缘与贸易",
-      "核心立场：政策与官方数据口径",
-      "原文核心线索：Goldman Sachs"
-    ],
-    "metrics_cited": [],
-    "stance": "policy",
     "is_ai_summarized": false
   },
   {
@@ -2619,30 +2685,6 @@
     "is_ai_summarized": false
   },
   {
-    "id": "819b27181848a65c",
-    "camp": "mining_global",
-    "source_id": "global_smart_mining",
-    "source_name": "全球智能矿山前沿",
-    "short_name": "全球矿业",
-    "title": "North Korean coal officials tour Chinese mining firm amid modernization drive - NK News",
-    "title_zh": "[全球矿业] North Korean coal officials tour Chinese mining firm amid modernization drive - NK News",
-    "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE04UVlsWXhwQ3U3YjZxNGdWSmNqekxFS1JmUTlVSG93UlR1SEZWUldOaVFFYUl5YWZlMXM0ZjZGVkZ5MjdaVzgw",
-    "published_at": "2026-11-02T08:00:00Z",
-    "raw_snippet": "North Korean coal officials tour Chinese mining firm amid modernization drive NK News",
-    "topics": [
-      "智能矿山"
-    ],
-    "summary_zh": "全球智能矿山前沿聚焦「智能矿山」，倾向中性跟踪观察。原文摘要：North Korean coal officials tour Chinese mining firm amid modernization drive NK News",
-    "key_points": [
-      "机构与主题：全球智能矿山前沿 · 智能矿山",
-      "核心立场：中性跟踪观察",
-      "原文核心线索：North Korean coal officials tour Chinese mining firm amid modernization drive NK News"
-    ],
-    "metrics_cited": [],
-    "stance": "neutral",
-    "is_ai_summarized": false
-  },
-  {
     "id": "a234d0d4ac79a161",
     "camp": "mining_china",
     "source_id": "cn_smart_mining_industry",
@@ -2661,78 +2703,6 @@
       "来源口径：中国智能矿山与无人矿卡 · 智能矿山",
       "信号属性：中性跟踪观察",
       "核心要点：内蒙古：智慧矿山开足马力 保障冬季能源供应 中新经纬"
-    ],
-    "metrics_cited": [],
-    "stance": "neutral",
-    "is_ai_summarized": false
-  },
-  {
-    "id": "3141cd833d14f121",
-    "camp": "china_official",
-    "source_id": "china_stats_pboc",
-    "source_name": "国家统计局 / 央行",
-    "short_name": "统计局/央行",
-    "title": "国家统计局服务业调查中心首席统计师霍丽慧解读2026年10月中国采购经理指数",
-    "title_zh": "国家统计局服务业调查中心首席统计师霍丽慧解读2026年10月中国采购经理指数",
-    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9iZnFFdFZDRXQxY1V5QXM1SGZzamhBVUtMclpVNWJmLU1FbEZpVFctS1hFanNqNzJsb05tbzNoM3JlSkxtNXYyQjFEbGw2dzJ1NjRSU1dWZXd0UUh0RDh1aW1rdXptYk9UbjNKelJuVl9EWXM",
-    "published_at": "2026-10-31T07:00:00Z",
-    "raw_snippet": "国家统计局",
-    "topics": [
-      "宏观与增长"
-    ],
-    "summary_zh": "国家统计局",
-    "key_points": [
-      "来源口径：国家统计局 / 央行 · 宏观与增长",
-      "信号属性：政策与官方数据口径",
-      "核心要点：国家统计局"
-    ],
-    "metrics_cited": [],
-    "stance": "policy",
-    "is_ai_summarized": false
-  },
-  {
-    "id": "91e0c19b744e5c93",
-    "camp": "china_official",
-    "source_id": "china_stats_pboc",
-    "source_name": "国家统计局 / 央行",
-    "short_name": "统计局/央行",
-    "title": "2026年10月中国采购经理指数运行情况",
-    "title_zh": "2026年10月中国采购经理指数运行情况",
-    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE56dVdDZ2ZuOTFqTkhaMkNiY1hPb3MtbklYYzh6a190a2lCcDMxN0haemNqTC1sTnN4TzFGWEhpdW1GeWpadjU2ZnJTbUtIMklIQldMLWs4dThvRkZycHROVTNUZlRMOHFXdVBIZm5TWQ",
-    "published_at": "2026-10-31T07:00:00Z",
-    "raw_snippet": "国家统计局",
-    "topics": [
-      "宏观与增长"
-    ],
-    "summary_zh": "国家统计局",
-    "key_points": [
-      "来源口径：国家统计局 / 央行 · 宏观与增长",
-      "信号属性：政策与官方数据口径",
-      "核心要点：国家统计局"
-    ],
-    "metrics_cited": [],
-    "stance": "policy",
-    "is_ai_summarized": false
-  },
-  {
-    "id": "5eddb4645c567992",
-    "camp": "mining_global",
-    "source_id": "global_mining_reports",
-    "source_name": "国际矿业咨询研报 (McKinsey/Deloitte/PwC/IEA)",
-    "short_name": "国际矿业研报",
-    "title": "Turning America’s dredged sediment from a disposal problem into a domestic asset",
-    "title_zh": "[国际矿业研报] Turning America’s dredged sediment from a disposal problem into a domestic asset",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSUFrOGk5OTFnV0pmdjN1dTd0TVE3RkRCekp5bHk3Tm42Wk5tc1FDRGROOWRDT2xra1pwemkwMEVQZ0Z3bGpma2lNNnFEYWc2a2d2YW43dVJKN1hQTmJFdTBvLXZtZXFkWVZJcEFva0tzVUtDcVhXeW9YbUhmcTNmWVJEZ2ljNS1jTFZySDFDbkhDbzIxOXg0cThtUWU3NVFxMWk4dFBPc1cxRTN1dzBNTnAtdw",
-    "published_at": "2026-10-30T07:00:00Z",
-    "raw_snippet": "Deloitte",
-    "topics": [
-      "智能矿山"
-    ],
-    "summary_zh": "国际矿业咨询研报 (McKinsey/Deloitte/PwC/IEA)聚焦「智能矿山」，倾向中性跟踪观察。原文摘要：Deloitte",
-    "key_points": [
-      "机构与主题：国际矿业咨询研报 (McKinsey/Deloitte/PwC/IEA) · 智能矿山",
-      "核心立场：中性跟踪观察",
-      "原文核心线索：Deloitte"
     ],
     "metrics_cited": [],
     "stance": "neutral",
@@ -3001,6 +2971,30 @@
     ],
     "metrics_cited": [],
     "stance": "neutral",
+    "is_ai_summarized": false
+  },
+  {
+    "id": "b32b73a42d37cae9",
+    "camp": "mining_global",
+    "source_id": "global_mining_reports",
+    "source_name": "国际矿业咨询研报 (McKinsey/Deloitte/PwC/IEA)",
+    "short_name": "国际矿业研报",
+    "title": "Private capital–fueled economic growth might be knocking on India’s doors soon",
+    "title_zh": "[国际矿业研报] Private capital–fueled economic growth might be knocking on India’s doors soon",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbVNEUF9teW9VSlNOTVBOOXNjbVkybkFnOTVDNkljbWpGTld4Z1BhS243VUhJcHJqMjh3UWJDRkQwYlhTam9fMzQwTTRuejFnMlJrUjNteUVmZE5LeUc4ODVPRHhFYVlQNGU4S3RwX1dKc01XTTB4VTR0STVNbVVMN0F5WndKRnNiSlpUcUlCV2pIY2ZiVUdBb09XMA",
+    "published_at": "2026-10-19T07:00:00Z",
+    "raw_snippet": "Deloitte",
+    "topics": [
+      "智能矿山"
+    ],
+    "summary_zh": "国际矿业咨询研报 (McKinsey/Deloitte/PwC/IEA)聚焦「智能矿山」，倾向偏积极/关注机会。原文摘要：Deloitte",
+    "key_points": [
+      "机构与主题：国际矿业咨询研报 (McKinsey/Deloitte/PwC/IEA) · 智能矿山",
+      "核心立场：偏积极/关注机会",
+      "原文核心线索：Deloitte"
+    ],
+    "metrics_cited": [],
+    "stance": "bullish",
     "is_ai_summarized": false
   },
   {
@@ -3392,30 +3386,6 @@
     "is_ai_summarized": false
   },
   {
-    "id": "71b30007eeffd5bb",
-    "camp": "mining_china",
-    "source_id": "cn_smart_mining_policy",
-    "source_name": "中国矿山安监与政策",
-    "short_name": "矿山政策",
-    "title": "智慧矿山“安”行：一座铁矿的无人革新",
-    "title_zh": "智慧矿山“安”行：一座铁矿的无人革新",
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPYU1rYVd4TjhjQXJhYzNOYVc0UzVzX1RySWNWUm1YbkNmSUZfeU1tdFdhLUZHT25MeXJyOHIxWklib3V2V3pEM3BVVEhKZkhEZXlxcFZWVGFOcmRMN19waldVTGRUOE1DYndJeVNzMV9yX0luRHBnXzF1Vmg5akQyLWhaRXF0SHp4MFc5ZDh4dVhicXdfUmMwNE9R",
-    "published_at": "2026-06-10T07:00:00Z",
-    "raw_snippet": "新华网客户端",
-    "topics": [
-      "智能矿山"
-    ],
-    "summary_zh": "新华网客户端",
-    "key_points": [
-      "来源口径：中国矿山安监与政策 · 智能矿山",
-      "信号属性：中性跟踪观察",
-      "核心要点：新华网客户端"
-    ],
-    "metrics_cited": [],
-    "stance": "neutral",
-    "is_ai_summarized": false
-  },
-  {
     "id": "c9aa135b82268e5c",
     "camp": "mining_global",
     "source_id": "global_mining_reports",
@@ -3434,6 +3404,30 @@
       "机构与主题：国际矿业咨询研报 (McKinsey/Deloitte/PwC/IEA) · 智能矿山",
       "核心立场：中性跟踪观察",
       "原文核心线索：Deloitte"
+    ],
+    "metrics_cited": [],
+    "stance": "neutral",
+    "is_ai_summarized": false
+  },
+  {
+    "id": "21bc91165016a880",
+    "camp": "wall_street",
+    "source_id": "blackrock_bii",
+    "source_name": "贝莱德智库 BlackRock BII",
+    "short_name": "贝莱德",
+    "title": "Defining total portfolio approach",
+    "title_zh": "[贝莱德] Defining total portfolio approach",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObGxRaTU0bUFIR01HS0h6MmF2Nnc5LUcyVDNLMG44aXVsRFZzUzZ2UE0ya2k2cVlCZTV1eVZubU9hdlBtMllWOEhfNGs3c2p2a3d3UjBYdDJjYjBxTjBDanExd1pGakFsaFMxRWtFRm5ybkRaX1NNNGFLTFczbS1XYUdhUko2MVlhd2hKbVlFNkxvbFh0UVo2Uk05dDY0bGVKbVgxWkJLTGhtb2tLY0htbGR3",
+    "published_at": "2026-06-01T17:44:58Z",
+    "raw_snippet": "BlackRock",
+    "topics": [
+      "股市与资产配置"
+    ],
+    "summary_zh": "贝莱德智库 BlackRock BII聚焦「股市与资产配置」，倾向中性跟踪观察。原文摘要：BlackRock",
+    "key_points": [
+      "机构与主题：贝莱德智库 BlackRock BII · 股市与资产配置",
+      "核心立场：中性跟踪观察",
+      "原文核心线索：BlackRock"
     ],
     "metrics_cited": [],
     "stance": "neutral",
@@ -3562,30 +3556,6 @@
     "is_ai_summarized": false
   },
   {
-    "id": "1ecda423c55d7068",
-    "camp": "wall_street",
-    "source_id": "bridgewater",
-    "source_name": "桥水 Bridgewater",
-    "short_name": "桥水",
-    "title": "Artificial Intelligence - Bridgewater Associates",
-    "title_zh": "[桥水] Artificial Intelligence - Bridgewater Associates",
-    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9Jak9zcldJYmhYZFRqUGQ2UXFaU0JaR3VNR1UxYmNaU0QyQ0otTUVaa1Q4d0FWOGNjUEtXZGx6SDZQNm5CRlQ3ZjBjUjNqTWVselBNZ25uaEtjbGZVUkpSU2E2cXg3Vl84TlZNMlh5ZnRra1JiMVZkUDFXOUhnZw",
-    "published_at": "2025-06-21T01:09:24Z",
-    "raw_snippet": "Artificial Intelligence Bridgewater Associates",
-    "topics": [
-      "AI与科技"
-    ],
-    "summary_zh": "桥水 Bridgewater聚焦「AI与科技」，倾向中性跟踪观察。原文摘要：Artificial Intelligence Bridgewater Associates",
-    "key_points": [
-      "机构与主题：桥水 Bridgewater · AI与科技",
-      "核心立场：中性跟踪观察",
-      "原文核心线索：Artificial Intelligence Bridgewater Associates"
-    ],
-    "metrics_cited": [],
-    "stance": "neutral",
-    "is_ai_summarized": false
-  },
-  {
     "id": "a777ef7881f06221",
     "camp": "wall_street",
     "source_id": "bridgewater",
@@ -3634,6 +3604,30 @@
     "is_ai_summarized": false
   },
   {
+    "id": "dff7c74ad8725895",
+    "camp": "wall_street",
+    "source_id": "bridgewater",
+    "source_name": "桥水 Bridgewater",
+    "short_name": "桥水",
+    "title": "Collaborations & External Partnerships - Bridgewater Associates",
+    "title_zh": "[桥水] Collaborations & External Partnerships - Bridgewater Associates",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNDBNZFJ6a2pmeGgxNUNrWjBFbHBCbUFpVC1rYUg3bGJjS2Jsc1M5cGFkMnhrdGdUT21sckw3NWQ2VFN6RDgxRUlzdExpMXpfU0luUnYxLVpQZ3R3UDRXeXZlZEJEVlVHNTdkRnRXenlIS0NaanRQOTJDdXNQZXZSYVFaNmU3TzVvZTQ5Zm1kTQ",
+    "published_at": "2025-03-11T21:31:15Z",
+    "raw_snippet": "Collaborations & External Partnerships Bridgewater Associates",
+    "topics": [
+      "宏观与增长"
+    ],
+    "summary_zh": "桥水 Bridgewater聚焦「宏观与增长」，倾向中性跟踪观察。原文摘要：Collaborations & External Partnerships Bridgewater Associates",
+    "key_points": [
+      "机构与主题：桥水 Bridgewater · 宏观与增长",
+      "核心立场：中性跟踪观察",
+      "原文核心线索：Collaborations & External Partnerships Bridgewater Associates"
+    ],
+    "metrics_cited": [],
+    "stance": "neutral",
+    "is_ai_summarized": false
+  },
+  {
     "id": "85fea654e4b50fe5",
     "camp": "wall_street",
     "source_id": "jp_morgan",
@@ -3676,6 +3670,30 @@
       "来源口径：中国矿山安监与政策 · 智能矿山",
       "信号属性：中性跟踪观察",
       "核心要点：国家矿山安全监察局青海局下沉矿区 推进矿山智能化建设 国家矿山安全监察局"
+    ],
+    "metrics_cited": [],
+    "stance": "neutral",
+    "is_ai_summarized": false
+  },
+  {
+    "id": "4616efea2c2a3cc9",
+    "camp": "wall_street",
+    "source_id": "bridgewater",
+    "source_name": "桥水 Bridgewater",
+    "short_name": "桥水",
+    "title": "Is an AI Bubble Ahead of Us or Behind Us? - Bridgewater Associates",
+    "title_zh": "[桥水] Is an AI Bubble Ahead of Us or Behind Us? - Bridgewater Associates",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQk9zQk1PUWpsWUEwY1RKTmFLUGw5Y1pIejhVZnIxYU9kMjltdTJMT1NQeE9VQU1DeGJPY29sbnZ1dlNSWUJYSEl4QWRUWTZnLXhXaFZkY3BzRjAwUk5zWVVFby16dUF1bWJzQ1NvM19ESzludUxJNVlISGhBckRYd2lzcVNibWxNU1pmM1hMWGdOdzlB",
+    "published_at": "2024-09-10T07:00:00Z",
+    "raw_snippet": "Is an AI Bubble Ahead of Us or Behind Us? Bridgewater Associates",
+    "topics": [
+      "AI与科技"
+    ],
+    "summary_zh": "桥水 Bridgewater聚焦「AI与科技」，倾向中性跟踪观察。原文摘要：Is an AI Bubble Ahead of Us or Behind Us? Bridgewater Associates",
+    "key_points": [
+      "机构与主题：桥水 Bridgewater · AI与科技",
+      "核心立场：中性跟踪观察",
+      "原文核心线索：Is an AI Bubble Ahead of Us or Behind Us? Bridgewater Associates"
     ],
     "metrics_cited": [],
     "stance": "neutral",
@@ -3732,30 +3750,6 @@
     "is_ai_summarized": false
   },
   {
-    "id": "4f09a2708e1eeded",
-    "camp": "china_official",
-    "source_id": "china_stats_pboc",
-    "source_name": "国家统计局 / 央行",
-    "short_name": "统计局/央行",
-    "title": "数据发布",
-    "title_zh": "数据发布",
-    "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9MaWtTVDQwNUtMQWliaDZienA1WGYtemdZa0NuYXJzYWFMUUNuRzZNbFpwMGtZR2dvTHJsV2pxcGtwR2JJVVdOLQ",
-    "published_at": "2023-11-27T18:15:27Z",
-    "raw_snippet": "国家统计局",
-    "topics": [
-      "宏观与增长"
-    ],
-    "summary_zh": "国家统计局",
-    "key_points": [
-      "来源口径：国家统计局 / 央行 · 宏观与增长",
-      "信号属性：政策与官方数据口径",
-      "核心要点：国家统计局"
-    ],
-    "metrics_cited": [],
-    "stance": "policy",
-    "is_ai_summarized": false
-  },
-  {
     "id": "008524a7cca315ff",
     "camp": "wall_street",
     "source_id": "blackrock_bii",
@@ -3804,6 +3798,30 @@
     "is_ai_summarized": false
   },
   {
+    "id": "d75a66c1ae7af078",
+    "camp": "wall_street",
+    "source_id": "jp_morgan",
+    "source_name": "摩根大通 J.P. Morgan",
+    "short_name": "摩根大通",
+    "title": "Artificial Intelligence",
+    "title_zh": "[摩根大通] Artificial Intelligence",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBlTzNmVmNWRFJJRFA3T19aTkxER09Ob0RTUkxkbUNhcWRFSEJpOHplYkJlOV9WY3B6cER5TVpMQUNIUkRhcVNteDh0VENKam9DdDBKLXp1SGdhR1pVT1llRDM3NWRSVzZrU2NVa05MdGtxT1JIXzJoTC1OVWxwUQ",
+    "published_at": "2023-09-13T22:59:55Z",
+    "raw_snippet": "J.P. Morgan",
+    "topics": [
+      "AI与科技"
+    ],
+    "summary_zh": "摩根大通 J.P. Morgan聚焦「AI与科技」，倾向中性跟踪观察。原文摘要：J.P. Morgan",
+    "key_points": [
+      "机构与主题：摩根大通 J.P. Morgan · AI与科技",
+      "核心立场：中性跟踪观察",
+      "原文核心线索：J.P. Morgan"
+    ],
+    "metrics_cited": [],
+    "stance": "neutral",
+    "is_ai_summarized": false
+  },
+  {
     "id": "3c3a27d853998f2c",
     "camp": "wall_street",
     "source_id": "jp_morgan",
@@ -3828,27 +3846,27 @@
     "is_ai_summarized": false
   },
   {
-    "id": "25e849a13f706548",
+    "id": "1e15d62b61261306",
     "camp": "mining_china",
     "source_id": "cn_smart_mining_policy",
     "source_name": "中国矿山安监与政策",
     "short_name": "矿山政策",
-    "title": "《矿山智能化标准体系框架》发布 - 国家矿山安全监察局",
-    "title_zh": "《矿山智能化标准体系框架》发布 - 国家矿山安全监察局",
-    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTTdmYXZ4X1dCY0dFeEo2LWppTGQ0V0pMRU5qcHZlelNLYTVfSUVGd2RXQjhMNjBGQlJWaXp4cW9fSS1vVDhwR2QxeFhfTm0xcU5Na0l4SlRsUDRFalp6R2I3NmdtM1dQaEdDVUUtVUZNaERXTkVPVlBYYm85WnJjYjhyZw",
-    "published_at": "2023-08-15T07:00:00Z",
-    "raw_snippet": "《矿山智能化标准体系框架》发布 国家矿山安全监察局",
+    "title": "中国煤科煤科院：“一键管控”打造矿井通风智能“守卫者”",
+    "title_zh": "中国煤科煤科院：“一键管控”打造矿井通风智能“守卫者”",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPRjFCZlAtWjg2Q0VlTDJvM0ctNVYzeHk4ZjVHdTZIQ3dSaWtRSnc4Z0hFd2FnX0VOZzZlMkZmd25nakxzcUZxWVFuZVpHcnc3TFZ2Szk3YWh0VzhXdUlBd2lqd0tOMGQ4UllobmxJVTVGSGRTNy1VYUJRaVE4MFdjdmdqaGlqME0",
+    "published_at": "2023-09-11T07:00:00Z",
+    "raw_snippet": "新华网",
     "topics": [
       "智能矿山"
     ],
-    "summary_zh": "《矿山智能化标准体系框架》发布 国家矿山安全监察局",
+    "summary_zh": "新华网",
     "key_points": [
       "来源口径：中国矿山安监与政策 · 智能矿山",
-      "信号属性：政策与官方数据口径",
-      "核心要点：《矿山智能化标准体系框架》发布 国家矿山安全监察局"
+      "信号属性：中性跟踪观察",
+      "核心要点：新华网"
     ],
     "metrics_cited": [],
-    "stance": "policy",
+    "stance": "neutral",
     "is_ai_summarized": false
   },
   {
@@ -3924,6 +3942,30 @@
     "is_ai_summarized": false
   },
   {
+    "id": "d8f211b0c0f8fe9f",
+    "camp": "mining_china",
+    "source_id": "cn_smart_mining_policy",
+    "source_name": "中国矿山安监与政策",
+    "short_name": "矿山政策",
+    "title": "《科幻地带》 20230430 5G赋能智慧矿山 - CCTV",
+    "title_zh": "《科幻地带》 20230430 5G赋能智慧矿山 - CCTV",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1JM1p0RXlIZDFTcDd4Rm9MLS1Dc3FsSUIyMnFlcFVCWU42S251LTJvZzZXRXdYbmNLaXNGb2tUaU1JUFFONEhQZlB0elhFRWhRRk44eXNfT0hTNng3M1lzVlBlakpvOXN4ZXNjVlNGbmdQcHU5TUE",
+    "published_at": "2023-04-30T07:00:00Z",
+    "raw_snippet": "《科幻地带》 20230430 5G赋能智慧矿山 CCTV",
+    "topics": [
+      "智能矿山"
+    ],
+    "summary_zh": "《科幻地带》 20230430 5G赋能智慧矿山 CCTV",
+    "key_points": [
+      "来源口径：中国矿山安监与政策 · 智能矿山",
+      "信号属性：中性跟踪观察",
+      "核心要点：《科幻地带》 20230430 5G赋能智慧矿山 CCTV"
+    ],
+    "metrics_cited": [],
+    "stance": "neutral",
+    "is_ai_summarized": false
+  },
+  {
     "id": "0b29b777d359316e",
     "camp": "wall_street",
     "source_id": "bridgewater",
@@ -3990,54 +4032,6 @@
       "来源口径：中国矿山安监与政策 · 智能矿山",
       "信号属性：中性跟踪观察",
       "核心要点：三部门联合公告有色金属行业智能矿山建设指南 国家矿山安全监察局"
-    ],
-    "metrics_cited": [],
-    "stance": "neutral",
-    "is_ai_summarized": false
-  },
-  {
-    "id": "574427466f7e1bfe",
-    "camp": "wall_street",
-    "source_id": "blackrock_bii",
-    "source_name": "贝莱德智库 BlackRock BII",
-    "short_name": "贝莱德",
-    "title": "February 2021",
-    "title_zh": "[贝莱德] February 2021",
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdGQ1MG9tVTZMWF80cFlIdTJTeVdBVzhKTVktaGUwMzJuaUU0UG5VRmcybVppTHNqRDZtOXNjcDJjZkhjME1SWExSUG9FTnBKbElmWVh3NlhQVFVWOFh0bzViV0NLZGUwVU9vT2tjMk93NXJRbFRwS1pMRkhMbHVOU2VMcWtneFVKZ1Q0TV9KWFp5SzQ2M3h1ckcyZlhsc2VXQlNEdGk2dFFnTkszUll1bDdPNWk3RlhvOTQwclVwS0E",
-    "published_at": "2021-02-01T08:00:00Z",
-    "raw_snippet": "BlackRock",
-    "topics": [
-      "宏观与增长"
-    ],
-    "summary_zh": "贝莱德智库 BlackRock BII聚焦「宏观与增长」，倾向中性跟踪观察。原文摘要：BlackRock",
-    "key_points": [
-      "机构与主题：贝莱德智库 BlackRock BII · 宏观与增长",
-      "核心立场：中性跟踪观察",
-      "原文核心线索：BlackRock"
-    ],
-    "metrics_cited": [],
-    "stance": "neutral",
-    "is_ai_summarized": false
-  },
-  {
-    "id": "5555b6ec9236c663",
-    "camp": "wall_street",
-    "source_id": "bridgewater",
-    "source_name": "桥水 Bridgewater",
-    "short_name": "桥水",
-    "title": "Sustainable Investing - Bridgewater Associates",
-    "title_zh": "[桥水] Sustainable Investing - Bridgewater Associates",
-    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA4R1ViZjcxUjJxaEdMdU16UDNvNGxJMEtNek5OU01QOGo0Smd5SFVtem1FeUF0MHBONXhwMmk0eTBxalZtTnRDWlQ2ZFNXQ1VycHBObUo4OUdveGFPNzQ0ZXR0bEQ4WGVLcFRfV2V3ZGhvbW1ETzdJQjRFVQ",
-    "published_at": "2020-08-29T23:38:29Z",
-    "raw_snippet": "Sustainable Investing Bridgewater Associates",
-    "topics": [
-      "宏观与增长"
-    ],
-    "summary_zh": "桥水 Bridgewater聚焦「宏观与增长」，倾向中性跟踪观察。原文摘要：Sustainable Investing Bridgewater Associates",
-    "key_points": [
-      "机构与主题：桥水 Bridgewater · 宏观与增长",
-      "核心立场：中性跟踪观察",
-      "原文核心线索：Sustainable Investing Bridgewater Associates"
     ],
     "metrics_cited": [],
     "stance": "neutral",

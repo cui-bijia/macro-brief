@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-11-29T15:24:52Z",
+  "generated_at": "2026-11-30T02:53:33Z",
   "analysis_mode": "rule-engine",
   "stats": {
     "total_items": 169,
-    "wall_street_count": 63,
-    "china_official_count": 52,
-    "smart_mining_count": 54,
+    "wall_street_count": 64,
+    "china_official_count": 50,
+    "smart_mining_count": 55,
     "personal_import_count": 0,
     "dual_brief_count": 7,
-    "special_count": 4
+    "special_count": 6
   },
   "topics": [
     "利率与央行",
@@ -122,12 +122,12 @@
       "id": "3cd8e70171d1007f",
       "topic": "宏观与增长",
       "headline": "宏观与增长：高盛、摩根大通 vs 央视经济 双视角聚焦",
-      "updated_at": "2026-11-29T15:24:52Z",
+      "updated_at": "2026-11-30T02:53:33Z",
       "wall_street_angle": "高盛、摩根大通近期在「宏观与增长」方向重点讨论：《European Stocks Are Forecast to Rise in 2027 Even as Earnings Growth Slows》；《The Outlook for Retail Stocks as Black Friday Approaches》。核心偏重全球资产定价、市场波动应对与跨区配置风险。",
-      "china_official_angle": "央视经济同期围绕「宏观与增长」重点释放：《大幅提升、高速增长！ “数”看中国经济肌体中稳稳生长的市场活力》；《三个维度透视前10个月规上工业利润走势》。核心偏重宏观基本面韧性、政策落地节奏与实体产业数据。",
+      "china_official_angle": "央视经济同期围绕「宏观与增长」重点释放：《中消协等三部门发布消费提示：警惕上门维修计价陷阱》；《国家统计局：11月份制造业采购经理指数有所回升》。核心偏重宏观基本面韧性、政策落地节奏与实体产业数据。",
       "divergence_note": "外资机构侧重市场预期交易与全球传导链条，国内权威口径侧重中长期政策落地与实体经济指标；建议结合下方两方一手原文交叉核对时间差与数据基数。",
       "watch_points": [
-        "核对双方最新引用的量化指标：10个月, 16.0%, 0.5个百分点",
+        "核对双方最新引用的量化指标：49.4%",
         "对比 高盛 原文假设与 央视经济 政策表述是否存在预期差",
         "如需深度研判，可将相关原文导出 Google Docs 后由本地 Antigravity 生成深度专刊"
       ],
@@ -137,44 +137,44 @@
         "70182180f4a1b14d"
       ],
       "china_official_item_ids": [
-        "05f9223c80ef3d54",
-        "a73ce288bd298d3a",
-        "99b14708632d84e5"
+        "63a3a1e2d89030d8",
+        "08b9061eddc89185",
+        "58783b52cc0cf927"
       ],
       "is_ai_generated": false
     },
     {
       "id": "21b400ab949c5a77",
       "topic": "智能矿山",
-      "headline": "智能矿山：全球矿业 vs 矿山政策、中国矿山 全球与中国双视角",
-      "updated_at": "2026-11-29T15:24:52Z",
-      "wall_street_angle": "全球矿业前沿与国际研报（全球矿业）近期聚焦：《EACON announces significant ORCASTRA upgrades plus new mining AI agent - International Mining》；《EACON Group (SEHK:7687) Signed An Autonomous Mining Agreement - Yahoo Finance》。核心偏重矿山 AI 安全与降本、自动化采运装备（AHS）、关键矿产与 IT/OT 融合。",
-      "china_official_angle": "中国矿山政策与产业一线（矿山政策、中国矿山）同期聚焦：《兰花集团伯方煤矿系统化推进智慧矿山建设》；《国家矿山安监局答海报新闻：培育和开放“智慧矿山建设”场景，推动人工智能等新技术落地 - 海报新闻》。核心偏重国家矿山安监局智能化标准落地、露天矿无人驾驶矿卡集群与井下减人增安。",
+      "headline": "智能矿山：全球矿业 vs 中国矿山、矿山政策 全球与中国双视角",
+      "updated_at": "2026-11-30T02:53:33Z",
+      "wall_street_angle": "全球矿业前沿与国际研报（全球矿业）近期聚焦：《EACON ORCASTRA upgrades and mining AI agent: deployment and planning notes for engineers - Geomechanics.io》；《EACON announces significant ORCASTRA upgrades plus new mining AI agent - International Mining》。核心偏重矿山 AI 安全与降本、自动化采运装备（AHS）、关键矿产与 IT/OT 融合。",
+      "china_official_angle": "中国矿山政策与产业一线（中国矿山、矿山政策）同期聚焦：《中国智慧矿山建设有望带动超3000亿元市场 - 维度网》；《兰花集团伯方煤矿系统化推进智慧矿山建设》。核心偏重国家矿山安监局智能化标准落地、露天矿无人驾驶矿卡集群与井下减人增安。",
       "divergence_note": "海外巨头与国际咨询（McKinsey/Deloitte/PwC/IEA）偏重存量大型矿山单点 ROI、AI 选矿与预测性维护及脱碳；中国路径在顶层安全政策强牵引下，露天矿新能源无人矿卡集群与智能化煤矿规模化落地节奏领先全球。",
       "watch_points": [
-        "重点跟踪全球无人矿卡（AHS）出货量与中国煤矿/非煤矿山智能化常态化运行率",
+        "核对全球与中国矿山最新引用指标：3000亿元",
         "对照《金属非金属矿山智能化建设指南（2025年版）》与中国露天矿无人矿卡商业化进展",
         "点击顶部/底部「智能矿山」专栏，可一键查阅全球与中国动态流及精选权威研报专刊"
       ],
       "wall_street_item_ids": [
+        "f46337d5a4e4d445",
         "3781a3de55521355",
-        "13ec2e46e9d26871",
-        "8bdc64fc265e00ef"
+        "13ec2e46e9d26871"
       ],
       "china_official_item_ids": [
+        "1ed04faf053dfea6",
         "7a4ea994d00bd3f5",
-        "bc23e20e6372daee",
-        "caf3fcb6c8cc4ac6"
+        "f4a1693cde6c247e"
       ],
       "is_ai_generated": false
     },
     {
       "id": "6cef72fec3cd54c0",
       "topic": "AI与科技",
-      "headline": "AI与科技：高盛、摩根士丹利 vs 央视经济、央视财经 双视角聚焦",
-      "updated_at": "2026-11-29T15:24:52Z",
+      "headline": "AI与科技：高盛、摩根士丹利 vs 央视经济 双视角聚焦",
+      "updated_at": "2026-11-30T02:53:33Z",
       "wall_street_angle": "高盛、摩根士丹利近期在「AI与科技」方向重点讨论：《What Will Determine the Durability of the AI Investment Cycle?》；《Is the AI Investment Cycle Durable?》。核心偏重全球资产定价、市场波动应对与跨区配置风险。",
-      "china_official_angle": "央视经济、央视财经同期围绕「AI与科技」重点释放：《从手工取样到智能智造 仿真花“开”出亿级大市场》；《冬菜上市“蔬”写乡村新“途”景 科技支撑成为蔬菜产业提质增效“新引擎”》。核心偏重宏观基本面韧性、政策落地节奏与实体产业数据。",
+      "china_official_angle": "央视经济同期围绕「AI与科技」重点释放：《蓄势聚能阔步行——11月全国各地经济社会发展观察》；《中国经济大讲堂 | 剖析具身智能产业新机遇》。核心偏重宏观基本面韧性、政策落地节奏与实体产业数据。",
       "divergence_note": "外资机构侧重市场预期交易与全球传导链条，国内权威口径侧重中长期政策落地与实体经济指标；建议结合下方两方一手原文交叉核对时间差与数据基数。",
       "watch_points": [
         "重点跟踪「AI与科技」后续官方月度数据与投行下一次展望修正",
@@ -187,19 +187,19 @@
         "19a464a697db5b6a"
       ],
       "china_official_item_ids": [
-        "bbee87d58392897f",
-        "500c152cf06b3068",
-        "78a11682d7cb52aa"
+        "c6f55de918f57ec3",
+        "e07ce75c9e5d6c2c",
+        "bbee87d58392897f"
       ],
       "is_ai_generated": false
     },
     {
       "id": "7ca321248b23afce",
       "topic": "股市与资产配置",
-      "headline": "股市与资产配置：高盛 vs 央视财经 双视角聚焦",
-      "updated_at": "2026-11-29T15:24:52Z",
+      "headline": "股市与资产配置：高盛 vs 央视财经、央视经济 双视角聚焦",
+      "updated_at": "2026-11-30T02:53:33Z",
       "wall_street_angle": "高盛近期在「股市与资产配置」方向重点讨论：《How Hedge Funds Are Navigating Stock Market Volatility》；《Japanese Stocks Are Projected to Rally Again in the Coming Year》。核心偏重全球资产定价、市场波动应对与跨区配置风险。",
-      "china_official_angle": "央视财经同期围绕「股市与资产配置」重点释放：《冬菜上市“蔬”写乡村新“途”景 科技支撑成为蔬菜产业提质增效“新引擎”》。核心偏重宏观基本面韧性、政策落地节奏与实体产业数据。",
+      "china_official_angle": "央视财经、央视经济同期围绕「股市与资产配置」重点释放：《[朝闻天下]财经老王 A股重要调整今起实施 “稳股市”还有招》；《A股重要调整 明起实施》。核心偏重宏观基本面韧性、政策落地节奏与实体产业数据。",
       "divergence_note": "外资机构侧重市场预期交易与全球传导链条，国内权威口径侧重中长期政策落地与实体经济指标；建议结合下方两方一手原文交叉核对时间差与数据基数。",
       "watch_points": [
         "重点跟踪「股市与资产配置」后续官方月度数据与投行下一次展望修正",
@@ -212,46 +212,47 @@
         "3ba73ccfc48572c0"
       ],
       "china_official_item_ids": [
-        "500c152cf06b3068"
+        "78f0ed052b602bba",
+        "c435fcf5846389af"
       ],
       "is_ai_generated": false
     },
     {
       "id": "560b57953c1de9e5",
       "topic": "地缘与贸易",
-      "headline": "地缘与贸易：摩根士丹利、高盛、贝莱德 vs 央视财经、央视经济 双视角聚焦",
-      "updated_at": "2026-11-29T15:24:52Z",
-      "wall_street_angle": "摩根士丹利、高盛、贝莱德近期在「地缘与贸易」方向重点讨论：《AI Investing After the Midterms Dip》；《The US Midterms: Reshaping the Stock Market》。核心偏重全球资产定价、市场波动应对与跨区配置风险。",
-      "china_official_angle": "央视财经、央视经济同期围绕「地缘与贸易」重点释放：《[正点财经]马斯克：SpaceX未来市值可能达当前全球经济规模百万倍》；《黄河流域9省区进出口总值连续20个月超5000亿元》。核心偏重宏观基本面韧性、政策落地节奏与实体产业数据。",
+      "headline": "地缘与贸易：摩根士丹利、贝莱德、摩根大通 vs 央视经济、央视财经 双视角聚焦",
+      "updated_at": "2026-11-30T02:53:33Z",
+      "wall_street_angle": "摩根士丹利、贝莱德、摩根大通近期在「地缘与贸易」方向重点讨论：《AI Investing After the Midterms Dip》；《U.S. midterms: what they mean for investors》。核心偏重全球资产定价、市场波动应对与跨区配置风险。",
+      "china_official_angle": "央视经济、央视财经同期围绕「地缘与贸易」重点释放：《蓄势聚能阔步行——11月全国各地经济社会发展观察》；《黄河流域9省区进出口总值连续20个月超5000亿元》。核心偏重宏观基本面韧性、政策落地节奏与实体产业数据。",
       "divergence_note": "外资机构侧重市场预期交易与全球传导链条，国内权威口径侧重中长期政策落地与实体经济指标；建议结合下方两方一手原文交叉核对时间差与数据基数。",
       "watch_points": [
         "核对双方最新引用的量化指标：20个月, 5000亿元, 10个月, 6.26万亿元",
-        "对比 摩根士丹利 原文假设与 央视财经 政策表述是否存在预期差",
+        "对比 摩根士丹利 原文假设与 央视经济 政策表述是否存在预期差",
         "如需深度研判，可将相关原文导出 Google Docs 后由本地 Antigravity 生成深度专刊"
       ],
       "wall_street_item_ids": [
         "043d66ae702eb5db",
-        "cf1bef09ec714cbc",
-        "af55d53b6e85ce38"
+        "af55d53b6e85ce38",
+        "f9652c9610c1871e"
       ],
       "china_official_item_ids": [
-        "7efc57c9419a720c",
+        "c6f55de918f57ec3",
         "62e4a4a26aac39e6",
-        "78a11682d7cb52aa"
+        "f9d36e754a8ccf3e"
       ],
       "is_ai_generated": false
     },
     {
       "id": "ddb95aaf68fb8803",
       "topic": "能源与大宗",
-      "headline": "能源与大宗：摩根大通、高盛 vs 统计局/央行、央视经济 双视角聚焦",
-      "updated_at": "2026-11-29T15:24:52Z",
+      "headline": "能源与大宗：摩根大通、高盛 vs 央视经济、统计局/央行 双视角聚焦",
+      "updated_at": "2026-11-30T02:53:33Z",
       "wall_street_angle": "摩根大通、高盛近期在「能源与大宗」方向重点讨论：《What El Niño Means for Markets, Businesses and Investors》；《Oil Is Estimated to Ease in 2027 as Suppliers Adapt to Hormuz Disruption》。核心偏重全球资产定价、市场波动应对与跨区配置风险。",
-      "china_official_angle": "统计局/央行、央视经济同期围绕「能源与大宗」重点释放：《流通领域重要生产资料市场价格变动情况》；《国家统计局：1—10月份规模以上工业企业利润保持较快增长》。核心偏重宏观基本面韧性、政策落地节奏与实体产业数据。",
+      "china_official_angle": "央视经济、统计局/央行同期围绕「能源与大宗」重点释放：《国家统计局：1—10月份规模以上工业企业利润保持较快增长》；《2026年11月中旬流通领域重要生产资料市场价格变动情况》。核心偏重宏观基本面韧性、政策落地节奏与实体产业数据。",
       "divergence_note": "外资机构侧重市场预期交易与全球传导链条，国内权威口径侧重中长期政策落地与实体经济指标；建议结合下方两方一手原文交叉核对时间差与数据基数。",
       "watch_points": [
         "核对双方最新引用的量化指标：2.8%, 16.0%, 0.5个百分点, 38.8%",
-        "对比 摩根大通 原文假设与 统计局/央行 政策表述是否存在预期差",
+        "对比 摩根大通 原文假设与 央视经济 政策表述是否存在预期差",
         "如需深度研判，可将相关原文导出 Google Docs 后由本地 Antigravity 生成深度专刊"
       ],
       "wall_street_item_ids": [
@@ -260,7 +261,6 @@
         "bb4b4f8c90a2ea4a"
       ],
       "china_official_item_ids": [
-        "d8e0a44d4f277b15",
         "8fb48445031f5cea",
         "e2021b3c0a930ed6"
       ],
@@ -270,7 +270,7 @@
       "id": "44d383bb145b989b",
       "topic": "利率与央行",
       "headline": "利率与央行：桥水 vs 央视经济 双视角聚焦",
-      "updated_at": "2026-11-29T15:24:52Z",
+      "updated_at": "2026-11-30T02:53:33Z",
       "wall_street_angle": "桥水近期在「利率与央行」方向重点讨论：《Tracking and Assessing Monetary Policy 3 Around the World - Bridgewater Associates》；《Yield Curve Control: What It Is, Who Is Doing It, and What It Means - Bridgewater Associates》。核心偏重全球资产定价、市场波动应对与跨区配置风险。",
       "china_official_angle": "央视经济同期围绕「利率与央行」重点释放：《事关存贷款利率，央行最新发布！》。核心偏重宏观基本面韧性、政策落地节奏与实体产业数据。",
       "divergence_note": "外资机构侧重市场预期交易与全球传导链条，国内权威口径侧重中长期政策落地与实体经济指标；建议结合下方两方一手原文交叉核对时间差与数据基数。",
@@ -290,6 +290,403 @@
     }
   ],
   "items": [
+    {
+      "id": "63a3a1e2d89030d8",
+      "camp": "china_official",
+      "source_id": "cctv_economy_jsonp",
+      "source_name": "央视网经济频道",
+      "short_name": "央视经济",
+      "title": "中消协等三部门发布消费提示：警惕上门维修计价陷阱",
+      "title_zh": "中消协等三部门发布消费提示：警惕上门维修计价陷阱",
+      "url": "https://jingji.cctv.com/2026/11/30/ARTIyXKuyZktocFM9raPSwR4261130.shtml",
+      "published_at": "2026-11-30T10:16:16Z",
+      "raw_snippet": "上门维修涵盖家电维修、家具维修、管道疏通、防水补漏等服务品类，由于服务在消费者家中完成，存在事前难以比价、过程难以留证、事后难以追责的特点。近年来，上门维修领域消费纠纷呈上升趋势，其中计价环节成为消费纠纷最集中的环节，“只报单价不报总价”“低价引流后按量加价”等不规范经营行为问题突出，侵害了消费者的知情权与公平交易权。",
+      "topics": [
+        "宏观与增长"
+      ],
+      "summary_zh": "上门维修涵盖家电维修、家具维修、管道疏通、防水补漏等服务品类，由于服务在消费者家中完成，存在事前难以比价、过程难以留证、事后难以追责的特点。近年来，上门维修领域消费纠纷呈上升趋势，其中计价环节成为消费纠纷最集中的环节，“只报单价不报总价”“低价引流后按量加价”等不规范经营行为问题突出，侵害了消费者的知情权与公平交易权。",
+      "key_points": [
+        "来源口径：央视网经济频道 · 宏观与增长",
+        "信号属性：政策与官方数据口径",
+        "核心要点：上门维修涵盖家电维修、家具维修、管道疏通、防水补漏等服务品类，由于服务在消费者家中完成，存在事前难以比价、过程难以留证、事后难以追责的特点。近年来，上门维修领域消费纠纷呈上升趋势，其中计价环节成为消费纠纷最集中的环节，“只报单价不报总价”“低价引流后按量加价”等不规范经营行为问题"
+      ],
+      "metrics_cited": [],
+      "stance": "policy",
+      "is_ai_summarized": false
+    },
+    {
+      "id": "08b9061eddc89185",
+      "camp": "china_official",
+      "source_id": "cctv_economy_jsonp",
+      "source_name": "央视网经济频道",
+      "short_name": "央视经济",
+      "title": "国家统计局：11月份制造业采购经理指数有所回升",
+      "title_zh": "国家统计局：11月份制造业采购经理指数有所回升",
+      "url": "https://jingji.cctv.com/2026/11/30/ARTI7XoR079KpFCVi8DMkyqn261130.shtml",
+      "published_at": "2026-11-30T09:40:27Z",
+      "raw_snippet": "2026年11月30日国家统计局服务业调查中心和中国物流与采购联合会发布了中国采购经理指数。对此，国家统计局服务业调查中心首席统计师霍丽慧进行了解读。",
+      "topics": [
+        "宏观与增长"
+      ],
+      "summary_zh": "2026年11月30日国家统计局服务业调查中心和中国物流与采购联合会发布了中国采购经理指数。对此，国家统计局服务业调查中心首席统计师霍丽慧进行了解读。",
+      "key_points": [
+        "来源口径：央视网经济频道 · 宏观与增长",
+        "信号属性：政策与官方数据口径",
+        "核心要点：2026年11月30日国家统计局服务业调查中心和中国物流与采购联合会发布了中国采购经理指数。对此，国家统计局服务业调查中心首席统计师霍丽慧进行了解读。"
+      ],
+      "metrics_cited": [],
+      "stance": "policy",
+      "is_ai_summarized": false
+    },
+    {
+      "id": "58783b52cc0cf927",
+      "camp": "china_official",
+      "source_id": "cctv_economy_jsonp",
+      "source_name": "央视网经济频道",
+      "short_name": "央视经济",
+      "title": "国家统计局：11月中国制造业采购经理指数（PMI）为49.4%",
+      "title_zh": "国家统计局：11月中国制造业采购经理指数（PMI）为49.4%",
+      "url": "https://jingji.cctv.com/2026/11/30/ARTInkswHL3WL4wn9UhzDFPk261130.shtml",
+      "published_at": "2026-11-30T09:40:14Z",
+      "raw_snippet": "11月30日，国家统计局服务业调查中心、中国物流与采购联合会发布2026年11月中国采购经理指数运行情况。",
+      "topics": [
+        "宏观与增长"
+      ],
+      "summary_zh": "11月30日，国家统计局服务业调查中心、中国物流与采购联合会发布2026年11月中国采购经理指数运行情况。 披露关键数据：49.4%。",
+      "key_points": [
+        "来源口径：央视网经济频道 · 宏观与增长",
+        "信号属性：政策与官方数据口径",
+        "核心要点：11月30日，国家统计局服务业调查中心、中国物流与采购联合会发布2026年11月中国采购经理指数运行情况。",
+        "文中明确数字：49.4%"
+      ],
+      "metrics_cited": [
+        "49.4%"
+      ],
+      "stance": "policy",
+      "is_ai_summarized": false
+    },
+    {
+      "id": "881449cedb062d80",
+      "camp": "china_official",
+      "source_id": "cctv_economy_jsonp",
+      "source_name": "央视网经济频道",
+      "short_name": "央视经济",
+      "title": "明日起个税专项附加扣除开始确认！这些易错点要注意",
+      "title_zh": "明日起个税专项附加扣除开始确认！这些易错点要注意",
+      "url": "https://jingji.cctv.com/2026/11/30/ARTIDw4jrcU8C78RhOcvMlat261130.shtml",
+      "published_at": "2026-11-30T05:04:24Z",
+      "raw_snippet": "明日（12月1日）起，一年一度的个人所得税专项附加扣除信息确认开始啦！12月1日至12月31日，纳税人可通过个人所得税App确认2027年度专项附加扣除信息。如何确认？哪些信息需要修改？一起了解。",
+      "topics": [
+        "宏观与增长"
+      ],
+      "summary_zh": "明日（12月1日）起，一年一度的个人所得税专项附加扣除信息确认开始啦！12月1日至12月31日，纳税人可通过个人所得税App确认2027年度专项附加扣除信息。如何确认？哪些信息需要修改？一起了解。",
+      "key_points": [
+        "来源口径：央视网经济频道 · 宏观与增长",
+        "信号属性：中性跟踪观察",
+        "核心要点：明日（12月1日）起，一年一度的个人所得税专项附加扣除信息确认开始啦！12月1日至12月31日，纳税人可通过个人所得税App确认2027年度专项附加扣除信息。如何确认？哪些信息需要修改？一起了解。"
+      ],
+      "metrics_cited": [],
+      "stance": "neutral",
+      "is_ai_summarized": false
+    },
+    {
+      "id": "c6f55de918f57ec3",
+      "camp": "china_official",
+      "source_id": "cctv_economy_jsonp",
+      "source_name": "央视网经济频道",
+      "short_name": "央视经济",
+      "title": "蓄势聚能阔步行——11月全国各地经济社会发展观察",
+      "title_zh": "蓄势聚能阔步行——11月全国各地经济社会发展观察",
+      "url": "https://jingji.cctv.com/2026/11/30/ARTIVvXYP0C08U9nB5cgXlrc261129.shtml",
+      "published_at": "2026-11-30T04:56:06Z",
+      "raw_snippet": "新华社北京11月29日电 题：蓄势聚能阔步行——11月全国各地经济社会发展观察 新华社记者刘彤、张璇、丁乐 消费新空间持续拓宽，先进制造新活力涌动，绿色生产力加快培育，外贸保持强劲增长态势……11月以来，全国各地不断增强发展动力活力，推动经济持续向新向优向好发展。 观察之一：智能消费亮点纷呈 “3、2、1，上Token（词元）！”在某网红直播间里，仅半小时，近10万份千问办公Token月卡售罄。今年“双十一”电商大促，Token以独立品类在多个电商平台上架。 杭州白领王女士说，现在市面上有很多大模型、办公平台，通过电商，她像充话费、买视频会员一样，订购了一份大模型的Token。",
+      "topics": [
+        "宏观与增长",
+        "AI与科技",
+        "地缘与贸易"
+      ],
+      "summary_zh": "新华社北京11月29日电 题：蓄势聚能阔步行——11月全国各地经济社会发展观察 新华社记者刘彤、张璇、丁乐 消费新空间持续拓宽，先进制造新活力涌动，绿色生产力加快培育，外贸保持强劲增长态势……11月以来，全国各地不断增强发展动力活力，推动经济持续向新向优向好发展。 观察之一：智能消费亮点纷呈 “3、2、1，上Token（词元）！”在某网红直播间里，仅半小时，近10万份千问办公T…",
+      "key_points": [
+        "来源口径：央视网经济频道 · 宏观与增长、AI与科技、地缘与贸易",
+        "信号属性：偏积极/关注机会",
+        "核心要点：新华社北京11月29日电 题：蓄势聚能阔步行——11月全国各地经济社会发展观察 新华社记者刘彤、张璇、丁乐 消费新空间持续拓宽，先进制造新活力涌动，绿色生产力加快培育，外贸保持强劲增长态势……11月以来，全国各地不断增强发展动力活力，推动经济持续向新向优向好发展。 观察之一：智能"
+      ],
+      "metrics_cited": [],
+      "stance": "bullish",
+      "is_ai_summarized": false
+    },
+    {
+      "id": "1ed04faf053dfea6",
+      "camp": "mining_china",
+      "source_id": "cn_smart_mining_industry",
+      "source_name": "中国智能矿山与无人矿卡",
+      "short_name": "中国矿山",
+      "title": "中国智慧矿山建设有望带动超3000亿元市场 - 维度网",
+      "title_zh": "中国智慧矿山建设有望带动超3000亿元市场 - 维度网",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1fZ0hmXzlXMUdJdnoyUW1kQ0ZGYU9ubzk3VEI0UGZzODE0UDduUTdQZVlnTFQ5eDVuYm9fOFZIbWprVDdoUUE1cFRtMUhSLWZZcExEQlNzYkQ",
+      "published_at": "2026-11-30T02:07:00Z",
+      "raw_snippet": "中国智慧矿山建设有望带动超3000亿元市场 维度网",
+      "topics": [
+        "智能矿山"
+      ],
+      "summary_zh": "中国智慧矿山建设有望带动超3000亿元市场 维度网 披露关键数据：3000亿元。",
+      "key_points": [
+        "来源口径：中国智能矿山与无人矿卡 · 智能矿山",
+        "信号属性：中性跟踪观察",
+        "核心要点：中国智慧矿山建设有望带动超3000亿元市场 维度网",
+        "文中明确数字：3000亿元"
+      ],
+      "metrics_cited": [
+        "3000亿元"
+      ],
+      "stance": "neutral",
+      "is_ai_summarized": false
+    },
+    {
+      "id": "157f9c7fa065b418",
+      "camp": "china_official",
+      "source_id": "china_stats_pboc",
+      "source_name": "国家统计局 / 央行",
+      "short_name": "统计局/央行",
+      "title": "国家统计局将于2026年12月集中开展统计法治宣传教育活动",
+      "title_zh": "国家统计局将于2026年12月集中开展统计法治宣传教育活动",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8ySlY2ZHVLR19QRkJodGxmRnlPNEVJR0hFbDFLNm4wWG5KR2FaZUNqTnk1NmVjYVVoTnBucmN1dlFiRXpYZHJyWGRtQi1wVEMzYU8xTXlSU1RsZGlNeXZhYURvSmpoVGVBZVFVd3VVOXFNSkN3T3c",
+      "published_at": "2026-11-30T01:35:00Z",
+      "raw_snippet": "国家统计局",
+      "topics": [
+        "宏观与增长"
+      ],
+      "summary_zh": "国家统计局",
+      "key_points": [
+        "来源口径：国家统计局 / 央行 · 宏观与增长",
+        "信号属性：政策与官方数据口径",
+        "核心要点：国家统计局"
+      ],
+      "metrics_cited": [],
+      "stance": "policy",
+      "is_ai_summarized": false
+    },
+    {
+      "id": "ca8fb71b5f61feb3",
+      "camp": "china_official",
+      "source_id": "china_stats_pboc",
+      "source_name": "国家统计局 / 央行",
+      "short_name": "统计局/央行",
+      "title": "2026年11月中国采购经理指数运行情况",
+      "title_zh": "2026年11月中国采购经理指数运行情况",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAzQVhIT1pGOENSZXI1ZTNaQVoxQWxveWtmVDRIRTJjRWdvZGczM0pVajBMMWhKUnk1c2gxNkNtdnNPNFJDdU02Vm0xVEpRaWZnTnE3bTVVVUQzTFRQYWhuamVRY2VZSE5aTk9iaEVEWQ",
+      "published_at": "2026-11-30T01:30:00Z",
+      "raw_snippet": "国家统计局",
+      "topics": [
+        "宏观与增长"
+      ],
+      "summary_zh": "国家统计局",
+      "key_points": [
+        "来源口径：国家统计局 / 央行 · 宏观与增长",
+        "信号属性：政策与官方数据口径",
+        "核心要点：国家统计局"
+      ],
+      "metrics_cited": [],
+      "stance": "policy",
+      "is_ai_summarized": false
+    },
+    {
+      "id": "475ec8d9337e0367",
+      "camp": "china_official",
+      "source_id": "china_stats_pboc",
+      "source_name": "国家统计局 / 央行",
+      "short_name": "统计局/央行",
+      "title": "国家统计局服务业调查中心首席统计师霍丽慧解读2026年11月中国采购经理指数",
+      "title_zh": "国家统计局服务业调查中心首席统计师霍丽慧解读2026年11月中国采购经理指数",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBzREhlTU9HVXZmeHpGcHR1Q0l6cUIxYXlPVnFRdURPN2h3S0llVjZ5WkpjRjdxbXpwd1dWel9mNXZ6cXhuY0xkU0ZhNGJpakZlY1E2TFBrelREMGIwSURhTUpHR1NYd2JGcTBUa0UwVQ",
+      "published_at": "2026-11-30T01:30:00Z",
+      "raw_snippet": "国家统计局",
+      "topics": [
+        "宏观与增长"
+      ],
+      "summary_zh": "国家统计局",
+      "key_points": [
+        "来源口径：国家统计局 / 央行 · 宏观与增长",
+        "信号属性：政策与官方数据口径",
+        "核心要点：国家统计局"
+      ],
+      "metrics_cited": [],
+      "stance": "policy",
+      "is_ai_summarized": false
+    },
+    {
+      "id": "78f0ed052b602bba",
+      "camp": "china_official",
+      "source_id": "cctv_finance_rss",
+      "source_name": "央视财经宏观",
+      "short_name": "央视财经",
+      "title": "[朝闻天下]财经老王 A股重要调整今起实施 “稳股市”还有招",
+      "title_zh": "[朝闻天下]财经老王 A股重要调整今起实施 “稳股市”还有招",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAtb0FiUmFfVDNVdDkwNjhWTzE1cVBpNnphcW1vUXE0aVlUSlE4cERhel9OUmFoX1dpWl9RZkpHYTFkUGFRZ1pjaVVUMDFSVnR3MjVENFNRVmVvVXlNT0R6eVFjV05pcldFV1AxZXRkUk5BcDhNUnc",
+      "published_at": "2026-11-30T00:38:00Z",
+      "raw_snippet": "央视网",
+      "topics": [
+        "股市与资产配置"
+      ],
+      "summary_zh": "央视网",
+      "key_points": [
+        "来源口径：央视财经宏观 · 股市与资产配置",
+        "信号属性：中性跟踪观察",
+        "核心要点：央视网"
+      ],
+      "metrics_cited": [],
+      "stance": "neutral",
+      "is_ai_summarized": false
+    },
+    {
+      "id": "e07ce75c9e5d6c2c",
+      "camp": "china_official",
+      "source_id": "cctv_economy_jsonp",
+      "source_name": "央视网经济频道",
+      "short_name": "央视经济",
+      "title": "中国经济大讲堂 | 剖析具身智能产业新机遇",
+      "title_zh": "中国经济大讲堂 | 剖析具身智能产业新机遇",
+      "url": "https://jingji.cctv.com/2026/11/29/ARTILonXATxIrQitdn0iHVWd261129.shtml",
+      "published_at": "2026-11-29T22:53:13Z",
+      "raw_snippet": "随着具身智能加快走进真实场景，应用边界不断拓展，它撬动的将不止是单点产品创新，而是整条产业链的变革和新的产业机会。",
+      "topics": [
+        "宏观与增长",
+        "AI与科技"
+      ],
+      "summary_zh": "随着具身智能加快走进真实场景，应用边界不断拓展，它撬动的将不止是单点产品创新，而是整条产业链的变革和新的产业机会。",
+      "key_points": [
+        "来源口径：央视网经济频道 · 宏观与增长、AI与科技",
+        "信号属性：偏积极/关注机会",
+        "核心要点：随着具身智能加快走进真实场景，应用边界不断拓展，它撬动的将不止是单点产品创新，而是整条产业链的变革和新的产业机会。"
+      ],
+      "metrics_cited": [],
+      "stance": "bullish",
+      "is_ai_summarized": false
+    },
+    {
+      "id": "c435fcf5846389af",
+      "camp": "china_official",
+      "source_id": "cctv_economy_jsonp",
+      "source_name": "央视网经济频道",
+      "short_name": "央视经济",
+      "title": "A股重要调整 明起实施",
+      "title_zh": "A股重要调整 明起实施",
+      "url": "https://jingji.cctv.com/2026/11/29/ARTI5Dkg5uKWrY0rfBsE0pDD261129.shtml",
+      "published_at": "2026-11-29T19:17:01Z",
+      "raw_snippet": "融资保证金比例，是指投资者融资买入时交付的保证金与融资交易金额的比例，决定了投资者融资买入交易的杠杆倍数。",
+      "topics": [
+        "宏观与增长",
+        "股市与资产配置"
+      ],
+      "summary_zh": "融资保证金比例，是指投资者融资买入时交付的保证金与融资交易金额的比例，决定了投资者融资买入交易的杠杆倍数。",
+      "key_points": [
+        "来源口径：央视网经济频道 · 宏观与增长、股市与资产配置",
+        "信号属性：中性跟踪观察",
+        "核心要点：融资保证金比例，是指投资者融资买入时交付的保证金与融资交易金额的比例，决定了投资者融资买入交易的杠杆倍数。"
+      ],
+      "metrics_cited": [],
+      "stance": "neutral",
+      "is_ai_summarized": false
+    },
+    {
+      "id": "6ae8fc1e6e345361",
+      "camp": "china_official",
+      "source_id": "cctv_finance_rss",
+      "source_name": "央视财经宏观",
+      "short_name": "央视财经",
+      "title": "[视频]联合国发布最新《饥饿热点》报告",
+      "title_zh": "[视频]联合国发布最新《饥饿热点》报告",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9mLVVnX29lVnliX2VHd2J2WVdkUTJ3NzZFSlVlTGJTeEgzcU15TE5TR1dZLTAySzgwR01IM1NnczZMVjFxZ1BtOWVXMXBuZnF2N3hpTjFnNUpfSVktYlVDTUIwX25DQ1lGMVBqT3kzdzFHTS0yaFE",
+      "published_at": "2026-11-29T14:30:00Z",
+      "raw_snippet": "央视网",
+      "topics": [
+        "宏观与增长"
+      ],
+      "summary_zh": "央视网",
+      "key_points": [
+        "来源口径：央视财经宏观 · 宏观与增长",
+        "信号属性：政策与官方数据口径",
+        "核心要点：央视网"
+      ],
+      "metrics_cited": [],
+      "stance": "policy",
+      "is_ai_summarized": false
+    },
+    {
+      "id": "a3701c061b60e3b2",
+      "camp": "china_official",
+      "source_id": "cctv_finance_rss",
+      "source_name": "央视财经宏观",
+      "short_name": "央视财经",
+      "title": "《财经调查》 20261129 民心饮水工程为何成“摆设”",
+      "title_zh": "《财经调查》 20261129 民心饮水工程为何成“摆设”",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE01dE5LQUN6anI4VzROMlNsQlFsZ1BoNXR4clFhbmxhWE1tMjE1eGdvMGI0b0lRUjFQNkI3WWQ5UXVGeEtmU25lSkFUcGg4MERxMHRCZXF1U3hybGJyVXVsWjV3VmxTazJtUDBEaDlLakpid3BvSUE",
+      "published_at": "2026-11-29T12:54:00Z",
+      "raw_snippet": "央视网",
+      "topics": [
+        "宏观与增长"
+      ],
+      "summary_zh": "央视网",
+      "key_points": [
+        "来源口径：央视财经宏观 · 宏观与增长",
+        "信号属性：中性跟踪观察",
+        "核心要点：央视网"
+      ],
+      "metrics_cited": [],
+      "stance": "neutral",
+      "is_ai_summarized": false
+    },
+    {
+      "id": "5fba16110654d4c8",
+      "camp": "china_official",
+      "source_id": "cctv_finance_rss",
+      "source_name": "央视财经宏观",
+      "short_name": "央视财经",
+      "title": "[正点财经]第二十八届高交会意向成交与投融资额超1750亿元",
+      "title_zh": "[正点财经]第二十八届高交会意向成交与投融资额超1750亿元",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE02LUdNcmpDUlhpZ0ZCTWdUV0dqbVVXaEhpYkJDWm5uU0M3WV9jbDRYc2dYT3RRVms1QjVYUld0dENvVHAtbkl1ellsRDYzQjlram9vOE4xOVdFM2pJUXQ5bjRMbEhyWVh3ZHNkcTNGRTBDaTNCM0E",
+      "published_at": "2026-11-29T08:24:00Z",
+      "raw_snippet": "央视网",
+      "topics": [
+        "宏观与增长"
+      ],
+      "summary_zh": "央视网 披露关键数据：1750亿元。",
+      "key_points": [
+        "来源口径：央视财经宏观 · 宏观与增长",
+        "信号属性：中性跟踪观察",
+        "核心要点：央视网",
+        "文中明确数字：1750亿元"
+      ],
+      "metrics_cited": [
+        "1750亿元"
+      ],
+      "stance": "neutral",
+      "is_ai_summarized": false
+    },
+    {
+      "id": "2467aeed8a7da169",
+      "camp": "china_official",
+      "source_id": "cctv_finance_rss",
+      "source_name": "央视财经宏观",
+      "short_name": "央视财经",
+      "title": "以“赛事经济”点燃文旅消费新引擎 全民健身新场景激活文旅融合新动能",
+      "title_zh": "以“赛事经济”点燃文旅消费新引擎 全民健身新场景激活文旅融合新动能",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5pNEZyem9sWlM2UWJMMGcyc3dMWGI3STRkbU80bWZ3UFR0TmMzT2h3NHczYlBhYU5WTDlWQUdsbTNNZXVxVmNSRUpxRUpxTklWREQzbUs4UWdiRm95Q3RFUHowNWRteEFMRnN1SF9meHE5TmlTelQydg",
+      "published_at": "2026-11-29T07:32:01Z",
+      "raw_snippet": "央视网",
+      "topics": [
+        "宏观与增长"
+      ],
+      "summary_zh": "央视网",
+      "key_points": [
+        "来源口径：央视财经宏观 · 宏观与增长",
+        "信号属性：中性跟踪观察",
+        "核心要点：央视网"
+      ],
+      "metrics_cited": [],
+      "stance": "neutral",
+      "is_ai_summarized": false
+    },
     {
       "id": "05f9223c80ef3d54",
       "camp": "china_official",
@@ -368,6 +765,102 @@
       "is_ai_summarized": false
     },
     {
+      "id": "e0b741da6f527d1d",
+      "camp": "china_official",
+      "source_id": "cctv_finance_rss",
+      "source_name": "央视财经宏观",
+      "short_name": "央视财经",
+      "title": "[天下财经]从外国人“扫货”行李箱看中国制造价值链向中高端提升",
+      "title_zh": "[天下财经]从外国人“扫货”行李箱看中国制造价值链向中高端提升",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5FdWR5ZGxlbmsySTlMMkowQmY5VjNOcGlDbWFYYml6UUR4LV9QdVdxbzl3QzdaSW00azN0S2lteFZQckFoUWU2OG5pSTdxRFRvZnl0cHVkcVlKX285TVBhTENnYWNuQmhiUTdNUWlqSTRhTFp6dGc",
+      "published_at": "2026-11-29T01:54:05Z",
+      "raw_snippet": "央视网",
+      "topics": [
+        "宏观与增长"
+      ],
+      "summary_zh": "央视网",
+      "key_points": [
+        "来源口径：央视财经宏观 · 宏观与增长",
+        "信号属性：中性跟踪观察",
+        "核心要点：央视网"
+      ],
+      "metrics_cited": [],
+      "stance": "neutral",
+      "is_ai_summarized": false
+    },
+    {
+      "id": "cb5f3e24af575dbb",
+      "camp": "china_official",
+      "source_id": "cctv_finance_rss",
+      "source_name": "央视财经宏观",
+      "short_name": "央视财经",
+      "title": "《每周质量报告》 20261129 “寂静”的丹水河",
+      "title_zh": "《每周质量报告》 20261129 “寂静”的丹水河",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9Za0NXWnZvQkxaR1pUS0pEaTFWdmJibzhnYlFhaTd2UnY0Z3VnX1pOT2FkWkc2cmZDU2hXTktiaFVOOGVCc3NTSDhOeDJ6ZHBXcFY4VE05b2JUeVVhWTE2eUpXM3o3SUJVYlhKN01xN29oanVMVEE",
+      "published_at": "2026-11-29T01:54:05Z",
+      "raw_snippet": "央视网",
+      "topics": [
+        "宏观与增长"
+      ],
+      "summary_zh": "央视网",
+      "key_points": [
+        "来源口径：央视财经宏观 · 宏观与增长",
+        "信号属性：中性跟踪观察",
+        "核心要点：央视网"
+      ],
+      "metrics_cited": [],
+      "stance": "neutral",
+      "is_ai_summarized": false
+    },
+    {
+      "id": "8ae1920256dc77d0",
+      "camp": "china_official",
+      "source_id": "cctv_finance_rss",
+      "source_name": "央视财经宏观",
+      "short_name": "央视财经",
+      "title": "[正点财经]新闻特写：外国观众眼中的高交会",
+      "title_zh": "[正点财经]新闻特写：外国观众眼中的高交会",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5reHpLaHhGSk1GSVpCVVNVM3Z1MG1YTF82X0s3dTZVc3RhY2dxaUtZWFJWWVNIU3JWVVJBQUJoTUhPRTZqSVY1eVEyWGh4Z29aSlJBOVV4Q1pzeU5ZRTNYQVpraHd1eHJjd3FkX0tVdGNmX0UxNWc",
+      "published_at": "2026-11-29T01:54:05Z",
+      "raw_snippet": "央视网",
+      "topics": [
+        "宏观与增长"
+      ],
+      "summary_zh": "央视网",
+      "key_points": [
+        "来源口径：央视财经宏观 · 宏观与增长",
+        "信号属性：中性跟踪观察",
+        "核心要点：央视网"
+      ],
+      "metrics_cited": [],
+      "stance": "neutral",
+      "is_ai_summarized": false
+    },
+    {
+      "id": "25c4e61a63d7f046",
+      "camp": "china_official",
+      "source_id": "cctv_finance_rss",
+      "source_name": "央视财经宏观",
+      "short_name": "央视财经",
+      "title": "[正点财经]《分布式数字身份互通互认应用规定》明年3月1日起施行",
+      "title_zh": "[正点财经]《分布式数字身份互通互认应用规定》明年3月1日起施行",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1zczJrNWxGY2NLT2Q5RjR5bW9NakQ4ejVpQmg1bTJqTjFqR0VaemxMZ2pjdENpNmc3MGtUdVJOQnFUSkp4VFJQa2duN1FTc1VYbzJ1T0V2U0NBYm1wQkRqMS1KMUt6Z2pOOHFlLVVvdWxHNFdtU0E",
+      "published_at": "2026-11-29T01:54:05Z",
+      "raw_snippet": "央视网",
+      "topics": [
+        "宏观与增长"
+      ],
+      "summary_zh": "央视网",
+      "key_points": [
+        "来源口径：央视财经宏观 · 宏观与增长",
+        "信号属性：中性跟踪观察",
+        "核心要点：央视网"
+      ],
+      "metrics_cited": [],
+      "stance": "neutral",
+      "is_ai_summarized": false
+    },
+    {
       "id": "4944231e00c04d5f",
       "camp": "china_official",
       "source_id": "cctv_economy_jsonp",
@@ -419,173 +912,27 @@
       "is_ai_summarized": false
     },
     {
-      "id": "c126137c1e69344a",
-      "camp": "china_official",
-      "source_id": "cctv_finance_rss",
-      "source_name": "央视财经宏观",
-      "short_name": "央视财经",
-      "title": "[天下财经]美国调查驾照信息泄露事件 或涉及上千万人 - 央视影音",
-      "title_zh": "[天下财经]美国调查驾照信息泄露事件 或涉及上千万人 - 央视影音",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORzhJbl9iSTYwSEN2U3JwTWVzdVRzdXktbHVHQWtXaFBzTWJ4b2F6R3VLWDBlV3BGaWJhUjVPbEdVVktmNXhmVXlSajROV2c4Y2dxUVctbWtSLU1aSmRlRmVxLWNCMkxBc2hIdGlWSGFJR0NUZjFkbTh0dnlUcElGSVJUdjNLS3pydUhaZmxlN3ZTdw",
-      "published_at": "2026-11-28T14:30:18Z",
-      "raw_snippet": "[天下财经]美国调查驾照信息泄露事件 或涉及上千万人 央视影音",
-      "topics": [
-        "宏观与增长"
-      ],
-      "summary_zh": "[天下财经]美国调查驾照信息泄露事件 或涉及上千万人 央视影音",
-      "key_points": [
-        "来源口径：央视财经宏观 · 宏观与增长",
-        "信号属性：中性跟踪观察",
-        "核心要点：[天下财经]美国调查驾照信息泄露事件 或涉及上千万人 央视影音"
-      ],
-      "metrics_cited": [],
-      "stance": "neutral",
-      "is_ai_summarized": false
-    },
-    {
-      "id": "d8e0a44d4f277b15",
+      "id": "15d99ce39747201e",
       "camp": "china_official",
       "source_id": "china_stats_pboc",
       "source_name": "国家统计局 / 央行",
       "short_name": "统计局/央行",
-      "title": "流通领域重要生产资料市场价格变动情况",
-      "title_zh": "流通领域重要生产资料市场价格变动情况",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ZVDhmOEZvQ1NjdW54bDJhb2psSl94X1FqM0lCRU5OVWZMYUwxZF9LbHdJVXZsNDJIci1WOUQwbXdUMm9FeHVXWXFkaU9LaDkwWkFobUR6cVFTdDQ1R3Fzb1pxdVo1MWRiRkI1aWxxbw",
-      "published_at": "2026-11-28T11:29:05Z",
+      "title": "社会消费品零售总额月度报告",
+      "title_zh": "社会消费品零售总额月度报告",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5QSmRHdXd3V2UxRUFTZUl2NV92OUlZZWx2Vkg1M09UbnhQQ2VQUmZTYWlPLXRlN2Y4b1B0Mldfb3RKN09GMnVFcThodXpGMVF6TVFXZ1QyVjJjTF9NZTFzbTdrNGhCM2V4UU1LZ1Q4cw",
+      "published_at": "2026-11-28T12:01:09Z",
       "raw_snippet": "国家统计局",
       "topics": [
-        "宏观与增长",
-        "能源与大宗"
+        "宏观与增长"
       ],
       "summary_zh": "国家统计局",
       "key_points": [
-        "来源口径：国家统计局 / 央行 · 宏观与增长、能源与大宗",
+        "来源口径：国家统计局 / 央行 · 宏观与增长",
         "信号属性：政策与官方数据口径",
         "核心要点：国家统计局"
       ],
       "metrics_cited": [],
       "stance": "policy",
-      "is_ai_summarized": false
-    },
-    {
-      "id": "7efc57c9419a720c",
-      "camp": "china_official",
-      "source_id": "cctv_finance_rss",
-      "source_name": "央视财经宏观",
-      "short_name": "央视财经",
-      "title": "[正点财经]马斯克：SpaceX未来市值可能达当前全球经济规模百万倍",
-      "title_zh": "[正点财经]马斯克：SpaceX未来市值可能达当前全球经济规模百万倍",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1UcFdCVHF5RktEM0g3M0dNMlZLX2g0WTQ4Yk5ObkFCTnp1NlRkQWpGbUdCWjdIRVFNbE9SUm5mbXREQXdEM0ZySlJFSldJLTlfakRiRGRZY19hMklmTTlOMXJrb05xbTVPRy05Q0hhRmdwUW9yREE",
-      "published_at": "2026-11-28T09:08:00Z",
-      "raw_snippet": "央视网",
-      "topics": [
-        "宏观与增长",
-        "地缘与贸易"
-      ],
-      "summary_zh": "央视网",
-      "key_points": [
-        "来源口径：央视财经宏观 · 宏观与增长、地缘与贸易",
-        "信号属性：中性跟踪观察",
-        "核心要点：央视网"
-      ],
-      "metrics_cited": [],
-      "stance": "neutral",
-      "is_ai_summarized": false
-    },
-    {
-      "id": "630bfc7524d22a54",
-      "camp": "china_official",
-      "source_id": "cctv_finance_rss",
-      "source_name": "央视财经宏观",
-      "short_name": "央视财经",
-      "title": "城尾乡头，搬不走的好产业",
-      "title_zh": "城尾乡头，搬不走的好产业",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBGelVoRGFuRHdRUEFMMDFweThuclN4SDNOUDliWHZ6c3BScUEzbEF6WVpmVVZaVWJZUGxOc0ZjNGVwRElzUkEwQWhnck91ZWZfRFJXU2p5NTVWOG5SMEpkVHJKbm5VdklpWTA5VGZmcjRoMG1pdWdybQ",
-      "published_at": "2026-11-28T09:03:11Z",
-      "raw_snippet": "央视网",
-      "topics": [
-        "宏观与增长"
-      ],
-      "summary_zh": "央视网",
-      "key_points": [
-        "来源口径：央视财经宏观 · 宏观与增长",
-        "信号属性：中性跟踪观察",
-        "核心要点：央视网"
-      ],
-      "metrics_cited": [],
-      "stance": "neutral",
-      "is_ai_summarized": false
-    },
-    {
-      "id": "cdbbf2f74d2f57c8",
-      "camp": "china_official",
-      "source_id": "cctv_finance_rss",
-      "source_name": "央视财经宏观",
-      "short_name": "央视财经",
-      "title": "[正点财经]广东惠州：赛事拉动滨海旅游热度 消费持续升温",
-      "title_zh": "[正点财经]广东惠州：赛事拉动滨海旅游热度 消费持续升温",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5kaFBKLTNXbDhSLXJid2lGWWVPUnhNLWVoV3BDcXlieExPelEzNy11UTFUb0t6NXUzVDhkcDJZQlJIVW50WjlxNFNXZTJDWkJuSTg4ZzZXT2UzWmJVQ3Nxc2F2dXJHNUNLT3JVWU55OVlJeUhUUFE",
-      "published_at": "2026-11-28T06:28:00Z",
-      "raw_snippet": "央视网",
-      "topics": [
-        "宏观与增长"
-      ],
-      "summary_zh": "央视网",
-      "key_points": [
-        "来源口径：央视财经宏观 · 宏观与增长",
-        "信号属性：中性跟踪观察",
-        "核心要点：央视网"
-      ],
-      "metrics_cited": [],
-      "stance": "neutral",
-      "is_ai_summarized": false
-    },
-    {
-      "id": "6473b198cd82af2e",
-      "camp": "china_official",
-      "source_id": "cctv_finance_rss",
-      "source_name": "央视财经宏观",
-      "short_name": "央视财经",
-      "title": "波兰报告新增高致病性禽流感疫情",
-      "title_zh": "波兰报告新增高致病性禽流感疫情",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE80SU1pd045RzdkakE3dE0zY256Y0Z3THNiTlptcHBpRXl3YVB5cGZfNjlNdVNOVTVLNmV6TEgzUE1vaVNnOXJhdTY4NE9wME1ya2RxQ3NwQ1NSZFNqcnd5dnRkX1J1Q2xKR01FWWp0eFA3SGhleTRXVg",
-      "published_at": "2026-11-28T05:31:15Z",
-      "raw_snippet": "央视网",
-      "topics": [
-        "宏观与增长"
-      ],
-      "summary_zh": "央视网",
-      "key_points": [
-        "来源口径：央视财经宏观 · 宏观与增长",
-        "信号属性：中性跟踪观察",
-        "核心要点：央视网"
-      ],
-      "metrics_cited": [],
-      "stance": "neutral",
-      "is_ai_summarized": false
-    },
-    {
-      "id": "420aa032448a88d2",
-      "camp": "china_official",
-      "source_id": "cctv_finance_rss",
-      "source_name": "央视财经宏观",
-      "short_name": "央视财经",
-      "title": "[天下财经]美国开启“黑五”购物季 消费者凌晨排队抢赠礼",
-      "title_zh": "[天下财经]美国开启“黑五”购物季 消费者凌晨排队抢赠礼",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE45VktHNmdQamNZS2R5MndnbzduYXFrMW04SXNWOVdKVnNyVkpSTnphMmsycDZDWXJUX2FhQ1dBbkdHdENheWk1YlFsVHBHVHJad3pRajZpR2doYllDWVgyWHFFSFlqalpuS1RzdHp5cThhQm45MUE",
-      "published_at": "2026-11-28T05:08:00Z",
-      "raw_snippet": "央视网",
-      "topics": [
-        "宏观与增长"
-      ],
-      "summary_zh": "央视网",
-      "key_points": [
-        "来源口径：央视财经宏观 · 宏观与增长",
-        "信号属性：中性跟踪观察",
-        "核心要点：央视网"
-      ],
-      "metrics_cited": [],
-      "stance": "neutral",
       "is_ai_summarized": false
     },
     {
@@ -607,79 +954,6 @@
         "来源口径：央视网经济频道 · AI与科技",
         "信号属性：中性跟踪观察",
         "核心要点：鲜花受季节影响较大，但有一种花不用浇水，也不会凋零，它就是仿真花。"
-      ],
-      "metrics_cited": [],
-      "stance": "neutral",
-      "is_ai_summarized": false
-    },
-    {
-      "id": "989767db9d76ee4b",
-      "camp": "china_official",
-      "source_id": "cctv_finance_rss",
-      "source_name": "央视财经宏观",
-      "short_name": "央视财经",
-      "title": "从1至10月物流运行数据透视中国经济发展亮点 微观主体经营总体稳定",
-      "title_zh": "从1至10月物流运行数据透视中国经济发展亮点 微观主体经营总体稳定",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5IeHpHNGdfSHF4cGFXRm4xZkx3aGZ5a2tIYVBqSDU0UHJ1X1g5SmViaEo2TEhsaUxGeVJOTDA2Znc4d3RvUmtTd0R5S1BIS01DYm9xaUdBNDRyWFYtYlRPcHhrTjBDc3p0djNjVWgxWVJYeUoyVFhRUw",
-      "published_at": "2026-11-28T03:30:50Z",
-      "raw_snippet": "央视网",
-      "topics": [
-        "宏观与增长"
-      ],
-      "summary_zh": "央视网",
-      "key_points": [
-        "来源口径：央视财经宏观 · 宏观与增长",
-        "信号属性：中性跟踪观察",
-        "核心要点：央视网"
-      ],
-      "metrics_cited": [],
-      "stance": "neutral",
-      "is_ai_summarized": false
-    },
-    {
-      "id": "51aae314a3ccf0de",
-      "camp": "china_official",
-      "source_id": "cctv_finance_rss",
-      "source_name": "央视财经宏观",
-      "short_name": "央视财经",
-      "title": "全国一盘棋里的巨大潜能（经济新方位·八大重点任务看落实）",
-      "title_zh": "全国一盘棋里的巨大潜能（经济新方位·八大重点任务看落实）",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5heldTNUI4eXliY0phVkhFaGJHX0pIWEltWFl0YkpQZGFFdnd6blNDWnBfYmZubUgyS2t6UEJmR1oxMXJWRUJmdFZsNzZ4dEpING02cDBMTVZRREtBb2FYemRRNU43UVhlN2VLbkRCWWF2QnpReEZNMg",
-      "published_at": "2026-11-28T02:48:05Z",
-      "raw_snippet": "央视网",
-      "topics": [
-        "宏观与增长"
-      ],
-      "summary_zh": "央视网",
-      "key_points": [
-        "来源口径：央视财经宏观 · 宏观与增长",
-        "信号属性：政策与官方数据口径",
-        "核心要点：央视网"
-      ],
-      "metrics_cited": [],
-      "stance": "policy",
-      "is_ai_summarized": false
-    },
-    {
-      "id": "500c152cf06b3068",
-      "camp": "china_official",
-      "source_id": "cctv_finance_rss",
-      "source_name": "央视财经宏观",
-      "short_name": "央视财经",
-      "title": "冬菜上市“蔬”写乡村新“途”景 科技支撑成为蔬菜产业提质增效“新引擎”",
-      "title_zh": "冬菜上市“蔬”写乡村新“途”景 科技支撑成为蔬菜产业提质增效“新引擎”",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1uem13Sm1rWEh1MGNNMVhHQURlLS1Qbi00QmN5TU5MWTF1bXlZUWZqaDIzeExpdlNDMlEtbVY2TVdoUk9vUmpZTFE5NXM3QVktdGkyMDhoay1ma2xWYktZR3pCZlNHajJhR0owU2R0V2NDQXhLajJtZw",
-      "published_at": "2026-11-28T02:45:36Z",
-      "raw_snippet": "央视网",
-      "topics": [
-        "AI与科技",
-        "股市与资产配置"
-      ],
-      "summary_zh": "央视网",
-      "key_points": [
-        "来源口径：央视财经宏观 · AI与科技、股市与资产配置",
-        "信号属性：中性跟踪观察",
-        "核心要点：央视网"
       ],
       "metrics_cited": [],
       "stance": "neutral",
@@ -795,27 +1069,27 @@
       "is_ai_summarized": false
     },
     {
-      "id": "576029f9b3bbead5",
-      "camp": "china_official",
-      "source_id": "cctv_finance_rss",
-      "source_name": "央视财经宏观",
-      "short_name": "央视财经",
-      "title": "《央视财经评论》 20261127 企业利润较快增长 推动工业经济高质量发展",
-      "title_zh": "《央视财经评论》 20261127 企业利润较快增长 推动工业经济高质量发展",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBLYUpLbk80cXZVN3NFbkR5M0MxWUNyUWhFV2U4WThsZ3hQQmdFVGpwenZHUGVwU2FNaFdDVHN3Y1ZuU1BKZTdiOVM1QkZYQTQ1NXlKM2FJNEVFQWx4bUpLRlA5cGJkVHRRbnktM2pWTTRIMHhEVUE",
-      "published_at": "2026-11-27T14:56:00Z",
-      "raw_snippet": "央视网",
+      "id": "f46337d5a4e4d445",
+      "camp": "mining_global",
+      "source_id": "global_smart_mining",
+      "source_name": "全球智能矿山前沿",
+      "short_name": "全球矿业",
+      "title": "EACON ORCASTRA upgrades and mining AI agent: deployment and planning notes for engineers - Geomechanics.io",
+      "title_zh": "[全球矿业] EACON ORCASTRA upgrades and mining AI agent: deployment and planning notes for engineers - Geomechanics.io",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOT0hEOHBCb1g2cHBpYkxLMnJsbjNXSGI4SHFjQ0Uza0FWdUV2SEFKaVRGSXRIWjZCM29oMFVUdi1iaGVENkU2U3h1ZVY0ZjdFVUZPaFY4TGxTelRMOG1pRWtlQ0s5QWlkUzlacXRnWlVlRzRvLTl5Nk4wQnc2RUZsVTRERWFzRzhYNm5waVNnTldPYWktdVJDUzdHSFJrWG8wMGI1UjJuYVZSUXBLbFFyOEE1WGpJMjJ5UW5KblRIN3ZleGM1Ynhn",
+      "published_at": "2026-11-27T12:38:22Z",
+      "raw_snippet": "EACON ORCASTRA upgrades and mining AI agent: deployment and planning notes for engineers Geomechanics.io",
       "topics": [
-        "宏观与增长"
+        "智能矿山"
       ],
-      "summary_zh": "央视网",
+      "summary_zh": "全球智能矿山前沿聚焦「智能矿山」，倾向中性跟踪观察。原文摘要：EACON ORCASTRA upgrades and mining AI agent: deployment and planning notes for engineers Geomechanics.io",
       "key_points": [
-        "来源口径：央视财经宏观 · 宏观与增长",
-        "信号属性：偏积极/关注机会",
-        "核心要点：央视网"
+        "机构与主题：全球智能矿山前沿 · 智能矿山",
+        "核心立场：中性跟踪观察",
+        "原文核心线索：EACON ORCASTRA upgrades and mining AI agent: deployment and planning notes for engineers Geomechanics.io"
       ],
       "metrics_cited": [],
-      "stance": "bullish",
+      "stance": "neutral",
       "is_ai_summarized": false
     },
     {
@@ -843,24 +1117,24 @@
       "is_ai_summarized": false
     },
     {
-      "id": "bc23e20e6372daee",
+      "id": "f4a1693cde6c247e",
       "camp": "mining_china",
       "source_id": "cn_smart_mining_industry",
       "source_name": "中国智能矿山与无人矿卡",
       "short_name": "中国矿山",
-      "title": "国家矿山安监局答海报新闻：培育和开放“智慧矿山建设”场景，推动人工智能等新技术落地 - 海报新闻",
-      "title_zh": "国家矿山安监局答海报新闻：培育和开放“智慧矿山建设”场景，推动人工智能等新技术落地 - 海报新闻",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5NYTBQd3NMNjZxOVBUQ0FCdUViV3RZdTBZQUl5WEgtVTVodVB3OFhyYlJvc21ZMW9Oc0JzQ2o5WV9zWWJyQVBPLWd1VXBPME0",
+      "title": "培育和开放“智慧矿山建设”场景，推动人工智能等新技术落地 - 海报新闻",
+      "title_zh": "培育和开放“智慧矿山建设”场景，推动人工智能等新技术落地 - 海报新闻",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9oNzJhd21Nc2Q0X2Q0MEY0ZGRiZXlFblRCWGlSLThjNEthOVpLUm82U0ZFU1V0Y3JlNGdWZUpKNms5U2hSYjlQM3RWYUdLWEc5",
       "published_at": "2026-11-27T11:52:00Z",
-      "raw_snippet": "国家矿山安监局答海报新闻：培育和开放“智慧矿山建设”场景，推动人工智能等新技术落地 海报新闻",
+      "raw_snippet": "培育和开放“智慧矿山建设”场景，推动人工智能等新技术落地 海报新闻",
       "topics": [
         "智能矿山"
       ],
-      "summary_zh": "国家矿山安监局答海报新闻：培育和开放“智慧矿山建设”场景，推动人工智能等新技术落地 海报新闻",
+      "summary_zh": "培育和开放“智慧矿山建设”场景，推动人工智能等新技术落地 海报新闻",
       "key_points": [
         "来源口径：中国智能矿山与无人矿卡 · 智能矿山",
         "信号属性：中性跟踪观察",
-        "核心要点：国家矿山安监局答海报新闻：培育和开放“智慧矿山建设”场景，推动人工智能等新技术落地 海报新闻"
+        "核心要点：培育和开放“智慧矿山建设”场景，推动人工智能等新技术落地 海报新闻"
       ],
       "metrics_cited": [],
       "stance": "neutral",
@@ -1051,49 +1325,96 @@
       "is_ai_summarized": false
     },
     {
-      "id": "54a100a6e5d1d3fd",
+      "id": "e67c4bccc7da6dda",
       "camp": "china_official",
-      "source_id": "cctv_finance_rss",
-      "source_name": "央视财经宏观",
-      "short_name": "央视财经",
-      "title": "打造消费新优势 “雄厚产业基础+完备产供链”筑牢首发经济“护城河”",
-      "title_zh": "打造消费新优势 “雄厚产业基础+完备产供链”筑牢首发经济“护城河”",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE83WWhrb3FrWnFlOVh3cmdRUVZodm16clpyUEZGTlVoSEZxSFJOZnZwa09Bb3R4MXdzT3ZSWFFxYzI4dEZBZ0tUOWk1b3BsM1lzcHdQWHg3NmZFSTZBd29TNmxzcTBnMEJISExxOFVOOUVIU0FJXzFiTw",
-      "published_at": "2026-11-27T03:29:08Z",
-      "raw_snippet": "央视网",
+      "source_id": "china_stats_pboc",
+      "source_name": "国家统计局 / 央行",
+      "short_name": "统计局/央行",
+      "title": "党建聚合力统计助发展",
+      "title_zh": "党建聚合力统计助发展",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPNHdneXllS0dESk1BSU02NFBFOUFCWW8yZm9YYVk4YjA5emFieTFVY2ozWEtDOTFrdkItT1hZU3RKRERfbEVzUzMwU293Y1lrN0JqMURNc3hla29wVXRieGVpWHRZT2hoVGZVVkVxZERPaTg5VHdiQTNqeFBkVE5iMVpoZy1zR0JWbFE",
+      "published_at": "2026-11-27T03:11:11Z",
+      "raw_snippet": "国家统计局",
       "topics": [
         "宏观与增长"
       ],
-      "summary_zh": "央视网",
+      "summary_zh": "国家统计局",
       "key_points": [
-        "来源口径：央视财经宏观 · 宏观与增长",
-        "信号属性：中性跟踪观察",
-        "核心要点：央视网"
+        "来源口径：国家统计局 / 央行 · 宏观与增长",
+        "信号属性：政策与官方数据口径",
+        "核心要点：国家统计局"
       ],
       "metrics_cited": [],
-      "stance": "neutral",
+      "stance": "policy",
       "is_ai_summarized": false
     },
     {
-      "id": "78a11682d7cb52aa",
+      "id": "bc927317055eed27",
       "camp": "china_official",
-      "source_id": "cctv_economy_jsonp",
-      "source_name": "央视网经济频道",
-      "short_name": "央视经济",
-      "title": "国际科技创新中心指数2026发布 北京首次跃升全球第二",
-      "title_zh": "国际科技创新中心指数2026发布 北京首次跃升全球第二",
-      "url": "https://jingji.cctv.com/2026/11/27/ARTI5Mkj1EQJG6l0apVdT9ih261126.shtml",
-      "published_at": "2026-11-27T02:46:01Z",
-      "raw_snippet": "记者从2026科技创新中心与科研城市论坛获悉，《国际科技创新中心指数2026》（GIHI2026）正式发布，旧金山—圣何塞蝉联第一，北京首次跃升全球第二。",
+      "source_id": "china_stats_pboc",
+      "source_name": "国家统计局 / 央行",
+      "short_name": "统计局/央行",
+      "title": "标准研制加速冲刺，6G还有多远",
+      "title_zh": "标准研制加速冲刺，6G还有多远",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPcFBfOWllQzJqeENvRUowZjFfVHFKU2dxY3V3bVhmS1g3ZkgzLWJRZURHb1V6UnRZbW1PS0otdUllX2l1QmhjZnhRNW9UWVBjYlJGZ2Y4TVNtdzR5R3ZzVTBTNzAtT0IxSFE3YWhJVC1HWTV0VHVCQjhwU2lGRUs4UkJjelQ5ajM2eXc",
+      "published_at": "2026-11-27T03:08:33Z",
+      "raw_snippet": "国家统计局",
       "topics": [
-        "AI与科技",
-        "地缘与贸易"
+        "宏观与增长"
       ],
-      "summary_zh": "记者从2026科技创新中心与科研城市论坛获悉，《国际科技创新中心指数2026》（GIHI2026）正式发布，旧金山—圣何塞蝉联第一，北京首次跃升全球第二。",
+      "summary_zh": "国家统计局",
       "key_points": [
-        "来源口径：央视网经济频道 · AI与科技、地缘与贸易",
+        "来源口径：国家统计局 / 央行 · 宏观与增长",
         "信号属性：政策与官方数据口径",
-        "核心要点：记者从2026科技创新中心与科研城市论坛获悉，《国际科技创新中心指数2026》（GIHI2026）正式发布，旧金山—圣何塞蝉联第一，北京首次跃升全球第二。"
+        "核心要点：国家统计局"
+      ],
+      "metrics_cited": [],
+      "stance": "policy",
+      "is_ai_summarized": false
+    },
+    {
+      "id": "888d4941ba6054e3",
+      "camp": "china_official",
+      "source_id": "china_stats_pboc",
+      "source_name": "国家统计局 / 央行",
+      "short_name": "统计局/央行",
+      "title": "调查人的冬日剪影",
+      "title_zh": "调查人的冬日剪影",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNeXFwOUt4TU4zdlgxczZJdFYyQ1FPaDB5Z3c5djY3RXlBNUZjeFllZ3NVRkhDTTdJNFdHV2FOM1VNRFNkblhPNHAyY3Y2QXNRVzR3eTR5QnRCNUFDUXZuc0pQX2NDclhSSlV0aEdhbFBLNVE3RV9OVlh5MTg3ajNuNzBLNG5ldjEzWHc",
+      "published_at": "2026-11-27T03:08:16Z",
+      "raw_snippet": "国家统计局",
+      "topics": [
+        "宏观与增长"
+      ],
+      "summary_zh": "国家统计局",
+      "key_points": [
+        "来源口径：国家统计局 / 央行 · 宏观与增长",
+        "信号属性：政策与官方数据口径",
+        "核心要点：国家统计局"
+      ],
+      "metrics_cited": [],
+      "stance": "policy",
+      "is_ai_summarized": false
+    },
+    {
+      "id": "7818d16dd3c4246b",
+      "camp": "china_official",
+      "source_id": "china_stats_pboc",
+      "source_name": "国家统计局 / 央行",
+      "short_name": "统计局/央行",
+      "title": "构筑新优势释放新活力",
+      "title_zh": "构筑新优势释放新活力",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQM1N0SXdQaTBhbFp4YnZpU1VDZm1SNGxERWFrRWJLeWNodFpHWE1rYXc2VG5RZGxtQ2dpSGtMRWN5MUx5YTJiZ3BUeS13d0M2RUlfbW1CQ0kxVERnU3R1THhwV3Zrc1FYTW9pR1RWT1JrT29xUkNXQ2JmcDJYQ0NGdkhyU1Vodk0tWHc",
+      "published_at": "2026-11-27T03:07:58Z",
+      "raw_snippet": "国家统计局",
+      "topics": [
+        "宏观与增长"
+      ],
+      "summary_zh": "国家统计局",
+      "key_points": [
+        "来源口径：国家统计局 / 央行 · 宏观与增长",
+        "信号属性：政策与官方数据口径",
+        "核心要点：国家统计局"
       ],
       "metrics_cited": [],
       "stance": "policy",
@@ -1151,31 +1472,6 @@
       "is_ai_summarized": false
     },
     {
-      "id": "0c09e9cfd4093698",
-      "camp": "china_official",
-      "source_id": "cctv_economy_jsonp",
-      "source_name": "央视网经济频道",
-      "short_name": "央视经济",
-      "title": "中国经济看“新”丨人工智能训练师走俏，具身智能产业“解锁”新图景",
-      "title_zh": "中国经济看“新”丨人工智能训练师走俏，具身智能产业“解锁”新图景",
-      "url": "https://jingji.cctv.com/2026/11/26/ARTIswj2zeAST5w42HPqcXWF261126.shtml",
-      "published_at": "2026-11-26T21:38:21Z",
-      "raw_snippet": "机器人缓缓抬起手臂，一点点伸向货架上的目标商品，手指灵活开合、稳稳捏住，最后收回手臂、打开手指，将货物放入购物篮中……记者见到22岁的李必修时，他正通过手柄遥控一台人形机器人做动作，两“人”十分默契。",
-      "topics": [
-        "宏观与增长",
-        "AI与科技"
-      ],
-      "summary_zh": "机器人缓缓抬起手臂，一点点伸向货架上的目标商品，手指灵活开合、稳稳捏住，最后收回手臂、打开手指，将货物放入购物篮中……记者见到22岁的李必修时，他正通过手柄遥控一台人形机器人做动作，两“人”十分默契。",
-      "key_points": [
-        "来源口径：央视网经济频道 · 宏观与增长、AI与科技",
-        "信号属性：中性跟踪观察",
-        "核心要点：机器人缓缓抬起手臂，一点点伸向货架上的目标商品，手指灵活开合、稳稳捏住，最后收回手臂、打开手指，将货物放入购物篮中……记者见到22岁的李必修时，他正通过手柄遥控一台人形机器人做动作，两“人”十分默契。"
-      ],
-      "metrics_cited": [],
-      "stance": "neutral",
-      "is_ai_summarized": false
-    },
-    {
       "id": "13ec2e46e9d26871",
       "camp": "mining_global",
       "source_id": "global_smart_mining",
@@ -1197,30 +1493,6 @@
       ],
       "metrics_cited": [],
       "stance": "neutral",
-      "is_ai_summarized": false
-    },
-    {
-      "id": "e8c5d5ed27cd3b6b",
-      "camp": "china_official",
-      "source_id": "cctv_finance_rss",
-      "source_name": "央视财经宏观",
-      "short_name": "央视财经",
-      "title": "第十八届猎车发展年会发布报告显示：用户体验正成为衡量汽车智能化水平重要标准",
-      "title_zh": "第十八届猎车发展年会发布报告显示：用户体验正成为衡量汽车智能化水平重要标准",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE54VFVZWTNFWTlDem5JejJ1U1VpTzRFVWVsX3hMX3VGV0gyZVllUS1veWZEMjg5aXBiVXhJVHdWLUpDX1BrSS1qa3M2S29TeHA5c01CQk5GaUJEOVpBbmtjQUNPb05PaWtpcGQyLXFKbFZ6TWRYNWlVTw",
-      "published_at": "2026-11-26T15:36:43Z",
-      "raw_snippet": "央视网",
-      "topics": [
-        "AI与科技"
-      ],
-      "summary_zh": "央视网",
-      "key_points": [
-        "来源口径：央视财经宏观 · AI与科技",
-        "信号属性：政策与官方数据口径",
-        "核心要点：央视网"
-      ],
-      "metrics_cited": [],
-      "stance": "policy",
       "is_ai_summarized": false
     },
     {
@@ -1248,51 +1520,27 @@
       "is_ai_summarized": false
     },
     {
-      "id": "85bc0c7e4defa7c0",
+      "id": "f9d36e754a8ccf3e",
       "camp": "china_official",
-      "source_id": "cctv_economy_jsonp",
-      "source_name": "央视网经济频道",
-      "short_name": "央视经济",
-      "title": "商务部等8部门印发《服务贸易发展“十五五”规划》",
-      "title_zh": "商务部等8部门印发《服务贸易发展“十五五”规划》",
-      "url": "https://jingji.cctv.com/2026/11/26/ARTIMzm1WLvujFO3bSWoNnI1261126.shtml",
-      "published_at": "2026-11-26T10:17:20Z",
-      "raw_snippet": "到2035年，全面形成服务贸易高质量发展格局，创新能力和开放水平大幅提升，我国服务贸易发展规模和国际竞争力稳居全球前列，对建成贸易强国和社会主义现代化建设的战略支撑和综合贡献进一步增强。",
+      "source_id": "cctv_finance_rss",
+      "source_name": "央视财经宏观",
+      "short_name": "央视财经",
+      "title": "共话抹茶新机遇 聚力产业国际化 ——2026首届抹茶产业国际商贸合作会成功举办",
+      "title_zh": "共话抹茶新机遇 聚力产业国际化 ——2026首届抹茶产业国际商贸合作会成功举办",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB5TVZlcEVxOHg1VW10elJUZHpZLUNxZFY1UjRJQWRkcjZkRXZCcmNpeVRkRkNab1R1RHhvY1lHN1FJZVQ4cEFZT0Fjd2dkUEhIRWg2dzJRWGRLODR0eTlMSlo0VkJOYzlFc2hvWVR0V3loSmtQYTIzRkZn",
+      "published_at": "2026-11-26T08:39:00Z",
+      "raw_snippet": "央视网",
       "topics": [
         "地缘与贸易"
       ],
-      "summary_zh": "到2035年，全面形成服务贸易高质量发展格局，创新能力和开放水平大幅提升，我国服务贸易发展规模和国际竞争力稳居全球前列，对建成贸易强国和社会主义现代化建设的战略支撑和综合贡献进一步增强。",
+      "summary_zh": "央视网",
       "key_points": [
-        "来源口径：央视网经济频道 · 地缘与贸易",
+        "来源口径：央视财经宏观 · 地缘与贸易",
         "信号属性：中性跟踪观察",
-        "核心要点：到2035年，全面形成服务贸易高质量发展格局，创新能力和开放水平大幅提升，我国服务贸易发展规模和国际竞争力稳居全球前列，对建成贸易强国和社会主义现代化建设的战略支撑和综合贡献进一步增强。"
+        "核心要点：央视网"
       ],
       "metrics_cited": [],
       "stance": "neutral",
-      "is_ai_summarized": false
-    },
-    {
-      "id": "c8287b7ebab769ff",
-      "camp": "china_official",
-      "source_id": "cctv_economy_jsonp",
-      "source_name": "央视网经济频道",
-      "short_name": "央视经济",
-      "title": "中国消费者协会发布25款儿童书包比较试验结果",
-      "title_zh": "中国消费者协会发布25款儿童书包比较试验结果",
-      "url": "https://jingji.cctv.com/2026/11/26/ARTIwdJNY17VmY88uL8Lhjpn261126.shtml",
-      "published_at": "2026-11-26T10:14:43Z",
-      "raw_snippet": "儿童书包是中小学生日常上学必备用品，其质量安全、结构设计、背负性能、材质环保性直接关系儿童骨骼健康发育、身体舒适感与使用安全。当前儿童书包市场品牌繁多、款式丰富、价格跨度大，产品质量参差不齐，存在一定安全与使用隐患。为给家长提供科学选购参考，推动行业规范提质，中国消费者协会开展了25款儿童书包比较试验。测试工作委托中联品检（北京）检验技术有限公司完成。",
-      "topics": [
-        "宏观与增长"
-      ],
-      "summary_zh": "儿童书包是中小学生日常上学必备用品，其质量安全、结构设计、背负性能、材质环保性直接关系儿童骨骼健康发育、身体舒适感与使用安全。当前儿童书包市场品牌繁多、款式丰富、价格跨度大，产品质量参差不齐，存在一定安全与使用隐患。为给家长提供科学选购参考，推动行业规范提质，中国消费者协会开展了25款儿童书包比较试验。测试工作委托中联品检（北京）检验技术有限公司完成。",
-      "key_points": [
-        "来源口径：央视网经济频道 · 宏观与增长",
-        "信号属性：政策与官方数据口径",
-        "核心要点：儿童书包是中小学生日常上学必备用品，其质量安全、结构设计、背负性能、材质环保性直接关系儿童骨骼健康发育、身体舒适感与使用安全。当前儿童书包市场品牌繁多、款式丰富、价格跨度大，产品质量参差不齐，存在一定安全与使用隐患。为给家长提供科学选购参考，推动行业规范提质，中国消费者协会开展了"
-      ],
-      "metrics_cited": [],
-      "stance": "policy",
       "is_ai_summarized": false
     },
     {
@@ -1344,51 +1592,27 @@
       "is_ai_summarized": false
     },
     {
-      "id": "bbf41f40a743d9bf",
+      "id": "15b75eb0388ff549",
       "camp": "china_official",
-      "source_id": "cctv_economy_jsonp",
-      "source_name": "央视网经济频道",
-      "short_name": "央视经济",
-      "title": "雄安高新区OPC科创社区成立 首批11家企业入驻",
-      "title_zh": "雄安高新区OPC科创社区成立 首批11家企业入驻",
-      "url": "https://jingji.cctv.com/2026/11/25/ARTIaC4bjR7SyHHYlUctgl3M261125.shtml",
-      "published_at": "2026-11-25T21:01:31Z",
-      "raw_snippet": "由雄安高新区管委会与雄安新区中关村科技园联合打造的“雄安高新区OPC科创社区”正式运营，11家OPC企业集中入驻。",
-      "topics": [
-        "AI与科技"
-      ],
-      "summary_zh": "由雄安高新区管委会与雄安新区中关村科技园联合打造的“雄安高新区OPC科创社区”正式运营，11家OPC企业集中入驻。",
-      "key_points": [
-        "来源口径：央视网经济频道 · AI与科技",
-        "信号属性：中性跟踪观察",
-        "核心要点：由雄安高新区管委会与雄安新区中关村科技园联合打造的“雄安高新区OPC科创社区”正式运营，11家OPC企业集中入驻。"
-      ],
-      "metrics_cited": [],
-      "stance": "neutral",
-      "is_ai_summarized": false
-    },
-    {
-      "id": "49d38ed983f24f84",
-      "camp": "china_official",
-      "source_id": "cctv_economy_jsonp",
-      "source_name": "央视网经济频道",
-      "short_name": "央视经济",
-      "title": "广东台山核电项目3号机组主体工程开工",
-      "title_zh": "广东台山核电项目3号机组主体工程开工",
-      "url": "https://jingji.cctv.com/2026/11/25/ARTIs3AjF0xyNkdwWBq2rTaY261125.shtml",
-      "published_at": "2026-11-25T20:57:03Z",
-      "raw_snippet": "25日，中广核广东台山核电项目3号机组开始核岛第一罐混凝土浇筑，标志着该机组主体工程正式开工，项目二期工程开始进入建设阶段。",
+      "source_id": "china_stats_pboc",
+      "source_name": "国家统计局 / 央行",
+      "short_name": "统计局/央行",
+      "title": "中国信息报2026年11月26日（第8182期）",
+      "title_zh": "中国信息报2026年11月26日（第8182期）",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQRktoV3NzczhJRGNQVXBQVjJzaTNEQVF5cVpUckR3V1h0eURWOEp4LUtzMXdkdHlERjAxTkNma0o0ZE1kMHJFN0JodWJfMVpKMmhuNHlFZjRNbVhvbllNU1ZENDRNRkhRcURPTTYyUzhEb2l4QTc0d242ZjV6T0lCRHRTSTc",
+      "published_at": "2026-11-26T00:49:00Z",
+      "raw_snippet": "国家统计局",
       "topics": [
         "宏观与增长"
       ],
-      "summary_zh": "25日，中广核广东台山核电项目3号机组开始核岛第一罐混凝土浇筑，标志着该机组主体工程正式开工，项目二期工程开始进入建设阶段。",
+      "summary_zh": "国家统计局",
       "key_points": [
-        "来源口径：央视网经济频道 · 宏观与增长",
-        "信号属性：中性跟踪观察",
-        "核心要点：25日，中广核广东台山核电项目3号机组开始核岛第一罐混凝土浇筑，标志着该机组主体工程正式开工，项目二期工程开始进入建设阶段。"
+        "来源口径：国家统计局 / 央行 · 宏观与增长",
+        "信号属性：政策与官方数据口径",
+        "核心要点：国家统计局"
       ],
       "metrics_cited": [],
-      "stance": "neutral",
+      "stance": "policy",
       "is_ai_summarized": false
     },
     {
@@ -1400,7 +1624,7 @@
       "title": "How Hedge Funds Are Navigating Stock Market Volatility",
       "title_zh": "[高盛] How Hedge Funds Are Navigating Stock Market Volatility",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZ0lYelJOWGtLVldWQ3VoUXQwVDRGaW5uWHhRSkp5VlhtYUNmMVF1eHRqVmZSWndkSFBfcUlxeHBuRzg4R0dQTkdFS1U0aEl0UkRPUUpnSHB5c0JfR09RQnMzWXNzeUVzd2E1aEItU2gyOFpXcHpPaWZGSlpOZHZzQm9YQk1zMFRyN3JETl9STUlOUVJtQlF6cHNPemtrOTloR2F2Nmw2NA",
-      "published_at": "2026-11-25T19:01:13Z",
+      "published_at": "2026-11-25T14:49:35Z",
       "raw_snippet": "Goldman Sachs",
       "topics": [
         "股市与资产配置"
@@ -1416,27 +1640,27 @@
       "is_ai_summarized": false
     },
     {
-      "id": "f69ea3fcdd1d1c0b",
-      "camp": "china_official",
-      "source_id": "cctv_economy_jsonp",
-      "source_name": "央视网经济频道",
-      "short_name": "央视经济",
-      "title": "新动能是一步一步闯出来的（经济新方位·八大重点任务看落实）",
-      "title_zh": "新动能是一步一步闯出来的（经济新方位·八大重点任务看落实）",
-      "url": "https://news.cctv.com/2026/11/25/ARTIrMtpUuIpHjkRBFbR9Gfw261125.shtml",
-      "published_at": "2026-11-25T18:43:36Z",
-      "raw_snippet": "2026年的中国经济，一个“新”字，格外亮眼。一年来，围绕“坚持创新驱动，加紧培育壮大新动能”重点任务，各项部署落地见效，新产业蓬勃壮大、新需求拔节生长、新旧动能转换扎实推进，高质量发展动能澎湃。",
+      "id": "b4c2c87789fcd1a5",
+      "camp": "mining_global",
+      "source_id": "global_mining_reports",
+      "source_name": "国际矿业咨询研报 (McKinsey/Deloitte/PwC/IEA)",
+      "short_name": "国际矿业研报",
+      "title": "Mining orgs take bolder stance on human-agentic workforce - Insights2Action",
+      "title_zh": "[国际矿业研报] Mining orgs take bolder stance on human-agentic workforce - Insights2Action",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNX1FZMGljeXJKaFFPRmhfQnA5Q0M3ZGR5bl9GVktFMF9IVkZ3d1hlX09lUFJhdEpGOEZselgxOXVnODJDaV9EanNIUjdvMWN4OUxtdFdQc3JxRk5vSVhGYml1M1l4ZkcxdFRlMU5YcHE0LTBCWDdLTVB2Zk1HOURCTWRpaGlLZjQ4QnVRaWdYZ2R4aExYRHRIVnFKNnFleEYtUDlWZEJsOWc4VjdDYnl5ZVQyNUdCZXpOMVE",
+      "published_at": "2026-11-25T08:00:00Z",
+      "raw_snippet": "Mining orgs take bolder stance on human-agentic workforce Insights2Action",
       "topics": [
-        "宏观与增长"
+        "智能矿山"
       ],
-      "summary_zh": "2026年的中国经济，一个“新”字，格外亮眼。一年来，围绕“坚持创新驱动，加紧培育壮大新动能”重点任务，各项部署落地见效，新产业蓬勃壮大、新需求拔节生长、新旧动能转换扎实推进，高质量发展动能澎湃。",
+      "summary_zh": "国际矿业咨询研报 (McKinsey/Deloitte/PwC/IEA)聚焦「智能矿山」，倾向中性跟踪观察。原文摘要：Mining orgs take bolder stance on human-agentic workforce Insights2Action",
       "key_points": [
-        "来源口径：央视网经济频道 · 宏观与增长",
-        "信号属性：政策与官方数据口径",
-        "核心要点：2026年的中国经济，一个“新”字，格外亮眼。一年来，围绕“坚持创新驱动，加紧培育壮大新动能”重点任务，各项部署落地见效，新产业蓬勃壮大、新需求拔节生长、新旧动能转换扎实推进，高质量发展动能澎湃。"
+        "机构与主题：国际矿业咨询研报 (McKinsey/Deloitte/PwC/IEA) · 智能矿山",
+        "核心立场：中性跟踪观察",
+        "原文核心线索：Mining orgs take bolder stance on human-agentic workforce Insights2Action"
       ],
       "metrics_cited": [],
-      "stance": "policy",
+      "stance": "neutral",
       "is_ai_summarized": false
     },
     {
@@ -1633,27 +1857,51 @@
       "is_ai_summarized": false
     },
     {
-      "id": "981168640cd2888a",
-      "camp": "mining_global",
-      "source_id": "global_smart_mining",
-      "source_name": "全球智能矿山前沿",
-      "short_name": "全球矿业",
-      "title": "Connected Mining IoT Deployments to Double to 3.1 Million by 2030 - IoT Business News",
-      "title_zh": "[全球矿业] Connected Mining IoT Deployments to Double to 3.1 Million by 2030 - IoT Business News",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWDlKN25iOHV1T0hmNTdfQWV2QmZhd3c3TXJOZHFMT0ROY2M5b2VOTmhPY0hlcGdzRUJqSlBvN2ozVElYUVpOS0pPV2lfVGl2d2tGWlNZMlZ2ak8zeHgwNDhzcUEySDBKYndvUFFaai1PS0RmRElackRseks1Tm0yaGQ4ZzYzaWtnTjV0WDF0TVQwMWF4d1Nnbk85Ui1ESzNJQjVPdjhIUDg",
-      "published_at": "2026-11-24T12:32:24Z",
-      "raw_snippet": "Connected Mining IoT Deployments to Double to 3.1 Million by 2030 IoT Business News",
+      "id": "6da406f99d7ad6ca",
+      "camp": "china_official",
+      "source_id": "china_stats_pboc",
+      "source_name": "国家统计局 / 央行",
+      "short_name": "统计局/央行",
+      "title": "墨香常相伴",
+      "title_zh": "墨香常相伴",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMEY4cFh1VjZoRzJKcVVjb0Q5RTNyMHFFTmJpbkxQNWZkRmlod0dGTWJKS3F0YV9OQ05OUmItcHFaMlROYnFtRDRfRG1uVUU1OS1sQm5LWXBuZWd5UzlOU2w5VkdDd0RiTy1VNjBibXBDV09BN3FRaTZiVzBBNmtLa3NGVEFEMm1uTUE",
+      "published_at": "2026-11-24T02:44:14Z",
+      "raw_snippet": "国家统计局",
       "topics": [
-        "智能矿山"
+        "宏观与增长"
       ],
-      "summary_zh": "全球智能矿山前沿聚焦「智能矿山」，倾向中性跟踪观察。原文摘要：Connected Mining IoT Deployments to Double to 3.1 Million by 2030 IoT Business News",
+      "summary_zh": "国家统计局",
       "key_points": [
-        "机构与主题：全球智能矿山前沿 · 智能矿山",
-        "核心立场：中性跟踪观察",
-        "原文核心线索：Connected Mining IoT Deployments to Double to 3.1 Million by 2030 IoT Business News"
+        "来源口径：国家统计局 / 央行 · 宏观与增长",
+        "信号属性：政策与官方数据口径",
+        "核心要点：国家统计局"
       ],
       "metrics_cited": [],
-      "stance": "neutral",
+      "stance": "policy",
+      "is_ai_summarized": false
+    },
+    {
+      "id": "e3249fe39b30ded5",
+      "camp": "china_official",
+      "source_id": "china_stats_pboc",
+      "source_name": "国家统计局 / 央行",
+      "short_name": "统计局/央行",
+      "title": "以廉风护统风",
+      "title_zh": "以廉风护统风",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQQi1mcXJHQUF3YV9wcGhjdDdESUVKX0NSNVhPU29ibUNoRXJkLTZmX0JUcHV3LWZ2RkxPUFFCWFBScGVWVWdQX1JmVi1ySm4yeGRNbVhlRUJkWFFDRkhsNHVqQWlENkRtRE91T2QzNDdqaW1iQUlsVHlVczhkNmVnLWFTOURWVlNYR0E",
+      "published_at": "2026-11-24T02:43:14Z",
+      "raw_snippet": "国家统计局",
+      "topics": [
+        "宏观与增长"
+      ],
+      "summary_zh": "国家统计局",
+      "key_points": [
+        "来源口径：国家统计局 / 央行 · 宏观与增长",
+        "信号属性：政策与官方数据口径",
+        "核心要点：国家统计局"
+      ],
+      "metrics_cited": [],
+      "stance": "policy",
       "is_ai_summarized": false
     },
     {
@@ -1691,30 +1939,6 @@
       "title_zh": "国家统计局近日向有关地区和部门反馈2026年常规统计督察意见",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA3MERlN0pUTmZuS0JmNFRJZWxJU1FudEJ1dzVMODVvUDNTUEN5N3pqaDRGNWxHSGJheFlkN0ZLZHpzMW1PZjhZRUZzVHUwNzhXLWZxV01JTFhQVkpqN0lEZGNEamg3dXFYZlFzYzhLUk0xeGtMbXc",
       "published_at": "2026-11-23T08:06:00Z",
-      "raw_snippet": "国家统计局",
-      "topics": [
-        "宏观与增长"
-      ],
-      "summary_zh": "国家统计局",
-      "key_points": [
-        "来源口径：国家统计局 / 央行 · 宏观与增长",
-        "信号属性：政策与官方数据口径",
-        "核心要点：国家统计局"
-      ],
-      "metrics_cited": [],
-      "stance": "policy",
-      "is_ai_summarized": false
-    },
-    {
-      "id": "24f3a26b2c732d7a",
-      "camp": "china_official",
-      "source_id": "china_stats_pboc",
-      "source_name": "国家统计局 / 央行",
-      "short_name": "统计局/央行",
-      "title": "国家统计局2026年常规统计督察第3统计督察组向广东省反馈统计督察意见",
-      "title_zh": "国家统计局2026年常规统计督察第3统计督察组向广东省反馈统计督察意见",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5DbG9TSVJ3ejg1RTFpQS0ybUl3azZ6ZDJmcUpoeWRBTHI3WlhIX2QzTkl1X0dHQ2laQ2xIYXNSVE5NVWhnUV9aaHZ6eWUxRjVjRHZTWVZ0MlNtbzVSNDhSMDV3dmRTYmN6NmNmQXpwY25wV3Iycmc",
-      "published_at": "2026-11-23T07:26:00Z",
       "raw_snippet": "国家统计局",
       "topics": [
         "宏观与增长"
@@ -1805,28 +2029,27 @@
       "is_ai_summarized": false
     },
     {
-      "id": "a150c70ae643a2fc",
-      "camp": "wall_street",
-      "source_id": "goldman_sachs",
-      "source_name": "高盛 Goldman Sachs",
-      "short_name": "高盛",
-      "title": "The Outlook for Retail Stocks as Black Friday Approaches",
-      "title_zh": "[高盛] The Outlook for Retail Stocks as Black Friday Approaches",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdFZaLTVKQkRnT1hDejhCbTVSeGRGczRtMVN6TTBFSjlwNGpLUy1tZy1jNC1PbkZUMXVkR2hhakp6OG1PbHV5TWFjX2tGWFp6Vnp6Zk5HVmZCNmxhX1pJUzVfWU1OYnhlbmU3SjJtX05PcDJiYVJrS09HWGQ5bjdvUWpSa09qcVJlRFVxN0xXWUs5eXVFNm1YQWVTNTZ1VlR3WXgzZkdwTm9qUQ",
-      "published_at": "2026-11-21T04:32:09Z",
-      "raw_snippet": "Goldman Sachs",
+      "id": "219f9fd1a9225099",
+      "camp": "china_official",
+      "source_id": "china_stats_pboc",
+      "source_name": "国家统计局 / 央行",
+      "short_name": "统计局/央行",
+      "title": "让南来之水更好惠民生促发展",
+      "title_zh": "让南来之水更好惠民生促发展",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOR0Y0ZmE0b0RLLUJ3VFdlMElzRXQ4ZW80cWdGdTY2YmRMREhxQmg2U1NqTkUzRThMem9BTTBydGY2eGdBTlIyQWpaX0lNZXdQOVZPZ0sxOUpRLUg4V3lPSWlUT2dnU3gzdHRuLVh3YVNsdEJZR2htQkdQRzFIa3FwUVBUS3c0cHFsVWc",
+      "published_at": "2026-11-21T08:00:00Z",
+      "raw_snippet": "国家统计局",
       "topics": [
-        "宏观与增长",
-        "股市与资产配置"
+        "宏观与增长"
       ],
-      "summary_zh": "高盛 Goldman Sachs聚焦「宏观与增长、股市与资产配置」，倾向中性跟踪观察。原文摘要：Goldman Sachs",
+      "summary_zh": "国家统计局",
       "key_points": [
-        "机构与主题：高盛 Goldman Sachs · 宏观与增长、股市与资产配置",
-        "核心立场：中性跟踪观察",
-        "原文核心线索：Goldman Sachs"
+        "来源口径：国家统计局 / 央行 · 宏观与增长",
+        "信号属性：政策与官方数据口径",
+        "核心要点：国家统计局"
       ],
       "metrics_cited": [],
-      "stance": "neutral",
+      "stance": "policy",
       "is_ai_summarized": false
     },
     {
@@ -1848,6 +2071,31 @@
         "来源口径：中国智能矿山与无人矿卡 · 智能矿山",
         "信号属性：中性跟踪观察",
         "核心要点：张家界理意：山地无人智慧矿山场景落地 新湖南"
+      ],
+      "metrics_cited": [],
+      "stance": "neutral",
+      "is_ai_summarized": false
+    },
+    {
+      "id": "a150c70ae643a2fc",
+      "camp": "wall_street",
+      "source_id": "goldman_sachs",
+      "source_name": "高盛 Goldman Sachs",
+      "short_name": "高盛",
+      "title": "The Outlook for Retail Stocks as Black Friday Approaches",
+      "title_zh": "[高盛] The Outlook for Retail Stocks as Black Friday Approaches",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdFZaLTVKQkRnT1hDejhCbTVSeGRGczRtMVN6TTBFSjlwNGpLUy1tZy1jNC1PbkZUMXVkR2hhakp6OG1PbHV5TWFjX2tGWFp6Vnp6Zk5HVmZCNmxhX1pJUzVfWU1OYnhlbmU3SjJtX05PcDJiYVJrS09HWGQ5bjdvUWpSa09qcVJlRFVxN0xXWUs5eXVFNm1YQWVTNTZ1VlR3WXgzZkdwTm9qUQ",
+      "published_at": "2026-11-20T08:00:00Z",
+      "raw_snippet": "Goldman Sachs",
+      "topics": [
+        "宏观与增长",
+        "股市与资产配置"
+      ],
+      "summary_zh": "高盛 Goldman Sachs聚焦「宏观与增长、股市与资产配置」，倾向中性跟踪观察。原文摘要：Goldman Sachs",
+      "key_points": [
+        "机构与主题：高盛 Goldman Sachs · 宏观与增长、股市与资产配置",
+        "核心立场：中性跟踪观察",
+        "原文核心线索：Goldman Sachs"
       ],
       "metrics_cited": [],
       "stance": "neutral",
@@ -1993,6 +2241,30 @@
         "机构与主题：全球智能矿山前沿 · 智能矿山",
         "核心立场：中性跟踪观察",
         "原文核心线索：Tajikistan, US Discuss Mining, AI and Security Cooperation Caspian Post"
+      ],
+      "metrics_cited": [],
+      "stance": "neutral",
+      "is_ai_summarized": false
+    },
+    {
+      "id": "0543137b6903ec6a",
+      "camp": "mining_global",
+      "source_id": "global_smart_mining",
+      "source_name": "全球智能矿山前沿",
+      "short_name": "全球矿业",
+      "title": "Chinese firms unveil smart mining, tailings and electrification tech - Mining Magazine",
+      "title_zh": "[全球矿业] Chinese firms unveil smart mining, tailings and electrification tech - Mining Magazine",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPX3IwTXNZc1pWOGFmLV8zbkhLcmpsaVNfY25qRVRGQzJaVEpJNWVJa3hUTlVDVzk0dGdyZ0hVYnBlRzdnMk12TmVvRlZsZHpZSEt4OE9ISFcxcUppdk9LRUNhVXNaM01ra3l2QlhmRllDMnNrOGRKM20tTXY4dlBiZjQtT2lpUVJad2xMWmVQX2hGaWRkb1pFRVc2LTNQeVB6SEt0U1duUjZVQTNfaGk0ZzFnYTdDZ010eFpiU3lWOA",
+      "published_at": "2026-11-18T11:39:20Z",
+      "raw_snippet": "Chinese firms unveil smart mining, tailings and electrification tech Mining Magazine",
+      "topics": [
+        "智能矿山"
+      ],
+      "summary_zh": "全球智能矿山前沿聚焦「智能矿山」，倾向中性跟踪观察。原文摘要：Chinese firms unveil smart mining, tailings and electrification tech Mining Magazine",
+      "key_points": [
+        "机构与主题：全球智能矿山前沿 · 智能矿山",
+        "核心立场：中性跟踪观察",
+        "原文核心线索：Chinese firms unveil smart mining, tailings and electrification tech Mining Magazine"
       ],
       "metrics_cited": [],
       "stance": "neutral",
@@ -2168,30 +2440,6 @@
       "is_ai_summarized": false
     },
     {
-      "id": "320fef5cdda48192",
-      "camp": "mining_global",
-      "source_id": "global_mining_reports",
-      "source_name": "国际矿业咨询研报 (McKinsey/Deloitte/PwC/IEA)",
-      "short_name": "国际矿业研报",
-      "title": "Reimagined mining operations bring opportunity to the surface",
-      "title_zh": "[国际矿业研报] Reimagined mining operations bring opportunity to the surface",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQOVVxTGJXQjYtdmUxTHpqdkRISHpHc3FBeW01bWREaUh5YnQtZnY3NVBhMWJTOHU0blVfWk5TZHNldExlVDFoOG9jTHQyRG1mRnhUY1hvN2JfN0dyWUxzV2NVVWpsX202UUozRTI2X2stR1hZVlExOWxfSTZXVjFBUzIwR3diOTc2ZGQyNHBrNndPd0c0S2pBU0dwaFpBSGdpLV8zSlJwQzVPb1hlYmVadzB2cmlyb2s1NGF6djFDbw",
-      "published_at": "2026-11-17T08:00:00Z",
-      "raw_snippet": "Deloitte",
-      "topics": [
-        "智能矿山"
-      ],
-      "summary_zh": "国际矿业咨询研报 (McKinsey/Deloitte/PwC/IEA)聚焦「智能矿山」，倾向偏积极/关注机会。原文摘要：Deloitte",
-      "key_points": [
-        "机构与主题：国际矿业咨询研报 (McKinsey/Deloitte/PwC/IEA) · 智能矿山",
-        "核心立场：偏积极/关注机会",
-        "原文核心线索：Deloitte"
-      ],
-      "metrics_cited": [],
-      "stance": "bullish",
-      "is_ai_summarized": false
-    },
-    {
       "id": "a6c820a31b0a4a0f",
       "camp": "mining_china",
       "source_id": "cn_smart_mining_policy",
@@ -2213,6 +2461,30 @@
       ],
       "metrics_cited": [],
       "stance": "neutral",
+      "is_ai_summarized": false
+    },
+    {
+      "id": "4771cee7de61ee79",
+      "camp": "wall_street",
+      "source_id": "goldman_sachs",
+      "source_name": "高盛 Goldman Sachs",
+      "short_name": "高盛",
+      "title": "Global Macro Outlook: Steady Baseline, Downside Risks",
+      "title_zh": "[高盛] Global Macro Outlook: Steady Baseline, Downside Risks",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaUllN1FSYlhIRnY2ZmhhNzBBdEF5TWUyaXRWZ0stcTdwSFk3RWktSjhxZ0FVY1lhMDhYZFpHNXM2MVkzYWN5MXZNWk90TWdUUmRnZFVrdm9FekR0SkpPOWYxTFlmR1pxcjBwUEI2MFBkWGpGZHp1UkF6MVVoWnoyblhzRWY1NFdHX3hrS09iMm0xN2RpemdfaG9zOUlkS0pnUXpNZE9LeTZCeGtCdktmcQ",
+      "published_at": "2026-11-16T08:00:00Z",
+      "raw_snippet": "Goldman Sachs",
+      "topics": [
+        "宏观与增长"
+      ],
+      "summary_zh": "高盛 Goldman Sachs聚焦「宏观与增长」，倾向偏谨慎/提示风险。原文摘要：Goldman Sachs",
+      "key_points": [
+        "机构与主题：高盛 Goldman Sachs · 宏观与增长",
+        "核心立场：偏谨慎/提示风险",
+        "原文核心线索：Goldman Sachs"
+      ],
+      "metrics_cited": [],
+      "stance": "cautious",
       "is_ai_summarized": false
     },
     {
@@ -2263,108 +2535,6 @@
       ],
       "metrics_cited": [],
       "stance": "bullish",
-      "is_ai_summarized": false
-    },
-    {
-      "id": "60e1ef9d88c16146",
-      "camp": "china_official",
-      "source_id": "china_stats_pboc",
-      "source_name": "国家统计局 / 央行",
-      "short_name": "统计局/央行",
-      "title": "10月份国民经济运行总体平稳、向新向优",
-      "title_zh": "10月份国民经济运行总体平稳、向新向优",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9xMHZRbEdwdUE2cVRIT3FfU0pBcVV4OFo3QkNKRXMyaVluTEc0d1MxUi00eXlXaVR3bGU0OW9xSzJHcDNPeTZiQnRPOVRrckRuZWlLRG1hdFJSNUgzTUFMNmVqak45eUVYRnhVOEFvYw",
-      "published_at": "2026-11-16T08:00:00Z",
-      "raw_snippet": "国家统计局",
-      "topics": [
-        "宏观与增长"
-      ],
-      "summary_zh": "国家统计局",
-      "key_points": [
-        "来源口径：国家统计局 / 央行 · 宏观与增长",
-        "信号属性：政策与官方数据口径",
-        "核心要点：国家统计局"
-      ],
-      "metrics_cited": [],
-      "stance": "policy",
-      "is_ai_summarized": false
-    },
-    {
-      "id": "20e39576f9c696be",
-      "camp": "china_official",
-      "source_id": "china_stats_pboc",
-      "source_name": "国家统计局 / 央行",
-      "short_name": "统计局/央行",
-      "title": "2026年1—10月份全国固定资产投资基本情况",
-      "title_zh": "2026年1—10月份全国固定资产投资基本情况",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9QVkVXekQ1SmUwLThvRFlnRmpOdnY0WXFVTmY3SGZzZTVuc0hEUTNDUEx0OHh3TTVwV2NIRGQyMVZEcEVrLWEwMU4yZE5QX0lTc2huTlNyWlhnRlMxel9JUGplZmwwZEd5OVJoTFZEVQ",
-      "published_at": "2026-11-16T08:00:00Z",
-      "raw_snippet": "国家统计局",
-      "topics": [
-        "宏观与增长"
-      ],
-      "summary_zh": "国家统计局",
-      "key_points": [
-        "来源口径：国家统计局 / 央行 · 宏观与增长",
-        "信号属性：政策与官方数据口径",
-        "核心要点：国家统计局"
-      ],
-      "metrics_cited": [],
-      "stance": "policy",
-      "is_ai_summarized": false
-    },
-    {
-      "id": "65abc6cee197c5ec",
-      "camp": "china_official",
-      "source_id": "china_stats_pboc",
-      "source_name": "国家统计局 / 央行",
-      "short_name": "统计局/央行",
-      "title": "2026年10月份规模以上工业增加值增长4.8%",
-      "title_zh": "2026年10月份规模以上工业增加值增长4.8%",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE41VEpNWThyaVRldFZlNUdpOXlUVGFPYjRXWjRfWDIzZHVJR0h6TmU5NU83T2cwZVB5UTFkYnhlM1JVdVpJWkwyOEk4QkhVNWttTGpqVDQwUWlJcE9odVR6UG5jSDc3dFNCUjNzZ2E0UWNNLVk",
-      "published_at": "2026-11-16T08:00:00Z",
-      "raw_snippet": "国家统计局",
-      "topics": [
-        "宏观与增长"
-      ],
-      "summary_zh": "国家统计局 披露关键数据：4.8%。",
-      "key_points": [
-        "来源口径：国家统计局 / 央行 · 宏观与增长",
-        "信号属性：政策与官方数据口径",
-        "核心要点：国家统计局",
-        "文中明确数字：4.8%"
-      ],
-      "metrics_cited": [
-        "4.8%"
-      ],
-      "stance": "policy",
-      "is_ai_summarized": false
-    },
-    {
-      "id": "e59d0ad9f4eba67a",
-      "camp": "china_official",
-      "source_id": "china_stats_pboc",
-      "source_name": "国家统计局 / 央行",
-      "short_name": "统计局/央行",
-      "title": "2026年1—10月份社会消费品零售总额增长1.0%",
-      "title_zh": "2026年1—10月份社会消费品零售总额增长1.0%",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBkQXV0YUxiVHlvczU4VURSVnNWcERfdzhPUFdqT0NFdG9sRERhYjRySUJqOE9UNWFmRkZ4S0ItWnhnNmtXLVJWN0hyc2lIc0xJVWMtMEVBaU9JbEpnTmp5Zy14a0V0ZE5TaE5wSXRleElsNGkz",
-      "published_at": "2026-11-16T08:00:00Z",
-      "raw_snippet": "国家统计局",
-      "topics": [
-        "宏观与增长"
-      ],
-      "summary_zh": "国家统计局 披露关键数据：1.0%。",
-      "key_points": [
-        "来源口径：国家统计局 / 央行 · 宏观与增长",
-        "信号属性：政策与官方数据口径",
-        "核心要点：国家统计局",
-        "文中明确数字：1.0%"
-      ],
-      "metrics_cited": [
-        "1.0%"
-      ],
-      "stance": "policy",
       "is_ai_summarized": false
     },
     {
@@ -2590,85 +2760,6 @@
       "is_ai_summarized": false
     },
     {
-      "id": "d86fe2b00a83ec21",
-      "camp": "china_official",
-      "source_id": "china_stats_pboc",
-      "source_name": "国家统计局 / 央行",
-      "short_name": "统计局/央行",
-      "title": "2026年10月份居民消费价格同比上涨0.7%",
-      "title_zh": "2026年10月份居民消费价格同比上涨0.7%",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5jeGxtMzlRTkVwLTN6N2tzX0hqX0E5ZDJDcFhqRTFGMmNKVTJxc3N6MWlURlc1eTRJSlg4Rjh4Z2wxNTJuaG8tOXdKX2R6VW5EQWtSWF9tai02bG94LUpHUV9YWnJ1dUFjSFF1ZTFxWQ",
-      "published_at": "2026-11-09T08:00:00Z",
-      "raw_snippet": "国家统计局",
-      "topics": [
-        "宏观与增长"
-      ],
-      "summary_zh": "国家统计局 披露关键数据：0.7%。",
-      "key_points": [
-        "来源口径：国家统计局 / 央行 · 宏观与增长",
-        "信号属性：政策与官方数据口径",
-        "核心要点：国家统计局",
-        "文中明确数字：0.7%"
-      ],
-      "metrics_cited": [
-        "0.7%"
-      ],
-      "stance": "policy",
-      "is_ai_summarized": false
-    },
-    {
-      "id": "60cec2ec36f39c23",
-      "camp": "china_official",
-      "source_id": "china_stats_pboc",
-      "source_name": "国家统计局 / 央行",
-      "short_name": "统计局/央行",
-      "title": "国家统计局城市司首席统计师董莉娟解读2026年10月份CPI和PPI数据",
-      "title_zh": "国家统计局城市司首席统计师董莉娟解读2026年10月份CPI和PPI数据",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE45MnlDZTJBblJqUHF2VEt3YjI2WFEwaGM4THBaZGhtR1hTcE9xYXp6SVZEQ1BjeElZVllEenNiYnpZTWF1a1FCZFAyQVB2R2tHbDQ1UlZjTUVzUG01TTVLV3JQVHBhblFkS0M0ckJpUQ",
-      "published_at": "2026-11-09T08:00:00Z",
-      "raw_snippet": "国家统计局",
-      "topics": [
-        "宏观与增长"
-      ],
-      "summary_zh": "国家统计局",
-      "key_points": [
-        "来源口径：国家统计局 / 央行 · 宏观与增长",
-        "信号属性：政策与官方数据口径",
-        "核心要点：国家统计局"
-      ],
-      "metrics_cited": [],
-      "stance": "policy",
-      "is_ai_summarized": false
-    },
-    {
-      "id": "3fabd45d656c3a36",
-      "camp": "china_official",
-      "source_id": "china_stats_pboc",
-      "source_name": "国家统计局 / 央行",
-      "short_name": "统计局/央行",
-      "title": "2026年10月份工业生产者出厂价格同比上涨5.7% 环比上涨0.7%",
-      "title_zh": "2026年10月份工业生产者出厂价格同比上涨5.7% 环比上涨0.7%",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ES0hvLWt1RGlJMy1sTlBiaTlXOVhRU0oxSXhqY3VtcXoxdnFCa0xfQ2xnR2pyUDJxREtDSE9rQ3Jsa1VmYUVNZjNLck96NENZM0dMV0ROWV91cGF6TFd5UV9SSmhRZGlfYklfZWFSZw",
-      "published_at": "2026-11-09T08:00:00Z",
-      "raw_snippet": "国家统计局",
-      "topics": [
-        "宏观与增长"
-      ],
-      "summary_zh": "国家统计局 披露关键数据：5.7%, 0.7%。",
-      "key_points": [
-        "来源口径：国家统计局 / 央行 · 宏观与增长",
-        "信号属性：政策与官方数据口径",
-        "核心要点：国家统计局",
-        "文中明确数字：5.7%, 0.7%"
-      ],
-      "metrics_cited": [
-        "5.7%",
-        "0.7%"
-      ],
-      "stance": "policy",
-      "is_ai_summarized": false
-    },
-    {
       "id": "70cfb7944239996b",
       "camp": "wall_street",
       "source_id": "goldman_sachs",
@@ -2690,31 +2781,6 @@
       ],
       "metrics_cited": [],
       "stance": "neutral",
-      "is_ai_summarized": false
-    },
-    {
-      "id": "cf1bef09ec714cbc",
-      "camp": "wall_street",
-      "source_id": "goldman_sachs",
-      "source_name": "高盛 Goldman Sachs",
-      "short_name": "高盛",
-      "title": "The US Midterms: Reshaping the Stock Market",
-      "title_zh": "[高盛] The US Midterms: Reshaping the Stock Market",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOX1Y3QmNOQnRfM09pdmIzZVJBb281bnMteFp6My1YRHFhcjVPbWdoSGljTkNyRDU2NXBybzBndUlrVFJKSkJHRkhfdzRDNjJzb1NlWUJxS1pDT1JvdUk1akZhS1ZUVksxQ2NtUE94bi02WnA0UVpfNDJOOHpEdWlScnZiUUpFVXRaNnE5V2FjelhPbGhkS2Vz",
-      "published_at": "2026-11-06T08:00:00Z",
-      "raw_snippet": "Goldman Sachs",
-      "topics": [
-        "股市与资产配置",
-        "地缘与贸易"
-      ],
-      "summary_zh": "高盛 Goldman Sachs聚焦「股市与资产配置、地缘与贸易」，倾向政策与官方数据口径。原文摘要：Goldman Sachs",
-      "key_points": [
-        "机构与主题：高盛 Goldman Sachs · 股市与资产配置、地缘与贸易",
-        "核心立场：政策与官方数据口径",
-        "原文核心线索：Goldman Sachs"
-      ],
-      "metrics_cited": [],
-      "stance": "policy",
       "is_ai_summarized": false
     },
     {
@@ -2910,30 +2976,6 @@
       "is_ai_summarized": false
     },
     {
-      "id": "819b27181848a65c",
-      "camp": "mining_global",
-      "source_id": "global_smart_mining",
-      "source_name": "全球智能矿山前沿",
-      "short_name": "全球矿业",
-      "title": "North Korean coal officials tour Chinese mining firm amid modernization drive - NK News",
-      "title_zh": "[全球矿业] North Korean coal officials tour Chinese mining firm amid modernization drive - NK News",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE04UVlsWXhwQ3U3YjZxNGdWSmNqekxFS1JmUTlVSG93UlR1SEZWUldOaVFFYUl5YWZlMXM0ZjZGVkZ5MjdaVzgw",
-      "published_at": "2026-11-02T08:00:00Z",
-      "raw_snippet": "North Korean coal officials tour Chinese mining firm amid modernization drive NK News",
-      "topics": [
-        "智能矿山"
-      ],
-      "summary_zh": "全球智能矿山前沿聚焦「智能矿山」，倾向中性跟踪观察。原文摘要：North Korean coal officials tour Chinese mining firm amid modernization drive NK News",
-      "key_points": [
-        "机构与主题：全球智能矿山前沿 · 智能矿山",
-        "核心立场：中性跟踪观察",
-        "原文核心线索：North Korean coal officials tour Chinese mining firm amid modernization drive NK News"
-      ],
-      "metrics_cited": [],
-      "stance": "neutral",
-      "is_ai_summarized": false
-    },
-    {
       "id": "a234d0d4ac79a161",
       "camp": "mining_china",
       "source_id": "cn_smart_mining_industry",
@@ -2952,78 +2994,6 @@
         "来源口径：中国智能矿山与无人矿卡 · 智能矿山",
         "信号属性：中性跟踪观察",
         "核心要点：内蒙古：智慧矿山开足马力 保障冬季能源供应 中新经纬"
-      ],
-      "metrics_cited": [],
-      "stance": "neutral",
-      "is_ai_summarized": false
-    },
-    {
-      "id": "3141cd833d14f121",
-      "camp": "china_official",
-      "source_id": "china_stats_pboc",
-      "source_name": "国家统计局 / 央行",
-      "short_name": "统计局/央行",
-      "title": "国家统计局服务业调查中心首席统计师霍丽慧解读2026年10月中国采购经理指数",
-      "title_zh": "国家统计局服务业调查中心首席统计师霍丽慧解读2026年10月中国采购经理指数",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9iZnFFdFZDRXQxY1V5QXM1SGZzamhBVUtMclpVNWJmLU1FbEZpVFctS1hFanNqNzJsb05tbzNoM3JlSkxtNXYyQjFEbGw2dzJ1NjRSU1dWZXd0UUh0RDh1aW1rdXptYk9UbjNKelJuVl9EWXM",
-      "published_at": "2026-10-31T07:00:00Z",
-      "raw_snippet": "国家统计局",
-      "topics": [
-        "宏观与增长"
-      ],
-      "summary_zh": "国家统计局",
-      "key_points": [
-        "来源口径：国家统计局 / 央行 · 宏观与增长",
-        "信号属性：政策与官方数据口径",
-        "核心要点：国家统计局"
-      ],
-      "metrics_cited": [],
-      "stance": "policy",
-      "is_ai_summarized": false
-    },
-    {
-      "id": "91e0c19b744e5c93",
-      "camp": "china_official",
-      "source_id": "china_stats_pboc",
-      "source_name": "国家统计局 / 央行",
-      "short_name": "统计局/央行",
-      "title": "2026年10月中国采购经理指数运行情况",
-      "title_zh": "2026年10月中国采购经理指数运行情况",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE56dVdDZ2ZuOTFqTkhaMkNiY1hPb3MtbklYYzh6a190a2lCcDMxN0haemNqTC1sTnN4TzFGWEhpdW1GeWpadjU2ZnJTbUtIMklIQldMLWs4dThvRkZycHROVTNUZlRMOHFXdVBIZm5TWQ",
-      "published_at": "2026-10-31T07:00:00Z",
-      "raw_snippet": "国家统计局",
-      "topics": [
-        "宏观与增长"
-      ],
-      "summary_zh": "国家统计局",
-      "key_points": [
-        "来源口径：国家统计局 / 央行 · 宏观与增长",
-        "信号属性：政策与官方数据口径",
-        "核心要点：国家统计局"
-      ],
-      "metrics_cited": [],
-      "stance": "policy",
-      "is_ai_summarized": false
-    },
-    {
-      "id": "5eddb4645c567992",
-      "camp": "mining_global",
-      "source_id": "global_mining_reports",
-      "source_name": "国际矿业咨询研报 (McKinsey/Deloitte/PwC/IEA)",
-      "short_name": "国际矿业研报",
-      "title": "Turning America’s dredged sediment from a disposal problem into a domestic asset",
-      "title_zh": "[国际矿业研报] Turning America’s dredged sediment from a disposal problem into a domestic asset",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSUFrOGk5OTFnV0pmdjN1dTd0TVE3RkRCekp5bHk3Tm42Wk5tc1FDRGROOWRDT2xra1pwemkwMEVQZ0Z3bGpma2lNNnFEYWc2a2d2YW43dVJKN1hQTmJFdTBvLXZtZXFkWVZJcEFva0tzVUtDcVhXeW9YbUhmcTNmWVJEZ2ljNS1jTFZySDFDbkhDbzIxOXg0cThtUWU3NVFxMWk4dFBPc1cxRTN1dzBNTnAtdw",
-      "published_at": "2026-10-30T07:00:00Z",
-      "raw_snippet": "Deloitte",
-      "topics": [
-        "智能矿山"
-      ],
-      "summary_zh": "国际矿业咨询研报 (McKinsey/Deloitte/PwC/IEA)聚焦「智能矿山」，倾向中性跟踪观察。原文摘要：Deloitte",
-      "key_points": [
-        "机构与主题：国际矿业咨询研报 (McKinsey/Deloitte/PwC/IEA) · 智能矿山",
-        "核心立场：中性跟踪观察",
-        "原文核心线索：Deloitte"
       ],
       "metrics_cited": [],
       "stance": "neutral",
@@ -3292,6 +3262,30 @@
       ],
       "metrics_cited": [],
       "stance": "neutral",
+      "is_ai_summarized": false
+    },
+    {
+      "id": "b32b73a42d37cae9",
+      "camp": "mining_global",
+      "source_id": "global_mining_reports",
+      "source_name": "国际矿业咨询研报 (McKinsey/Deloitte/PwC/IEA)",
+      "short_name": "国际矿业研报",
+      "title": "Private capital–fueled economic growth might be knocking on India’s doors soon",
+      "title_zh": "[国际矿业研报] Private capital–fueled economic growth might be knocking on India’s doors soon",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbVNEUF9teW9VSlNOTVBOOXNjbVkybkFnOTVDNkljbWpGTld4Z1BhS243VUhJcHJqMjh3UWJDRkQwYlhTam9fMzQwTTRuejFnMlJrUjNteUVmZE5LeUc4ODVPRHhFYVlQNGU4S3RwX1dKc01XTTB4VTR0STVNbVVMN0F5WndKRnNiSlpUcUlCV2pIY2ZiVUdBb09XMA",
+      "published_at": "2026-10-19T07:00:00Z",
+      "raw_snippet": "Deloitte",
+      "topics": [
+        "智能矿山"
+      ],
+      "summary_zh": "国际矿业咨询研报 (McKinsey/Deloitte/PwC/IEA)聚焦「智能矿山」，倾向偏积极/关注机会。原文摘要：Deloitte",
+      "key_points": [
+        "机构与主题：国际矿业咨询研报 (McKinsey/Deloitte/PwC/IEA) · 智能矿山",
+        "核心立场：偏积极/关注机会",
+        "原文核心线索：Deloitte"
+      ],
+      "metrics_cited": [],
+      "stance": "bullish",
       "is_ai_summarized": false
     },
     {
@@ -3683,30 +3677,6 @@
       "is_ai_summarized": false
     },
     {
-      "id": "71b30007eeffd5bb",
-      "camp": "mining_china",
-      "source_id": "cn_smart_mining_policy",
-      "source_name": "中国矿山安监与政策",
-      "short_name": "矿山政策",
-      "title": "智慧矿山“安”行：一座铁矿的无人革新",
-      "title_zh": "智慧矿山“安”行：一座铁矿的无人革新",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPYU1rYVd4TjhjQXJhYzNOYVc0UzVzX1RySWNWUm1YbkNmSUZfeU1tdFdhLUZHT25MeXJyOHIxWklib3V2V3pEM3BVVEhKZkhEZXlxcFZWVGFOcmRMN19waldVTGRUOE1DYndJeVNzMV9yX0luRHBnXzF1Vmg5akQyLWhaRXF0SHp4MFc5ZDh4dVhicXdfUmMwNE9R",
-      "published_at": "2026-06-10T07:00:00Z",
-      "raw_snippet": "新华网客户端",
-      "topics": [
-        "智能矿山"
-      ],
-      "summary_zh": "新华网客户端",
-      "key_points": [
-        "来源口径：中国矿山安监与政策 · 智能矿山",
-        "信号属性：中性跟踪观察",
-        "核心要点：新华网客户端"
-      ],
-      "metrics_cited": [],
-      "stance": "neutral",
-      "is_ai_summarized": false
-    },
-    {
       "id": "c9aa135b82268e5c",
       "camp": "mining_global",
       "source_id": "global_mining_reports",
@@ -3725,6 +3695,30 @@
         "机构与主题：国际矿业咨询研报 (McKinsey/Deloitte/PwC/IEA) · 智能矿山",
         "核心立场：中性跟踪观察",
         "原文核心线索：Deloitte"
+      ],
+      "metrics_cited": [],
+      "stance": "neutral",
+      "is_ai_summarized": false
+    },
+    {
+      "id": "21bc91165016a880",
+      "camp": "wall_street",
+      "source_id": "blackrock_bii",
+      "source_name": "贝莱德智库 BlackRock BII",
+      "short_name": "贝莱德",
+      "title": "Defining total portfolio approach",
+      "title_zh": "[贝莱德] Defining total portfolio approach",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObGxRaTU0bUFIR01HS0h6MmF2Nnc5LUcyVDNLMG44aXVsRFZzUzZ2UE0ya2k2cVlCZTV1eVZubU9hdlBtMllWOEhfNGs3c2p2a3d3UjBYdDJjYjBxTjBDanExd1pGakFsaFMxRWtFRm5ybkRaX1NNNGFLTFczbS1XYUdhUko2MVlhd2hKbVlFNkxvbFh0UVo2Uk05dDY0bGVKbVgxWkJLTGhtb2tLY0htbGR3",
+      "published_at": "2026-06-01T17:44:58Z",
+      "raw_snippet": "BlackRock",
+      "topics": [
+        "股市与资产配置"
+      ],
+      "summary_zh": "贝莱德智库 BlackRock BII聚焦「股市与资产配置」，倾向中性跟踪观察。原文摘要：BlackRock",
+      "key_points": [
+        "机构与主题：贝莱德智库 BlackRock BII · 股市与资产配置",
+        "核心立场：中性跟踪观察",
+        "原文核心线索：BlackRock"
       ],
       "metrics_cited": [],
       "stance": "neutral",
@@ -3853,30 +3847,6 @@
       "is_ai_summarized": false
     },
     {
-      "id": "1ecda423c55d7068",
-      "camp": "wall_street",
-      "source_id": "bridgewater",
-      "source_name": "桥水 Bridgewater",
-      "short_name": "桥水",
-      "title": "Artificial Intelligence - Bridgewater Associates",
-      "title_zh": "[桥水] Artificial Intelligence - Bridgewater Associates",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9Jak9zcldJYmhYZFRqUGQ2UXFaU0JaR3VNR1UxYmNaU0QyQ0otTUVaa1Q4d0FWOGNjUEtXZGx6SDZQNm5CRlQ3ZjBjUjNqTWVselBNZ25uaEtjbGZVUkpSU2E2cXg3Vl84TlZNMlh5ZnRra1JiMVZkUDFXOUhnZw",
-      "published_at": "2025-06-21T01:09:24Z",
-      "raw_snippet": "Artificial Intelligence Bridgewater Associates",
-      "topics": [
-        "AI与科技"
-      ],
-      "summary_zh": "桥水 Bridgewater聚焦「AI与科技」，倾向中性跟踪观察。原文摘要：Artificial Intelligence Bridgewater Associates",
-      "key_points": [
-        "机构与主题：桥水 Bridgewater · AI与科技",
-        "核心立场：中性跟踪观察",
-        "原文核心线索：Artificial Intelligence Bridgewater Associates"
-      ],
-      "metrics_cited": [],
-      "stance": "neutral",
-      "is_ai_summarized": false
-    },
-    {
       "id": "a777ef7881f06221",
       "camp": "wall_street",
       "source_id": "bridgewater",
@@ -3925,6 +3895,30 @@
       "is_ai_summarized": false
     },
     {
+      "id": "dff7c74ad8725895",
+      "camp": "wall_street",
+      "source_id": "bridgewater",
+      "source_name": "桥水 Bridgewater",
+      "short_name": "桥水",
+      "title": "Collaborations & External Partnerships - Bridgewater Associates",
+      "title_zh": "[桥水] Collaborations & External Partnerships - Bridgewater Associates",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNDBNZFJ6a2pmeGgxNUNrWjBFbHBCbUFpVC1rYUg3bGJjS2Jsc1M5cGFkMnhrdGdUT21sckw3NWQ2VFN6RDgxRUlzdExpMXpfU0luUnYxLVpQZ3R3UDRXeXZlZEJEVlVHNTdkRnRXenlIS0NaanRQOTJDdXNQZXZSYVFaNmU3TzVvZTQ5Zm1kTQ",
+      "published_at": "2025-03-11T21:31:15Z",
+      "raw_snippet": "Collaborations & External Partnerships Bridgewater Associates",
+      "topics": [
+        "宏观与增长"
+      ],
+      "summary_zh": "桥水 Bridgewater聚焦「宏观与增长」，倾向中性跟踪观察。原文摘要：Collaborations & External Partnerships Bridgewater Associates",
+      "key_points": [
+        "机构与主题：桥水 Bridgewater · 宏观与增长",
+        "核心立场：中性跟踪观察",
+        "原文核心线索：Collaborations & External Partnerships Bridgewater Associates"
+      ],
+      "metrics_cited": [],
+      "stance": "neutral",
+      "is_ai_summarized": false
+    },
+    {
       "id": "85fea654e4b50fe5",
       "camp": "wall_street",
       "source_id": "jp_morgan",
@@ -3967,6 +3961,30 @@
         "来源口径：中国矿山安监与政策 · 智能矿山",
         "信号属性：中性跟踪观察",
         "核心要点：国家矿山安全监察局青海局下沉矿区 推进矿山智能化建设 国家矿山安全监察局"
+      ],
+      "metrics_cited": [],
+      "stance": "neutral",
+      "is_ai_summarized": false
+    },
+    {
+      "id": "4616efea2c2a3cc9",
+      "camp": "wall_street",
+      "source_id": "bridgewater",
+      "source_name": "桥水 Bridgewater",
+      "short_name": "桥水",
+      "title": "Is an AI Bubble Ahead of Us or Behind Us? - Bridgewater Associates",
+      "title_zh": "[桥水] Is an AI Bubble Ahead of Us or Behind Us? - Bridgewater Associates",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQk9zQk1PUWpsWUEwY1RKTmFLUGw5Y1pIejhVZnIxYU9kMjltdTJMT1NQeE9VQU1DeGJPY29sbnZ1dlNSWUJYSEl4QWRUWTZnLXhXaFZkY3BzRjAwUk5zWVVFby16dUF1bWJzQ1NvM19ESzludUxJNVlISGhBckRYd2lzcVNibWxNU1pmM1hMWGdOdzlB",
+      "published_at": "2024-09-10T07:00:00Z",
+      "raw_snippet": "Is an AI Bubble Ahead of Us or Behind Us? Bridgewater Associates",
+      "topics": [
+        "AI与科技"
+      ],
+      "summary_zh": "桥水 Bridgewater聚焦「AI与科技」，倾向中性跟踪观察。原文摘要：Is an AI Bubble Ahead of Us or Behind Us? Bridgewater Associates",
+      "key_points": [
+        "机构与主题：桥水 Bridgewater · AI与科技",
+        "核心立场：中性跟踪观察",
+        "原文核心线索：Is an AI Bubble Ahead of Us or Behind Us? Bridgewater Associates"
       ],
       "metrics_cited": [],
       "stance": "neutral",
@@ -4023,30 +4041,6 @@
       "is_ai_summarized": false
     },
     {
-      "id": "4f09a2708e1eeded",
-      "camp": "china_official",
-      "source_id": "china_stats_pboc",
-      "source_name": "国家统计局 / 央行",
-      "short_name": "统计局/央行",
-      "title": "数据发布",
-      "title_zh": "数据发布",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9MaWtTVDQwNUtMQWliaDZienA1WGYtemdZa0NuYXJzYWFMUUNuRzZNbFpwMGtZR2dvTHJsV2pxcGtwR2JJVVdOLQ",
-      "published_at": "2023-11-27T18:15:27Z",
-      "raw_snippet": "国家统计局",
-      "topics": [
-        "宏观与增长"
-      ],
-      "summary_zh": "国家统计局",
-      "key_points": [
-        "来源口径：国家统计局 / 央行 · 宏观与增长",
-        "信号属性：政策与官方数据口径",
-        "核心要点：国家统计局"
-      ],
-      "metrics_cited": [],
-      "stance": "policy",
-      "is_ai_summarized": false
-    },
-    {
       "id": "008524a7cca315ff",
       "camp": "wall_street",
       "source_id": "blackrock_bii",
@@ -4095,6 +4089,30 @@
       "is_ai_summarized": false
     },
     {
+      "id": "d75a66c1ae7af078",
+      "camp": "wall_street",
+      "source_id": "jp_morgan",
+      "source_name": "摩根大通 J.P. Morgan",
+      "short_name": "摩根大通",
+      "title": "Artificial Intelligence",
+      "title_zh": "[摩根大通] Artificial Intelligence",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBlTzNmVmNWRFJJRFA3T19aTkxER09Ob0RTUkxkbUNhcWRFSEJpOHplYkJlOV9WY3B6cER5TVpMQUNIUkRhcVNteDh0VENKam9DdDBKLXp1SGdhR1pVT1llRDM3NWRSVzZrU2NVa05MdGtxT1JIXzJoTC1OVWxwUQ",
+      "published_at": "2023-09-13T22:59:55Z",
+      "raw_snippet": "J.P. Morgan",
+      "topics": [
+        "AI与科技"
+      ],
+      "summary_zh": "摩根大通 J.P. Morgan聚焦「AI与科技」，倾向中性跟踪观察。原文摘要：J.P. Morgan",
+      "key_points": [
+        "机构与主题：摩根大通 J.P. Morgan · AI与科技",
+        "核心立场：中性跟踪观察",
+        "原文核心线索：J.P. Morgan"
+      ],
+      "metrics_cited": [],
+      "stance": "neutral",
+      "is_ai_summarized": false
+    },
+    {
       "id": "3c3a27d853998f2c",
       "camp": "wall_street",
       "source_id": "jp_morgan",
@@ -4119,27 +4137,27 @@
       "is_ai_summarized": false
     },
     {
-      "id": "25e849a13f706548",
+      "id": "1e15d62b61261306",
       "camp": "mining_china",
       "source_id": "cn_smart_mining_policy",
       "source_name": "中国矿山安监与政策",
       "short_name": "矿山政策",
-      "title": "《矿山智能化标准体系框架》发布 - 国家矿山安全监察局",
-      "title_zh": "《矿山智能化标准体系框架》发布 - 国家矿山安全监察局",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTTdmYXZ4X1dCY0dFeEo2LWppTGQ0V0pMRU5qcHZlelNLYTVfSUVGd2RXQjhMNjBGQlJWaXp4cW9fSS1vVDhwR2QxeFhfTm0xcU5Na0l4SlRsUDRFalp6R2I3NmdtM1dQaEdDVUUtVUZNaERXTkVPVlBYYm85WnJjYjhyZw",
-      "published_at": "2023-08-15T07:00:00Z",
-      "raw_snippet": "《矿山智能化标准体系框架》发布 国家矿山安全监察局",
+      "title": "中国煤科煤科院：“一键管控”打造矿井通风智能“守卫者”",
+      "title_zh": "中国煤科煤科院：“一键管控”打造矿井通风智能“守卫者”",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPRjFCZlAtWjg2Q0VlTDJvM0ctNVYzeHk4ZjVHdTZIQ3dSaWtRSnc4Z0hFd2FnX0VOZzZlMkZmd25nakxzcUZxWVFuZVpHcnc3TFZ2Szk3YWh0VzhXdUlBd2lqd0tOMGQ4UllobmxJVTVGSGRTNy1VYUJRaVE4MFdjdmdqaGlqME0",
+      "published_at": "2023-09-11T07:00:00Z",
+      "raw_snippet": "新华网",
       "topics": [
         "智能矿山"
       ],
-      "summary_zh": "《矿山智能化标准体系框架》发布 国家矿山安全监察局",
+      "summary_zh": "新华网",
       "key_points": [
         "来源口径：中国矿山安监与政策 · 智能矿山",
-        "信号属性：政策与官方数据口径",
-        "核心要点：《矿山智能化标准体系框架》发布 国家矿山安全监察局"
+        "信号属性：中性跟踪观察",
+        "核心要点：新华网"
       ],
       "metrics_cited": [],
-      "stance": "policy",
+      "stance": "neutral",
       "is_ai_summarized": false
     },
     {
@@ -4215,6 +4233,30 @@
       "is_ai_summarized": false
     },
     {
+      "id": "d8f211b0c0f8fe9f",
+      "camp": "mining_china",
+      "source_id": "cn_smart_mining_policy",
+      "source_name": "中国矿山安监与政策",
+      "short_name": "矿山政策",
+      "title": "《科幻地带》 20230430 5G赋能智慧矿山 - CCTV",
+      "title_zh": "《科幻地带》 20230430 5G赋能智慧矿山 - CCTV",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1JM1p0RXlIZDFTcDd4Rm9MLS1Dc3FsSUIyMnFlcFVCWU42S251LTJvZzZXRXdYbmNLaXNGb2tUaU1JUFFONEhQZlB0elhFRWhRRk44eXNfT0hTNng3M1lzVlBlakpvOXN4ZXNjVlNGbmdQcHU5TUE",
+      "published_at": "2023-04-30T07:00:00Z",
+      "raw_snippet": "《科幻地带》 20230430 5G赋能智慧矿山 CCTV",
+      "topics": [
+        "智能矿山"
+      ],
+      "summary_zh": "《科幻地带》 20230430 5G赋能智慧矿山 CCTV",
+      "key_points": [
+        "来源口径：中国矿山安监与政策 · 智能矿山",
+        "信号属性：中性跟踪观察",
+        "核心要点：《科幻地带》 20230430 5G赋能智慧矿山 CCTV"
+      ],
+      "metrics_cited": [],
+      "stance": "neutral",
+      "is_ai_summarized": false
+    },
+    {
       "id": "0b29b777d359316e",
       "camp": "wall_street",
       "source_id": "bridgewater",
@@ -4281,54 +4323,6 @@
         "来源口径：中国矿山安监与政策 · 智能矿山",
         "信号属性：中性跟踪观察",
         "核心要点：三部门联合公告有色金属行业智能矿山建设指南 国家矿山安全监察局"
-      ],
-      "metrics_cited": [],
-      "stance": "neutral",
-      "is_ai_summarized": false
-    },
-    {
-      "id": "574427466f7e1bfe",
-      "camp": "wall_street",
-      "source_id": "blackrock_bii",
-      "source_name": "贝莱德智库 BlackRock BII",
-      "short_name": "贝莱德",
-      "title": "February 2021",
-      "title_zh": "[贝莱德] February 2021",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdGQ1MG9tVTZMWF80cFlIdTJTeVdBVzhKTVktaGUwMzJuaUU0UG5VRmcybVppTHNqRDZtOXNjcDJjZkhjME1SWExSUG9FTnBKbElmWVh3NlhQVFVWOFh0bzViV0NLZGUwVU9vT2tjMk93NXJRbFRwS1pMRkhMbHVOU2VMcWtneFVKZ1Q0TV9KWFp5SzQ2M3h1ckcyZlhsc2VXQlNEdGk2dFFnTkszUll1bDdPNWk3RlhvOTQwclVwS0E",
-      "published_at": "2021-02-01T08:00:00Z",
-      "raw_snippet": "BlackRock",
-      "topics": [
-        "宏观与增长"
-      ],
-      "summary_zh": "贝莱德智库 BlackRock BII聚焦「宏观与增长」，倾向中性跟踪观察。原文摘要：BlackRock",
-      "key_points": [
-        "机构与主题：贝莱德智库 BlackRock BII · 宏观与增长",
-        "核心立场：中性跟踪观察",
-        "原文核心线索：BlackRock"
-      ],
-      "metrics_cited": [],
-      "stance": "neutral",
-      "is_ai_summarized": false
-    },
-    {
-      "id": "5555b6ec9236c663",
-      "camp": "wall_street",
-      "source_id": "bridgewater",
-      "source_name": "桥水 Bridgewater",
-      "short_name": "桥水",
-      "title": "Sustainable Investing - Bridgewater Associates",
-      "title_zh": "[桥水] Sustainable Investing - Bridgewater Associates",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA4R1ViZjcxUjJxaEdMdU16UDNvNGxJMEtNek5OU01QOGo0Smd5SFVtem1FeUF0MHBONXhwMmk0eTBxalZtTnRDWlQ2ZFNXQ1VycHBObUo4OUdveGFPNzQ0ZXR0bEQ4WGVLcFRfV2V3ZGhvbW1ETzdJQjRFVQ",
-      "published_at": "2020-08-29T23:38:29Z",
-      "raw_snippet": "Sustainable Investing Bridgewater Associates",
-      "topics": [
-        "宏观与增长"
-      ],
-      "summary_zh": "桥水 Bridgewater聚焦「宏观与增长」，倾向中性跟踪观察。原文摘要：Sustainable Investing Bridgewater Associates",
-      "key_points": [
-        "机构与主题：桥水 Bridgewater · 宏观与增长",
-        "核心立场：中性跟踪观察",
-        "原文核心线索：Sustainable Investing Bridgewater Associates"
       ],
       "metrics_cited": [],
       "stance": "neutral",
@@ -4432,6 +4426,35 @@
     }
   ],
   "specials": [
+    {
+      "id": "2694bea77ca582d4",
+      "title": "智能矿山商业化盈利模型、中南大学核心团队穿透尽调与三类群体押注决策指南",
+      "subtitle": "Gemini Deep Research 深度尽调 · 六大细分赛道财报分化、中南矿冶跨学院矩阵与迪迈科技穿透核查",
+      "published_at": "2026-11-30T00:25:00Z",
+      "source_label": "Deep Research · 盈利与尽调",
+      "topics": [
+        "智能矿山",
+        "股市与资产配置",
+        "宏观与增长"
+      ],
+      "summary_zh": "穿透拆解智能矿山六大细分赛道商业模式与 2024–2026 财报分化（安百拓/山特维克后市场 vs 龙软/易控/希迪/金诚信），全景尽调中南大学资安院五大教授团队、迪迈科技及跨学院变现梯度，并给出投资、企业合作与个人读博/择业决策矩阵。",
+      "body_md": "# 智能矿山商业化盈利模型、中南大学核心团队穿透尽调与三类群体押注决策指南\n\n截至2026年11月，中国智能矿山产业已跨越早期政策示范与概念验证期，进入以“真实投资回报率（ROI）、现金流质量与海外溢价”为核心标尺的剧烈分化阶段。2024—2026年的上市公司财报、港股招股书及行业公开数据揭示了一个清晰的盈利规律：产业链利润并未均匀分布，而是高度沉淀于**高端无轨装备后市场（全球双雄安百拓、山特维克矿山板块后市场营收占比分别达66%与约72%，营业利润率/调整后EBITA率稳居19.2%—22.2%）**、**直接挂钩金属回收率与能耗的选冶工业大模型及特种药剂工艺包**，以及**轻资产化或纯产品直售的无人矿卡出海业务**；相反，高度绑定国内煤炭资本开支的纯项目制软件商（如龙软科技2025年营收腰斩、2026年三季报应收账款达上年营收的229.62%）与重资产自持车队运力承包商（行业披露典型毛利率仅0.5%—1.5%）正承受严峻的垫资回款与估值收缩压力。\n在中南大学“地—采—选—冶—环—智”全产业链科研矩阵中，科技成果的商业变现效率同样呈现鲜明的院系与团队梯度。资源与安全工程学院（资安院）虽依托2026年软科世界第一的矿业工程学科及2025年新获批共建的全国重点实验室占据深地采矿学术高地，但受制于地下金属矿高度非标与矿主单点软件付费意愿偏弱，全院仅王李管/毕林/钟德云团队孵化的长沙迪迈科技（DIMINE）跑通了三维软件国产替代与20余国出海交付（获地下矿服龙头金诚信集团战略参股10%），其余核心团队多处于工程咨询、监测预警落地或前沿技术先导验证（TRL 3—8）阶段。横向对照可见，冶环院/资生院（智能选冶、药剂与矿冶环保）**与**自动化学院/2026年新设人工智能学院（桂卫华、阳春华团队炉窑大模型与跨界井下主动安全防护）因直击矿企利润表与头部央国企预算，具备更快的单点变现效率与资本化潜能。\n本调研严格基于截至2026年11月的公司公告、政府文件、媒体财报剖析与高校公开资料，需预先明示三项关键信息边界：其一，长沙迪迈科技为非上市股份公司，未公开经审计的营收、净利润、毛利率及股权融资估值，且暂未见公开IPO辅导备案；其二，国内地下无轨采掘装备国产替代率、井下微震监测系统标准化客单价，以及北路智控非煤矿山业务的精确营收占比缺乏权威第三方独立审计统计，相关研判依托上市公司披露及行业定性材料并明确标注口径；其三，2025年10月至2026年11月中南大学原校长张尧学与原副校长郭学益相继因严重违纪违法被“双开”或公诉（通报明确涉及违规经商办企业与项目合作谋利），叠加美方科研安全清单的局部外溢，使高校成果转化的合规尽调与地缘排雷成为现阶段产业押注不可或缺的前置门槛。\n\n## 一、智能矿山六大细分赛道盈利模型与2024—2026年企业财务大分化\n\n### 1. 政策考核硬约束与“投入产出失衡”的行业底色\n\n2024年4月，国家矿山安监局等七部门联合印发《关于深入推进矿山智能化建设 促进矿山安全发展的指导意见》，将2026年设定为硬性验收节点：要求全国煤矿智能化产能占比不低于60%、智能化工作面数量占比不低于30%、常态化运行率不低于80%，危险繁重岗位智能装备或机器人替代率在煤矿不低于30%、在非煤矿山不低于20%，并推动全国矿山井下人员减少10%以上、打造一批单班作业人员不超过50人的智能化矿山。此外，自然资源部等七部门明确到2028年底，持证在产的90%大型矿山、80%中型矿山须达到绿色矿山标准。\n然而，行政目标的强力牵引并未转化为全产业链的均衡盈利。《工矿自动化》等期刊在2025—2026年的研究指出，当前智慧矿山建设普遍存在投入产出失衡（经济效益未达预期）**与**感知体系碎片化（系统相互独立、数据标准不统一）两大结构性痛点。这一分化在煤矿与非煤地下金属矿之间表现得尤为刺眼：中国大型煤炭企业采煤机械化率截至2023年已高达99.10%，工作面规整且具备规模复制基础；而全国8000余座非煤地下矿山不仅矿体形态复杂、巷道空间狭小且无GPS信号，更有约80%存在岩体失稳诱发的动力灾害，导致前期智能化改造成本高企而短期直接增产效益难以迅速量化。当2025—2026年煤炭行业资本开支承压、叠加无人矿卡厂商集中冲刺港股接受二级市场盈利审视，六大细分赛道的商业模式高下迅速在财报中拉开了断层。\n\n### 2. 六大细分赛道商业模式、单位经济效益与回款特征全景拆解\n\n不同细分赛道切入矿山财务报表的环节截然不同——有的归属“合规与安全成本项”，有的属于“人工替代项”，有的则是“直接放大利润的工艺增收项”。生态位差异从根本上锁死了各赛道的毛利率区间、成本结构与回款质量。\n\n| 细分赛道 | 核心商业模式与收费机制 | 单位经济效益（ROI）与付费动因 | 典型成本结构特征 | 回款周期与现金流质量 | 代表企业（2024—2026实证） |\n| :---- | :---- | :---- | :---- | :---- | :---- |\n| **煤矿信息化与地测软件** | 定制化项目制交付为主，辅以少量年度维保；纯标准化SaaS订阅极难推开 | 偏重安监合规验收与生产可视化管理，短期直接增产贡献弱，高度依赖煤企资本开支周期 | 研发与驻场定制实施人力占比高；项目非标程度越深，边际交付成本越难摊薄 | **极差**；验收链路长、垫资沉重（龙软科技2026Q3应收账款占2025年营收达229.62%） | 龙软科技（688078.SH） |\n| **井下安全监测预警与智控系统** | 软硬一体（本安型交换机、摄像仪、微震/地声传感硬件+监测预警平台）项目销售 | 强安全刚需（国家安监硬要求+深部80%非煤地下矿动力灾害防控）；缺乏统一公开客单价基准 | 传感/通信硬件自研率决定毛利护城河（北路智控2025年毛利率44.23%） | **中等偏慢**；头部能源集团履约信用较好，但项目结算周期长、应收账款体量较大 | 北路智控（301195.SZ）、天玛智控、中南李夕兵/董陇军合作转化体系 |\n| **露天矿无人驾驶矿卡** | 分化为三大路线：1）重资产自持车队运力承包；2）客户持车ATaaS系统服务；3）纯产品/套件直售 | 券商研报模型显示国内单车效率须≥93.7%方达盈亏平衡，测算现金回收期约3.5年；澳洲等海外高人工市场回报显著更优 | 自持车折旧与运维吞噬利润（毛利率仅0.5%—1.5%）；轻资产服务及产品直售毛利率可达13%—26.4% | **分化剧烈**；产品直售回款快于运力承包，但头部大客户集中度高（龙头前五大占66.3%） | 易控智驾（07687.HK）、希迪智驾（03881.HK）、踏歌智行、伯镭科技 |\n| **非煤地下金属矿智能化（全栈软件与管控）** | 三维地测采软件许可+矿山数字孪生+井下调度与按需通风系统集成 | 解决储量动态确权、降低矿石贫化损失与井下少人化；伴随中资矿企海外矿山投建释放增量 | 前期图形引擎与底层算法投入周期长，后期结合复杂工况的二次开发与驻场定制人力成本高 | **中等**；头部央国企及出海巨头（紫金、北方矿业、五矿等）付款能力明显优于中小民营矿山 | 长沙迪迈科技（DIMINE）、Deswik（山特维克旗下）、Surpac |\n| **地下无轨智能采掘装备** | 高端整机销售+高频高毛利后市场（备件、全生命周期服务、钻具耗材）+数字化方案 | 井下采掘核心生产资料，直接决定出矿效率与作业安全；国产中高端替代具备明显采购降本空间 | 精密制造与核心液压/电控组件壁垒高；核心功能件外购会拉低整机毛利，后市场是核心利润池 | **极佳（全球龙头）**；全球双雄后市场营收占比达66%—72%，构筑极强抗周期现金流 | 山特维克、安百拓；国内矿服龙头金诚信及国产装备替代厂商 |\n| **选冶工业大模型与过程控制** | 高价值工艺大模型/控制总包+高频复购特种药剂/耗材+节能降耗技改项目 | **ROI最直观硬核**：据典型算例测算，万吨级铜选厂回收率每提0.5%—1.0%，年增直接毛利约742.5万—1485万元 | 机理模型与冶金工艺Know-how构成核心壁垒，连续封闭产线传感与算力改造成本相对可控 | **较优**；客户为江铜、金川、紫金等现金流充裕的选冶巨头，且经济效益可按月直接量化核验 | 宝信软件、中南桂卫华/阳春华团队、孙伟/胡岳华药剂体系 |\n\n### 3. 2024—2026年头部企业财务大分化：商业模式决定盈利上限\n\n2025年年报至2026年三季报的财务轨迹，彻底打破了早年资本市场将“智能矿山”视作同质化科技赛道的想象。以下跨赛道盈利与模式对比仪表盘直观呈现了产业链上的利润断层：\n剖析上述财务表现，可以提炼出三条穿透行业周期的商业法则：\n**其一，纯项目制煤炭信息化软件遭遇“营收腰斩+现金流枯竭”双重挤压，硬软一体模式亦难完全免疫周期波动。** 煤矿GIS软件代表龙软科技（688078.SH）的营业收入从2023年的3.96亿元、2024年的3.29亿元骤降53.18%至2025年的1.54亿元（官方年报审计口径15,385.34万元），净经营利润由2023年盈利8645.7万元恶化为2025年亏损5242.87万元（净利率-36.93%）。2026年前三季度，第三方财报分析显示其营收虽同比微增7.5%至1.31亿元，但毛利率降至21.71%（同比减少32.63%），归母净利润仍亏损2835.76万元；更严峻的是，当期应收账款占2025年全年营收比例高达229.62%，营运资本/营收比由2023年的1.29倍攀升至2025年的2.46倍，2026年前三季度每股经营性现金流为-0.26元 。相比之下，主营矿用本安型交换机、摄像仪及智能矿山控制系统的北路智控（301195.SZ）展现出明显更强的毛利韧性：尽管其2025年营收由2024年的11.29亿元回落14.70%至9.63亿元，但2025年综合毛利率逆势升至44.23%（高于2024年的41.73%）。然而，北路智控在2026年前三季度同样陷入“增收不增利”——实现营收约7.30亿元（+2.72%），归母净利润却同比下降30.46%至约7283万元（扣非归母净利润约5996万元），且应收账款体量依然较大（注：公开摘要未披露其非煤矿山具体营收占比）。同类煤机智控企业天玛智控的销售净利率也从19.27%、18.27%一路滑落至6.04%。这表明，过度依赖国内煤炭单一资本开支、缺乏高频复购收入的B端项目型公司，均难以摆脱回款拖累与盈利承压。\n**其二，露天矿无人驾驶在2025—2026年集中资本化后，商业路线彻底分道扬镳，“轻资产服务”与“纯产品直售”跑赢重资产持车模式。** 媒体援引行业数据称，截至2025年底全国已有超4000辆无人驾驶矿卡投入运营，渗透率突破8%，正迈向从10%到50%的加速跃迁期（市场空间因统计口径不同存在差异：按全口径矿山无人运输解决方案计，行业估算2025年约40亿元、2030年达309—396亿元；按国内新车与改造套件硬件口径计，券商研报预测2025年约13.5亿元、2030年达60.5亿元，复合增速35%）。但二级市场已明确拒绝为“重资产烧钱抢份额”买单：易控智驾（07687.HK）2023—2025年营收由2.71亿元增至14.35亿元（复合增速130.2%），按活跃矿卡数计占据国内55.5%的绝对第一份额（截至2026年11月在国内外40余座矿山部署超4000台，2023—2025年终端客户集团留存率100%），但其三年累计净亏损约12.4亿元（2025单年亏5.16亿元），且2025年最大单一客户营收占比仍达35.7%（前五大占66.3%）。为扭转2026年7月8日登陆港股后（发行价87.92港元、首日市值逼近143亿港元，随后至秋季股价与市值回撤近40%）的盈利质疑，易控智驾在2026年上半年果断剥离重资产自持车队（2025年自持车模式毛利率仅1.5%，行业典型值约0.5%），虽然主动收缩导致2026H1营收同比下降17.3%至5.49亿元，但毛利暴增844.3%至1.04亿元，毛利率由上年同期的1.7%飙升至18.9%，客户持车ATaaS模式营收达3.60亿元（占比升至65.6%）。\n与此同时，坚持“只卖产品交付、不碰矿山运营”的希迪智驾（03881.HK）在2026年上半年实现盈利效率反超：营收8.04亿元（+97%），毛利约2.12亿元，毛利率高达26.4%，净亏损同比收窄75.2%至1.13亿元（2026年2月单笔斩获广纳集团500辆采购大单，累计出货超1900台覆盖全球近40座矿山），并将“重载具身智能”延伸至井下掘进、露天装药等作业机器人领域（上半年首获收入约310万元）。其他头部玩家同步分化：踏歌智行2025年营收大增246.23%至5.27亿元、亏损由3.45亿元收窄至1.64亿元，专用车方案营收占比升至71.4%；原坚持自建工厂的伯镭科技（2025年前三季度营收3.15亿元，近三年累计亏1.52亿元）在2026年4月拿下印尼淡水河谷订单并绑定力拓后，海外扩张亦果断切换为五方合作的轻资产模式；博雷顿（2026H1营收3.31亿元、亏损收窄53.13%至8164.6万元）则干脆跳出矿卡同质化红海，借电动机械底盘绑定非洲矿山零碳光储电站运营（如刚果金迪兹瓦76MWp光伏+100MWh储能项目于2026年7月并网发电）。必须清醒看到，资本市场对未完全盈利智驾股的定价极度严苛——希迪智驾2025年底上市发行价为263港元/股，至2026年11月中旬股价已下挫至10—13.31港元区间（总市值约58.28亿港元），清晰警示一级市场切忌盲目押注高估值亏损项目。\n**其三，全球地下无轨装备的真实盈利壁垒不在“卖铁”，而在“后市场备件服务+工业软件订阅”的抗周期闭环。** 地下金属矿因巷道受限与尾气管控，高端凿岩台车与铲运机长期几乎由瑞典双雄山特维克（Sandvik）与安百拓（Epiroc）主导。2025年财报充分验证了这一“印钞机”架构：安百拓2025年营收619.98亿瑞典克朗（内生+2%）、EBIT 119.25亿瑞典克朗（营业利润率19.2%，核心Equipment & Service板块EBIT率高达22.2%），**后市场业务贡献了集团66%的营收**（服务与数字化占42%，工具与属具占24%），71%的员工扎根客户现场保障开机率，其无人化设备车队已增至3900台（+13%）并斩获澳洲Fortescue 22亿瑞典克朗的5年全电动无人露天设备大单；山特维克矿山板块（Sandvik Mining and Rock Solutions）2025年营收629.71亿瑞典克朗、调整后EBITA达130.45亿瑞典克朗（**调整后EBITA率20.7%**），根据其2025年一季报披露，**后市场占比高达72%**，并且通过收购矿山规划软件龙头Deswik（2022年并购当年即贡献6.2亿瑞典克朗营收）及模拟培训软件等资产，构建起“规划软件+高端装备+高毛利备件”的终极锁定闭环。反观国内，部分矿山机械厂商因核心功能组件仍需外购，拉低了整机毛利率（中低端矿机品类毛利率多在20%左右甚至更低）；而在中国非煤地下矿领域实现百亿级高盈利的，是沿“地下矿服+自有矿产资源”双轮驱动的金诚信（603979.SH）——2025年营收138.94亿元（+39.74%）、归母净利润23.39亿元（+47.66%）、经营活动现金流净额43.77亿元（+113.20%），自有矿山资源开发收入占比已反超矿服业务（66.13亿元，占47.60%）成为核心利润引擎。\n\n### 4. 关键赛道单位经济效益（ROI）精算：无人矿卡生死线与选冶大模型暴利公式\n\n决定智能化需求究竟是“政策应付”还是“矿主真金白银自购”的分水岭，在于单位经济效益的硬核测算。\n在**露天矿无人驾驶矿卡**赛道，2026年券商研报披露的基准成本模型揭示了国内微利的底层真相：国内单台有人矿卡年均综合支出为82.44万元（假设配备3名司机、单人年全包薪酬12.5万元，合计人工37.5万元）；在达到有人车100%同等作业效率时，无人矿卡年均综合支出为77.28万元，单车年均净节约仅约5.16万元（约5.2万元）。鉴于2025年行业单车套件/改造成本仍约60万元（预计此后每年下降5%），国内无人矿卡的经济安全垫极薄。\n这一等效成本推导揭示了无人矿卡的两条铁律：第一，**“安全员彻底下车”与“常态化作业效率突破95%”是不可妥协的商业生死线**——一旦效率滑落至90%，为补足相同运量，等效年成本反增约3.4万元 ；在100%同等效率的情境测算下，若假设60万元套件按5年直线折旧（12万元/年）已计入77.28万元年支出，则单车现金净节约约17.16万元/年，对应国内静态现金投资回收期约3.5年。第二，**出海高人工市场是打破盈利天花板的必选项**。2026年6月，易控智驾在澳大利亚诺顿金田部署6台改装刚性矿卡实现24小时无安全员常态化运输，行业报道指出澳洲人工成本极高、单车服务价值可达国内数倍；按澳洲矿卡多班倒人工溢价情境推算，海外单车现金回收期可大幅压缩至1年以内，成为轻资产模式最具想象力的高毛利增量。\n与采矿运输端在93.7%效率红线上搏杀形成强烈反差的是**选冶工业大模型与过程控制**。选矿与冶炼直接作用于精矿品位、金属回收率与综合能耗，经济杠杆极为显著。以一个典型算例测算：假设一座日处理原矿1万吨、铜原矿品位0.6%、年运行330天的大型铜选厂（年处理原矿330万吨、含铜金属1.98万吨），按近年中国市场参考铜价7.5万元/吨计算，**智能控制与精准浮选系统若能将铜回收率稳定提升0.5个百分点，每年即可增产99吨铜金属，直接创造约742.5万元的增量毛利；若提升1.0个百分点，年直接增收即高达1485万元**。按此量级算例推导，即便一套大型选冶智能优化控制系统的软硬件总投入达数百万元至千万元，其静态投资回收期往往也可压缩至1—2年以内，且效益完全产生于连续化封闭产线，不受井下地质突变干扰。类似地，媒体行业案例亦提及宝信软件xIn³Plat平台集成AI大模型用于钢铁全流程调控以大幅压降能耗。这一根本性的ROI剪刀差，决定了选冶智能控制在矿企内部的付费刚性与商业化效率天然高于采矿端纯软件。\n\n## 二、中南大学资安院智能矿山五大核心教授团队穿透尽调\n\n### 1. 学科基本盘、全国重点实验室重组格局与生源隐忧\n\n穿透评估中南大学资安院的团队价值，必须先校准其真实的学科坐标。在2026年9月发布的软科世界一流学科排名（GRAS）中，中南大学**矿业工程稳居世界第1**（全国第1）、冶金工程高居世界第2；但在2026年3月更新的QS世界大学矿业工程学科排名中，中南大学仅列**世界并列第37名**（总分69.7分），不仅明显落后于科罗拉多矿业学院（第1）、麦吉尔大学（第2）、新南威尔士大学（第3）、科廷大学（第4）和昆士兰大学（第5），在国内也落后于中国矿业大学（第30名）。“软科第1 vs QS第37”的巨大剪刀差，精准刻画了中南矿业学科的结构特质：**在论文体量、国家级科技奖及国内有色工业体系渗透率上占据统治地位，但在西方矿业资本圈的国际雇主声誉与全球主流商业软件/标准体系话语权上仍存在短板**——这一点在中南大学2027 THE世界大学排名中同样得到印证，其“产业（Industry）”分项高达99.8分，而“国际化视野（International Outlook）”仅32.2分，低于11所对标985高校均值10.6分。\n在国家级平台重组中，中南矿冶板块斩获颇丰：2025年，资安院获批共建“金属矿山开采安全与灾害防治全国重点实验室”**（依托中钢集团马鞍山矿山研究总院、中南大学、北京科技大学，中钢集团王运敏任主任），资生院同年获批共建**“矿物加工科学与技术全国重点实验室”**（与矿冶科技集团、东北大学共建），冶环院则于2022年与中国铜业共建**“有色金属强化冶金新技术全国重点实验室”**。但横向对标兄弟矿校可见竞争压力：东北大学于2024年12月获批**牵头建设“深部金属矿智能开采与装备全国重点实验室”（校长冯夏庭院士任主任），中国矿业大学亦建有“深地工程智能建造与健康运维全国重点实验室”。中南资安院在金属矿全重室中属“共建”而非“牵头”单位，且校内优质本科生源向信息与AI学科分流趋势显著——以2026年贵州物理组录取数据为例，计算机类最低645分（位次2202）、人工智能643分（位次2368），而采矿工程仅为611分（位次8307）、矿物加工609分（位次8729），叠加中南大学第三学期“转专业转出无门槛”政策，传统地矿专业本科生源流失与培养重塑压力客观存在。\n\n### 2. 资安院智能矿山五大核心团队穿透尽调\n\n资安院智能矿山方向并非均质整体，五支核心教授团队在学术基因、技术成熟度（TRL）、成果转化路径与代际结构上分化显著。\n\n| 核心团队（带头人/骨干） | 核心研究方向与技术标签 | 标志性科研产出与国家级平台/奖项 | 重大工程落地与产学研转化载体 | 技术成熟度（TRL） | 团队代际结构与关键人事动态 |\n| :---- | :---- | :---- | :---- | :---- | :---- |\n| **王李管 / 毕林 / 钟德云**（附贾明滔、彭平安） | 矿山三维建模（显式+RBF隐式）、数字孪生、井下无GPS矿卡/台车控制、智能按需通风 | 2项国家科技进步二等奖（1995、2011），多项有色金属学会/湖南省一等奖；主导多项矿山三维与微震国标/行标；中南-迪迈双署名密集发明专利 | **全院最强产业化标杆**：孵化**长沙迪迈科技（DIMINE）**，获金诚信战略参股，产品落地冬瓜山、德兴铜矿及全球20余国（紫金塞尔维亚、西芒杜、北方矿业等） | **TRL 8—9**（成熟商业软件与成套控制系统） | 王李管（1981级本科、资深带头人）掌舵顶层与商业，毕林、钟德云等中青年骨干深度嵌入论文、专利与迪迈研发体系，代际衔接紧密 |\n| **李夕兵 / 董陇军**（附宫凤强、杜坤；原核心周子龙已外调） | 深部岩石动静组合加载破裂理论、地声/微震震源定位与复杂空区辨识、深部岩爆防控与智能采矿 | **2023年度国家自然科学奖二等奖**（李夕兵、董陇军、周子龙、宫凤强、杜坤）；董陇军获**2024年国家杰青**，主持深地国家科技重大专项与重点研发计划 | 深度绑定**紫金矿业**深部岩爆防控与智能采矿合作；李夕兵2026年1月出任**中南大学非洲矿业研究院**专家委员会主任，驻场攻关非洲深部岩爆难题 | **TRL 6—8**（基础理论全球顶尖，监测预警达工程级成熟） | 李夕兵（1962年生）于2025年11月新晋中国工程院院士，董陇军作为新晋杰青接班核心；**原主力周子龙（1979年生）已于2026年1月调任中南林业科技大学副校长** |\n| **李地元 / 王少锋** | 深部硬岩靶向精准诱变改性**非爆机械化连续开采**、深部硬岩开挖卸荷与智能岩层控制 | 获国家自然科学基金等多项资助，布局非爆机械化采掘装备及工艺系列专利（如CN120402070A等），在《工程科学学报》等发表核心成果 | 在**贵州开阳磷矿**等高地应力硬岩矿山开展诱导致裂非爆连续开采先导探索与工程试验，破解传统钻爆法炮烟与断续作业痛点 | **TRL 4—6**（原理验证与矿山局部工业先导试验） | 李地元（1981年生，长江学者，兼任中南大学人事处副处长/人才办主任） 与王少锋构成年富力强的80后中坚梯队 |\n| **周健 / 齐冲冲** | 深部开采岩石力学与爆破安全（周健）、矿业固废高效清洁利用与充填治理（齐冲冲） | 周健入选**国家“万人计划”青年拔尖人才**、湖南省杰青及延续资助，任中国爆破行业协会理事；齐冲冲获**湖南省杰青** | 公开资料显示以纵向基金与学术/方法学研究为主；**本次公开核查未检索到该方向的大规模专利作价入股或独立孵化商业实体记录** | **TRL 3—5**（前沿模型/方法与局部工具验证） | 资安院成长迅速的青年学术骨干力量，学术头衔含金量高，但重型商业工程交付与企业孵化公开案例相对欠缺 |\n| **周科平 / 史秀志** | 复杂采空区结构效应与残矿安全回采、台车掘进爆破方案优选、节理岩体剪切损伤本构 | 长期深耕采空区安全辨识、地下矿爆破控制与矿柱失稳机理，发表大量行业核心成果并服务国内大型矿山 | 主打高难度**地下矿山横向工程咨询、采矿与爆破工艺定制方案**；公开信息未见独立上市或高估值软件孵化实体 | **TRL 7—8**（现场工艺成熟度高，但高度非标定制） | 资深工程实践派领衔，矿山现场经验与人脉积淀深厚，擅长解决单矿“疑难杂症”，但非标咨询模式较难形成资本化规模扩张 |\n\n将资安院五大团队与跨学院三大标杆团队置于统一的技术成熟度（TRL）与转化载体坐标下对比，学术荣誉与商业变现之间的层级分野一目了然：\n尽调资安院五大团队，有三项深层变量值得高度重视：\n首先，**李夕兵院士团队的“强强接班”与骨干流动需精准识别**。李夕兵教授于2025年11月当选中国工程院院士，叠加董陇军2024年获国家杰青并承担深地国家科技重大专项，构成了国内深部岩石动力学与微震地声灾害防控的顶尖学术梯队。但需注意，2023年国家自然科学奖二等奖第三完成人周子龙教授（1979年生）已于2026年1月调任中南林业科技大学党委委员、副校长。对拟开展横向合作的企业或拟报考博士生而言，必须明确院内具体执行操盘手（如董陇军、杜坤、王少锋等）的课题分工与资源配置，避免信息滞后。\n其次，**王少锋/李地元“非爆机械化连续开采”具远期颠覆潜能，但面临装备化“死亡之谷”**。针对深部高地应力硬岩钻爆法扰动大、有毒炮烟与断续作业的死结，该团队研发的“靶向精准诱变改性非爆机械连续开采”已在贵州开阳磷矿展开先导探索。但客观而言，极硬岩工况下刀具与截齿的剧烈磨损、连续破岩效率以及重型非爆采掘装备的高昂研制成本，并非高校课题组能够独立跨越的门槛，未来必须深度联合铁建重工、三一重工或徐工等顶级地下装备主机厂，方有望完成从TRL 4—6向规模商用的跃迁。\n第三，**周健/齐冲冲等青年人才团队学术势能强劲，但产业化边界有待验证**。二位青年学者分别斩获国家“万人计划”青年拔尖人才及湖南省杰青等高含金量学术荣誉，在学术研究与基金申报上极具竞争力；然而就本次公开尽调所能检索到的信息而言，其成果转化与独立企业孵化的公开实证仍较欠缺。在矿山商业实践中，单点算法模型或局部工艺优化通常需要嵌入大型工业软件平台（如DIMINE）或装备控制系统中方能变现，因此这类团队在读博学术发展维度吸引力突出，但不宜作为风险投资机构的独立早期标的盲目追捧。\n\n## 三、核心孵化企业商业底数核查：长沙迪迈科技（DIMINE）及关联产业化实体\n\n### 1. 长沙迪迈科技（DIMINE）股权架构、资本进展与财务透明度核查\n\n作为中南大学资安院二十年科技成果转化最成熟的商业实体，长沙迪迈科技股份有限公司（简称“迪迈科技”）由王李管教授于2004年9月创立长沙迪迈信息科技有限公司起步，2010年11月改制为股份公司并任董事长，注册地位于长沙市岳麓区。\n穿透工商数据与上市公司关联方公告，迪迈科技呈现出“**产业龙头背书、低调稳健经营、但公开财务与上市进程高度不透明**”的特征。据天眼查与公开招聘平台数据，迪迈科技注册资本及实缴资本均为1000万元，对外投资3家企业，累计参与招投标376次，获评工信部专精特新“小巨人”企业，人员规模位于300—499人区间（另有个别招聘页标注100—499人）。在战略股东层面，A股地下矿服龙头金诚信（603979.SH）的控股股东**金诚信集团有限公司**长期参股迪迈科技，金诚信创始人王先成出任迪迈科技董事，金诚信前高管亦曾出任其监事。值得重点追踪的股权变动在于：金诚信2024年报及2025年中报披露金诚信集团持有迪迈科技**14.12%股份，而到了2025年报及2026年中报，该持股比例已调整为10%**。这一持股比例变化往往对应标的公司引入新股东稀释、老股转让或激励平台扩股；结合公司公开高薪招聘“投融资总监”（要求硕士学历、5年以上经验），反映其正在筹划或推进资本化准备。\n然而，审慎尽调必须指出两项硬性信息缺口：截至2026年11月，主流工商与投融资平台仍将其标注为“未融资”（即未见公开披露的机构VC/PE融资轮次与估值），公开监管渠道也**未检索到其IPO辅导备案或明确上市时间表**，更无经审计的营业收入、净利润、毛利率及应收账款明细对外披露。外部投资机构若拟参与迪迈科技股权交易，绝不可仅凭“国产矿业软件第一品牌”叙事拍板，必须通过入场尽调穿透核验其标准化软件许可与重人力系统集成的收入结构，以及类似龙软科技式的账期垫资风险。\n\n### 2. 产品矩阵、底层技术壁垒与国内外软件正面交锋\n\n迪迈科技围绕“生产+安全”双主线，自主研发了涵盖**5大系列23个软硬件产品**的矿山数智化产品体系，四大核心支柱为**DIMINE三维数字矿山软件平台**、**矿山数字孪生系统**、**智能装备核心控制系统**（攻克井下无GPS环境的无人矿用车控制与智能凿岩台车导航定位）及**矿井智能按需通风系统**，并向上游激光雷达等三维感知硬件延伸。\n在核心的三维采矿软件领域，将DIMINE与海外巨头（达索Surpac、山特维克Deswik、Seequent Leapfrog Geo、Micromine）及国内竞品（3DMine、MapGIS）进行底层架构拆解，可以精准定位其护城河与短板：\n\n| 软件产品（厂商/产地） | 三维建模技术路线 | 底层算法与核心数据结构 | 现场适配优势与核心短板 | 国产法定规范兼容与替代能力 |\n| :---- | :---- | :---- | :---- | :---- |\n| **DIMINE**（长沙迪迈/中南系） | 显式线框/三角网建模（控制线+分区线，支持布尔运算），中南团队正持续补强RBF隐式建模 | **八叉树（Octree）+硬盘虚拟内存**支撑超大块段模型；**动态次级分块**高精度拟合边界；集成IDW/克里金估算 | **优势**：类AutoCAD绘图习惯与原生MapGIS数据交换显著降低迁移门槛；在德兴铜矿实现炮孔数据库、配矿解算与地测全覆盖定制。**短板**：欧美矿业资本圈国际认证生态及纯隐式动态更新体验仍追赶Leapfrog/Deswik | **极强**：原生贴合自然资源部GB/T 17766-2020五分类、GB/T 13908-2020及DZ/T 0383-2021，打通“三维模型—储量台账”确权与数据安全替代 |\n| **Surpac**（法国达索） | 经典显式线框建模（勘探线/剖面连接三角网） | 规则化块体模型（Regular Block Model）与台阶品位控制 | 全球矿山传统通用标准，但手工勾绘剖面繁琐、本土二次开发响应偏慢，面临国产替代压力 | 弱，需人工二次转换方能满足中国法定储量评审台账要求 |\n| **Deswik**（澳洲/山特维克旗下） | 显式+高级地下采矿工程设计与排产优化 | 与山特维克高端地下设备深度协同的排产优化引擎 | 全球地下金属矿排产软件霸主，与整机捆绑形成极高粘性（2022并购当年贡献6.2亿瑞典克朗收入） | 弱，主要服务欧美跨国矿企及国际标准体系 |\n| **Leapfrog Geo**（新西兰Seequent） | **隐式建模引擎标杆** | 基于径向基函数（RBF）的插值算法，模型随新钻孔数据自动动态更新 | 地质界面建模效率领先，但在国内矿山后端生产调度、按需通风与井下装备联动生态较薄 | 弱，偏重勘查地质建模，较少覆盖中资矿山全流程生产管控 |\n| **3DMine / MapGIS**（国内竞品） | 3DMine兼具显式、隐式及点云航测；MapGIS走矢量栅格一体化勘查交付路线 | 3DMine侧重轻量化三维采矿；MapGIS深耕地学GIS与规范自动剔除夹石 | 在国内部分环节与DIMINE形成竞争，但迪迈在地下数字孪生、井下无人装备控制与按需通风的全栈闭环上链条更完整 | 强，均原生适配中国自然资源部法定标准与勘查交付规范 |\n\n可见，迪迈科技的核心壁垒并非单一算法对欧美巨头形成代差碾压，而是**三重本土生态与渠道护城河的共振**：其一，以自然资源部法定储量规范和矿山数据安全为抓手，解决传统“CAD几何与Excel台账割裂”的顽疾，卡位央国企信创替代刚需；其二，依托中南大学数字矿山研究中心与中国矿业大学、北京科技大学、东北大学等全国30余所高校共建“数字矿山实验室”，从本科教学端前置培育熟悉DIMINE操作逻辑的工程师大军，构建类似工业CAD的底层用户锁定；其三，借力金诚信集团的战略股权纽带，获得了全球顶级地下矿服巨头的真实深井验证场景与商业协同。\n\n### 3. 客户结构、出海交付案例与中南系其他矿冶实体对照\n\n为跳出国内矿山存量内卷，迪迈科技采取了高度务实的“借船出海——跟随中资矿业巨头全球扩张”**路径。其产品与服务已覆盖全球20多个国家和地区（包括塞尔维亚、刚果金、赞比亚、纳米比亚、南非、印尼、哈萨克斯坦、俄罗斯、秘鲁、韩国等），成功落地**中色非矿、紫金塞尔维亚、中广核纳米比亚、西芒杜铁矿**等世界级海外标杆项目。近期（6月16日），迪迈科技与**北方矿业（2024年收入约11亿美元，在刚果金运营2个铜钴项目、津巴布韦1个铂族项目、沙特1个铜金勘探项目、苏丹1个金矿，并于2025年收购印尼KSK铜矿）在北京签署全链条战略合作协议，由单一软件采购升级为涵盖顶层规划、海外复杂工况定制、资源动态管理平台及人才培养的深度绑定。\n将视野拉宽至整个中南大学矿冶系产业化矩阵，迪迈科技之外的三类实体进一步折射出“越贴近后端资源提取与刚性环保，规模变现越快”的商业规律：在地信院方向，何继善院士依托**广域电磁法**（将探测深度从1000米拓至8000米，获2018年国家技术发明一等奖，探明油气等资源潜在经济价值超1.5万亿元）孵化的**继善高科**，已于2025年夏由何继善院士将价值3775万元的全部股权无偿赠与中南大学，并于2026年1月联合校方揭牌“中南大学非洲矿业研究院”；在冶环院方向，脱胎于柴立元院士团队的**赛恩斯（688480.SH）不仅登陆科创板且获紫金矿业旗下紫峰投资21.2%战略持股，依托矿冶环保与新材料业务2025年营收已达12.30亿元**（123,040.69万元）；同样来自冶环院的赵中伟院士团队，其“电化学脱嵌法盐湖提锂”3件专利以**1.048亿元**独占许可转让，产业化载体**中南锂业**在青海格尔木建成万吨级生产线并将碳酸锂单吨成本压低至2万元以内。\n\n## 四、跨学院横向对比：采矿端、工业大模型控制端与智能选冶端的变现效率与生态协同\n\n中南大学在智能矿山赛道的真正护城河并非局限于单一的资安院，而是罕见的“地（地信院何继善广域电磁探测/继善高科）—采（资安院王李管/李夕兵/董陇军/迪迈科技）—选（资生院孙伟/胡岳华/朱德庆）—冶与环（冶环院柴立元/赵中伟/赛恩斯/中南锂业）—智（自动化学院桂卫华/阳春华、2026年新设人工智能学院及湘江实验室）”全产业链跨学院闭环。依托这一完备学科链，中南大学不仅培养了全国锂电池企业约70%的核心研发人员以及128位民营上市公司负责人（含比亚迪王传福、三一梁稳根、山河智能何清华、格林美许开华、容百科技白厚善、邦普循环李长东、中矿资源王平卫等，合计市值约3.3万亿元），更凭借“两个70%”成果转化激励机制（技术转让/许可净收入或作价入股股权70%奖励科研团队），自2020年以来实现1071件专利转化、合同金额超21.79亿元，“十四五”期间单项过亿元重大成果转化达16项，在湖南合作设立企业超千家并培育出8家上市公司（含博云新材、山河智能、赛恩斯等）。\n\n### 1. 三大板块商业变现效率的底层逻辑差异\n\n横向对比资安院（采矿端）、自动化/人工智能学院（工业大模型与控制端）及资生院/冶环院（智能选冶与环保端），其商业变现效率清晰呈现出“资生/冶环院 > 自动化/人工智能学院 > 资安院采矿端”的梯度格局：\n\n| 对比维度 | 资安院（采矿端） | 自动化学院 / 人工智能学院（AI控制与装备防护端） | 资生院 / 冶环院（智能选冶、药剂与环保端） |\n| :---- | :---- | :---- | :---- |\n| **核心代表团队** | 王李管/毕林/钟德云、李夕兵/董陇军、李地元/王少锋、周健/齐冲冲 | **桂卫华院士、阳春华教授**、李建成院士（AI学院首任院长）、陈晓红院士（湘江实验室） | 孙伟/胡岳华、朱德庆（资生院）；柴立元、赵中伟（冶环院） |\n| **核心变现载体与路径** | 三维软件许可+矿山系统集成（迪迈科技）；微震灾害监测预警与非标工程咨询 | **大集团选冶全流程AI智慧大脑+火法/湿法闭环控制+井下重型装备主动安全防护** | **高频复购特种浮选药剂+亿元级专利许可+科创板矿冶环保平台+万吨级提锂/冶金示范线** |\n| **盈利能力与规模实证** | 除迪迈科技外缺乏大型独立商业化公司；纯软件在非煤采矿端客单价与标准化复制受限 | 阳春华牵头获2023年国家科技进步二等奖（联合江铜、恩菲、瑞林、株冶等）；2026年6月桂卫华团队落地**金川集团AI大脑**并牵头“十五五”首个金川国家级项目 | **变现效率最高**：赛恩斯2025营收12.30亿；赵中伟提锂专利许可1.048亿；孙伟胶体药剂占全球90%+IP并支撑我国1/3以上钨/锂辉石/萤石精矿供给 |\n| **客户付费刚性与ROI** | 偏安全合规与长期降本，受井下地质非标干扰大，矿主单点付费意愿分化 | 直击大型铜镍锌炉窑“黑箱”痛点与井下提升/铲运致命安全风险，头部央国企预算充裕 | **直接反映在利润表**：柿竹园钨回收率提8%+、粗精矿品位由5%—10%提至40%+；废酸多金属回收率>96%、危废削减90%+；碳酸锂成本压至2万/吨内 |\n| **核心制约短板** | 现场定制化重、回款易受周期拖累；硬岩非爆装备仍处先导试验期 | 对大客户特定工艺线的深度耦合周期较长，从示范厂向行业标准软件复制存在门槛 | 受锂、铜、钨等大宗商品周期影响明显；新工艺中试与环保工程前期资本开支偏重 |\n\n### 2. 2026年战略变阵：人工智能学院“借势工科”与自动化强势切入井下场景\n\n2026年成为中南大学打破学院藩篱、重塑智能矿山生态协同的关键拐点，三大动向正在改写院系间的资源格局：\n**第一，人工智能学院确立“不走传统计算机强校老路”的实用交叉战略。** 2026年5月组建、9月24日正式揭牌的中南大学人工智能学院为实体化二级学院，由校长李建成院士兼任首任院长，2026年首次高考直招145人。校方清醒认识到计算机科学与技术、控制科学与工程（第四轮评估均为A-）并非全校最顶尖王牌，因而拒绝盲目复制纯计算机强校拼通用大模型算力的路径，转而将AI作为工具“长进”矿业、冶金等A+优势学科中——学院战略咨询委员会13位院士中，多达7位来自冶金、矿业、材料与土木领域，并与中南大学新牵头建设的湖南省首个省实验室**湘江实验室**深度绑定（陈晓红院士卸任湖南工商大学党委书记回归掌舵，联合发布“湘江·具身大脑模型1.0”）。校方明确提出以“几年后矿山和冶炼厂一线有多少实际应用的智能系统出自该学院”作为终极检验标准；2026年8月，人工智能学院已率先与冶环院依托低碳有色冶金国家工程研究中心启动AI应用实验室共建，切入冶金第四科研范式转型。\n**第二，自动化学院桂卫华、阳春华团队正强势跨界“反攻”井下采掘装备智能化。** 过去外界多将桂卫华/阳春华团队视作有色冶炼自动化权威（其构建了国际首个可重构有色冶金智能模型库，并研制出我国首个有色冶金具身智冶垂域大模型）。但2026年6月其与金川集团的深度合作成果释放出强烈信号：该团队不仅完成了我国最大铜镍协同选冶产线的数字化方案与火法炉窑“机理+数据”黑箱破解，更直接切入传统采矿与矿山机械核心腹地——**攻克磁感应与视觉融合的矿山提升机钢丝绳毫秒级损伤识别与量化研判**（推动从“经验换绳”迈向“精准科学换绳”），并针对**井下铲运机攻克实时建图定位、人车目标识别与碰撞预判，建成“环境建图—精准定位—智能感知—分级制动”主动智能安全防护体系**。这意味着在“具身智能+井下重载装备主动控制”这一高价值交叉赛道上，中南自动化与人工智能板块已形成对传统采矿端的强力横向赋能与生态位延伸。\n**第三，“院士团打包+全球三大矿业枢纽”构筑难以复制的出海生态。** 面对国内矿山存量竞争，中南大学正以跨学院联合作战深度绑定中资与国际矿业巨头：在与**紫金矿业**的“地、采、选、冶、环”全产业链合作中，校方同步派出赵中伟（锂矿浮选与提锂）、柴立元（废酸资源化）、李夕兵（深部岩爆防控与智能采矿）三大院士团队，并由资安院开设“紫金国际采矿工程师班”；在海外实体支点上，则建成了**三大全球枢纽**——面向巴西及全球铁矿资源的**淡水河谷—中南大学低碳与氢冶金联合实验室**（朱德庆教授任主任，2025年与巴西米纳斯吉拉斯联邦大学签约共建海外分支，规划全球首套20万吨级全氢冶金示范线）、面向非洲铜钴金矿的**中南大学非洲矿业研究院**（2026年1月联合继善高科揭牌，李夕兵任专委会主任、柳建新任首任院长，联动紫金、洛阳钼业、中铁资源驻场刚果金与赞比亚），以及面向印尼镍钴资源的**中国—印尼新能源材料与冶金工程技术联合研究实验室**（格林美投资3000万美元联合中南大学与印尼万隆理工学院共建，已在印尼申请300余项专利、累计培养341名赴华硕士并提出2035年“百博千硕万技工”计划）。叠加“海外政府+中资出海企业+高校”三方订单式培养（近3年定向输送海外人才超1000名）以及与校友巨头邦普循环（宁德时代旗下电池回收龙头）的全生命周期资源再生合作，这一覆盖研发、标准、人才与政商资源的重型出海网络，构成了中南矿冶生态最深厚的商业护城河。\n\n## 五、三类群体的“押注”决策矩阵与系统性风险排雷指南\n\n综合前述行业盈利规律与中南团队穿透尽调，面向产业投资人、企业技术合作方及个人读博/职业发展三类群体，构建如下差异化决策矩阵。\n\n### 1. 三类群体精准“押注”决策矩阵\n\n| 决策群体 | 核心收益函数 | 优先押注方向（Tier 1 强推荐） | 审慎/结构性布局方向（Tier 2 条件参与） | 坚决回避/低性价比方向（Tier 3 慎入） |\n| :---- | :---- | :---- | :---- | :---- |\n| **产业投资人**（VC / PE / 产业CVC） | 追求高毛利、现金流健康、可规模复制及清晰退出路径 | **1. 选冶智能控制、特种浮选药剂与资源循环环保**（类赛恩斯、提锂/胶体浮选工艺包，ROI刚性且复购强）； **2. 轻资产ATaaS或纯产品直售、且具备澳洲/印尼/南美高溢价出海能力的矿山无人驾驶与作业机器人**； **3. 具备“高端整机+后市场备件服务”复利潜力的地下无轨装备国产替代** | **长沙迪迈科技（DIMINE）等非煤工业软件龙头**（前提：必须穿透尽调经审计财报，核实标准化软件许可占比、应收账款周转天数及明确IPO路径；适合以合理估值开展产业协同投资，切忌按高PS纯SaaS估值追高） | **1. 纯项目制国内煤矿信息化定制软件**（营收下滑与应收黑洞已获财报验证）； **2. 重资产自持车队运力承包模式**（毛利率仅0.5%—1.5%）； **3. 高校单点算法课题组无独立工程团队的早期概念项目**（TRL 3—5，极易沦为无买单方的学术外壳） |\n| **企业技术合作方**（大型矿企 / 矿服 / 装备主机厂） | 追求可量化的提率降本、破解深部/海外“卡脖子”难题与平稳交付 | **1. 选冶提效与井下设备智能防护**：优先对接**桂卫华/阳春华团队**（炉窑大模型、铜镍锌全流程控制、钢丝绳监测与铲运机主动防护）及**孙伟/赵中伟/柴立元团队**（浮选药剂、沸腾浮选、提锂与废酸治理）； **2. 深部与海外矿山数字化/防灾**：**迪迈科技**（三维建模与海外定制交付）+ **李夕兵/董陇军团队**（微震地声岩爆预警与非洲矿业研究院驻场联合攻关） | **装备主机厂（三一/铁建重工/徐工等）前瞻卡位**：可与**李地元/王少锋团队**共建深部硬岩非爆机械化开采中试平台，以企业工程制造能力补足高校短板，博弈下一代深地装备先发权；或将**周科平/史秀志团队**作为复杂采空区/爆破难题的专项顾问 | 直接把纯学术高校课题组当作“交钥匙工程总包商”采购大型软硬件生产系统（高校长于机理突破与原型研制，短于7×24小时现场运维与工业级软件交付，须绑定成熟产业实体联合承接） |\n| **个人读博与职业发展者**（硕博申请 / 教职 / 产业就业） | 平衡学术天花板、毕业确定性、起薪溢价与抗周期跨界能力 | **1. 学术/高校教职路线**：**李夕兵/董陇军团队**（2025新晋院士+2024新晋杰青，深地国家重大专项资源极强）、**周健/齐冲冲等青年人才团队**（学术上升势头猛、国家级/省级人才托举强）； **2. 产学研高薪与跨界就业路线**：**自动化/人工智能学院（桂卫华/阳春华及湘江实验室方向）或王李管/毕林/钟德云团队**（工业软件引擎、具身智能与井下SLAM控制，退可守矿冶巨头、进可切泛工业AI） | **资生院/冶环院（新能源提锂、低碳氢冶金、资源循环）及国际联合培养项目**（如紫金国际采矿班、印尼万隆理工联培、淡水河谷双中心）：适合愿意接受海外驻场历练、借中资矿业出海红利获取高额海外津贴与快速晋升的务实工科生 | 盲目冲着985名头进入缺乏“代码/控制/工艺经济”交叉训练的纯传统井下采矿或非标爆破小课题组，且自身既不愿赴偏远/海外矿区一线、又无清晰顶刊学术规划，易陷入“毕业出路窄、跨界门槛高”的困境 |\n\n### 2. 六大高危“红线”与系统性风险排雷指南\n\n无论采取何种押注策略，在2026年及“十五五”窗口期内，决策者均须对照以下六项硬性排雷清单逐一核查：\n\n> 1. **应收账款与营运资本“吞噬利润”陷阱**：传统矿山信息化项目的验收极易受下游周期与管理层更迭拖累。尽调任何矿山软件或集成标的时，务必死盯“应收账款/年营收”与“经营性现金流净额/净利润”两项指标——一旦出现类似龙软科技（应收账款达上年营收229.62%、营运资本/营收升至2.46倍）的恶化信号 ，无论订单故事如何宏大，均应坚决规避。\n> 2. **无人驾驶“效率虚标”与重资产折旧黑洞**：评估矿山无人驾驶标的，切忌迷信“累计测试里程”或“意向签约台数”，必须现场核查三组硬指标：全天候无安全员常态化运行比例、相对有人车的真实装运效率是否稳居95%以上（低于93.7%即成本倒挂），以及客户持车/产品直售等轻资产模式在总营收中的真实占比。\n> 3. **高校成果转化合规红线与“双开案”治理警示**：中南大学“两个70%”机制虽极大释放了转化动能，但2025年10月至2026年11月期间，中南大学原校长张尧学（2026年5月被“双开”并撤销院士）以及原党委常委、副校长郭学益（长期涉足冶金资源循环与成果转化链条，2026年7月被“双开”、11月因涉嫌受贿/行贿/贪污被提起公诉，官方通报直指其“违规经商办企业”“利用职务便利为他人在企业经营、项目合作等方面谋利”）相继落马。投资机构介入高校教授孵化企业前，必须穿透核查三大合规底线：核心专利是否履行了规范的资产评估作价入股与公示流程（杜绝职务发明私下无偿转移）、核心实控人是否触碰高校领导干部兼职持股红线，以及企业核心研发团队是否与高校在校研究生实现彻底的产权与人事剥离（防范IPO审核障碍）。\n> 4. **实验室TRL虚高与井下极端工况“死亡之谷”**：矿山现场存在高湿、粉尘、强震动、无定位信号与高地应力等极端挑战。对于TRL 4—6阶段的前沿技术（如深部硬岩非爆机械化开采、井下具身作业机器人、跨矿种泛化预测算法），企业切勿按成熟软件标准签订一次性全款合同，而应借鉴中南麓山概念验证中心“立项预拨≤30%、以现场中试指标验证为前提”的分阶段里程碑风控机制。\n> 5. **出海ESG评级困境与欧盟2027年强制碳/溯源合规壁垒**：出海虽是最大高毛利增量，但全球合规门槛正急剧收紧。一方面，国际可持续研究与媒体披露，MSCI将80%的中国矿业公司评级为ESG“落后”（laggard），短板集中于海外社区关系、原住民识别、劳工权益等社会治理维度及海外子公司碳排披露缺失；另一方面，**欧盟《电池法规》强制电池护照将于2027年2月18日生效**（覆盖所有进入欧盟市场的电动汽车及2 kWh以上工业电池），**钴、天然石墨、锂、镍的供应链尽职调查义务将于2027年8月18日强制落地**，且欧盟《关键原材料法案》（CRMA）设定了2030年单一非欧盟国家供应战略原材料占比不超过65%的红线。出海智能矿山方案（涵盖迪迈数字化底座、选冶控制与电池回收平台）若无法原生嵌入符合欧盟PEF方法学的全生命周期碳足迹采集与可信第三方溯源模块，将在2027年后直面国际供应链准入壁垒。\n> 6. **美方科研安全清单与跨国合作/留学的地缘合规边界**：尽管中南大学本体目前未被列入美国商务部BIS实体清单，但校内“轻质高强结构材料国防科技重点实验室”已被列入美国国防部（DoW/DoD）1286清单，且中南大学本体出现在南加州大学（USC）等美国高校的涉华高风险研究机构审查名单及部分涉美签证审查（如10043号总统公告外溢影响）讨论对象之中。因此，涉及高端算力硬件供应链的跨国研发项目，以及有志于赴美攻读涉敏STEM（尤其是粉末冶金、特种材料、导航感知与部分AI硬件方向）博士的个人申请者，务必提前开展出口管制合规评估，并做好澳大利亚、欧洲矿冶强校、新加坡或香港等多元化留学与国际合作预案。\n\n## 核心参考来源与一手出处（精选）\n\n- [interim-report-q1-2025.pdf - Sandvik Group](https://www.home.sandvik/siteassets/investors/reports--presentations/interim-reports/2025/interim-report-q1-2025.pdf)\n- [Mining - Sandvik Annual Report 2025](https://www.annualreport.sandvik/en/2025/our-operations/mining.html)\n- [易控智驾、博雷顿中报，无人矿卡赛道为何走出三条路？ - 凤凰网财经](https://finance.ifeng.com/c/8wHeJV48QwG)\n- [金诚信(603979)_公司公告_金诚信：2026年半年度报告新浪财经](https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=603979&id=12534437)\n- [王李管— 博士生导师- 长沙 - 中南大学教师个人主页](https://faculty.csu.edu.cn/wangliguan/zh_CN/index.htm)\n- [赛恩斯(688480)_公司公告_赛恩斯：2025年年度报告新浪财经 - 新浪网](https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=688480&id=12248391)\n- [电化学提锂中的法拉第材料:进展,挑战与性能强化方法](https://www.whxb.pku.edu.cn/CN/article/downloadArticleFile.do?attachType=PDF&id=39281)\n- [迪迈科技竞品公司信息](https://m.qcc.com/product/b06a015b-ca91-4432-a0af-86a3ba93c1a5.html)\n- [售前工程师招聘_长沙迪迈科技股份有限公司招聘](https://jobs.zhaopin.com/CC420733920J40887718513.htm)\n- [中南大学原校长张尧学被“双开”：助长学术领域不正之风和腐败问题](https://www.jiemian.com/article/14463554.html)\n- [郭学益，受贿数额特别巨大，给予国家工作人员财物 - 极目新闻](https://www.ctdsb.net/c1716_202611/2894794.html)\n- [Department of Defense List of Institutions of Concern: Section 1286](https://research.umn.edu/units/ric/export-controls/dod-list-institutions-concern-section-1286-list)\n- [Other High-Risk Parties - USC Office of Ethics and Compliance](https://oec.usc.edu/compliance-programs/international-activity/restricted-parties/other-high-risk-institutions/)\n- [矿卡“油改电”：绿色矿山建设的关键一战 - 经济参考报](http://jjckb.xinhuanet.com/20261112/9a21924c91f947d7a70c8b9a0947a490/c.html)\n- [智慧矿山建设技术集成与数据治理现状及升级路径研究 - 工矿自动化](http://www.gkzdh.cn/article/doi/10.13272/j.issn.1671-251x.2025100056?viewType=HTML)\n- [以煤矿智能化建设推动煤炭工业协同转型 - 人民论坛网](https://www.rmlt.com.cn/2025/0206/722550.shtml)\n- [齐鲁工业大学(山东省科学院) 科技成果选编](https://kjj.huainan.gov.cn/group4/M00/0A/8F/rB40qWRtzbOAcdWjAJEUoejV-hE805.pdf)\n- [2026矿山机械设备前十名国内外头部矿机企业实力盘点 - 网易](https://www.163.com/dy/article/L2H4H7JI05387VOC.html)\n- [龙软科技(688078)_公司公告_龙软科技：2025年年度报告新浪财经](http://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=688078&id=12228473)\n- [美腾科技：关于对2025年年度报告信息披露监管问询函的回复公告](https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=688420&id=12433033)\n- [净利润行业第17，智能矿山业务潜力大|北路智控 - 网易](https://www.163.com/dy/article/KROE0DMQ05568W0A.html)\n- [大华会计师事务所(特殊普通合伙)关于山西科达自控股份有限 ... - 新浪网](http://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=920932&id=12486727)\n- [北路智控(301195) 最新新闻 - Moomoo](https://www.moomoo.com/hans/stock/301195-SZ/news)\n- [研发投入近4亿元，北路智控的矿山智能驾驶开始进入兑现期 - 财富号](https://caifuhao.eastmoney.com/news/20261116171631153065980)\n- [Robotruck行业深度报告：无人矿卡：智驾掘金矿山先行 - A股-研报详情](http://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/search/rptid/845912197686/index.phtml)",
+      "origin_url": ""
+    },
+    {
+      "id": "726abd784f5c8323",
+      "title": "AI时代985文科的突围指南：戳破伪风口，卡位高杠杆与非共识出路",
+      "subtitle": "Gemini Deep Research 深度研判（含 3 张高清量化图表）· 就业重定价逻辑、五大伪风口排雷、AI 主航道与五条非共识蓝海",
+      "published_at": "2026-11-29T23:25:00Z",
+      "source_label": "Deep Research · AI与职业突围",
+      "topics": [
+        "AI与科技",
+        "宏观与增长"
+      ],
+      "summary_zh": "基于 2025–2026 宏观就业与薪酬实证数据，构建“责任门槛 × 现实摩擦”双维重定价框架，量化拆解五大伪风口与 5 年净现金流账本，系统给出 AI 治理/Agent 架构主航道、五条高信任非共识蓝海及 90 天可执行行动清单。",
+      "body_md": "# AI时代985文科的突围指南：戳破伪风口，卡位高杠杆与非共识出路\n\n先把最核心的判断摆在桌面上：在2026年的当下，AI真正加速淘汰的并不是“文科”，而是“坐在屏幕前、按固定流程搬运信息、且无需承担最终责任”的初级白领——初级程序员和初级文员正在经历同频出清1。 如果你还沿着“大厂基础内容运营、4A初级文案、普通律所诉讼助理、无硬核实习的英港一年制水硕、裸辞脱产考公”这几条惯性老路走，985文凭不仅救不了你，反而可能因为你放不下“名校体面”而让你在拥挤赛道里加速贬值4。\n985文科真正切实可行的出路，在于把“985”这块招牌从“执行岗敲门砖”**重构为**“高信任场景的信用抵押物”**，沿着两条主线完成错位突围。第一条是AI主航道内的**“规则定义与兜底生态位”，包括AI安全治理与大模型三轨制备案合规、偏向业务流程落地的“AI+产品经理/企业级Agent架构师”，以及大厂专家级领域数据策略与评测8；第二条则是跳出纯互联网与体制内窄门、真正与众不同的五条非共识蓝海：中企深水区出海的“本地摩擦解决者”、受益于2026年证监会新规与民企代际交接的“上市公司董秘办（证代→董秘）/总裁办幕僚”、欧盟CBAM碳关税与供应链劳工审计催生的“真ESG合规”、聚焦线下算账与高净值信任的“存量物理资产运营（城区刚需康养、港新家族办公室非投资岗、头部商管产品化运营）”，以及反微SaaS逻辑的“B2B精品轻交付工作室”12。\n在展开具体路线之前，先做一次清醒的口径校准：本文引用的宏观规模、备案与监管规则来自教育部、国家网信办、证监会及国务院办公厅等官方文件，行业数据交叉比对了麦可思、麦肯锡、Gartner、IDC、德勤及多份2025–2026年招聘平台与商业媒体实测样本。由于不同城市与头部/尾部企业之间的薪酬方差极大，且部分招聘均薪与市场缺口源自猎头或第三方机构估算，文中均会逐一标明出处属性与限制条件，不兜售“文科生才是AI时代大赢家”的廉价鸡汤，只摊开账本、门槛、避坑红线和90天可执行动作。\n\n## 一、底层重定价逻辑：AI到底淘汰了什么，又把什么推向高价？\n\n要找对出路，先得看清当下就业市场的真实底盘。教育部数据显示，2026届全国普通高校毕业生规模预计达1270万人，同比再增48万人20；多家财经与教育媒体估算，叠加往届未就业人员、考研考公回流及预计突破65万人的归国留学生，全年求职总池规模突破1500万至1600万人21，而媒体引述智联招聘报告称面向应届生的有效校招岗位约567万个23。供给端高校已在剧烈出清传统文科：教育部数据显示，2020至2024年全国高校撤销本科专业点达5345个24；据虎嗅2026年统计，10多所985高校近期合计撤销或停招本科专业超200个，其中四川大学2019–2025年减少39个、山东大学撤销27个、吉林大学2022年至今停撤22个，新闻传播、外语翻译、传统管理与艺术类成为重灾区25。\n更直白的现实写在就业质量报告里。据虎嗅梳理高校官方年报，南京大学新闻传播学院2025届101名本科毕业生中仅有42人直接就业（不足半数），超半数选择升学；华东师范大学传播学院2024届122名本科生中，去单位就业的仅35人（不足30%），58.20%选择升学25。麦可思研究院《2026年中国本科生就业报告》显示，2025届本科生毕业半年后全国平均月收入为6435元（“双一流”院校8366元、工学7033元），而文学（5997元）、艺术学（5926元）、法学（5868元）和历史学（5796元）全部低于全国本科均值4。据新浪平台刊载的2026年一线城市校招薪资汇总（非官方普查统计），985本科纯人文专业首年总包多在7万–10万元、新传8万–12万元，即便读到双985硕士，纯人文总包中位数也仅约11万元、新传和社会学约12万元，与计算机算法类（中位数30万元）拉开近三倍差距6。\n然而，把这一切简单归咎于“学文科没用”是一种偷懒的误判。2026年最反常识的信号在于：**靠写基础代码吃饭的工科生和传统商科精英，正在与基础文科生同步遭遇“估值杀”。** 麦可思2026报告显示，2025届计算机类专业工作与专业相关度已从2021届的78%大幅下滑至62%27；2026年国内互联网大厂围绕AI提效的裁员潮中，前端、测试开发与初级后端工程师首当其冲2；猎头机构发布的《中国AI大模型人才报告2026》指出，AI行业基层岗位正在塌陷，0–1年经验初级算法工程师供需比达3:1，仅懂模型调参的岗位更达5:110。海外白领高地同样承压：据行业求职机构综合报道，麦肯锡2025年裁撤约5000个岗位（约占全球员工10%），其全球管理合伙人公开表示全公司6万名“员工”中已有2.5万个是AI Agent，新晋合伙人数从2022年的400人腰斩至2025年的224人28；商学院端，哈佛商学院与MIT斯隆管理学院2024届求职MBA毕业生中均有约23%在毕业三个月后未接受录用，GMAC 2026年10月调查更显示全球MBA申请量同比下降13%、美国各类商管研究生项目申请量骤降25%29。\n当然，对于“AI裁员潮”也必须保持理性辨别，不能照单全收科技公司的公关叙事。哈佛商业评论2025年底对1006名全球高管的调研揭示了一个重要反证：虽然90%的公司以AI为由裁了人，但**仅有2%的公司是在AI落地并真实实现效率提升后才裁员的**；另有研究显示约三分之一的雇主已经重新招回了25%–50%的被裁岗位30。许多企业借AI之名消化前期过度招聘、把人力预算转向GPU基建，但这也恰恰暴露了AI落地的真实瓶颈——据行业技术分析引述Gartner与IDC 2026年数据，高达**89%的企业AI Agent试点陷入停滞**，Gartner预测超40%的智能体AI项目将在2027年底前因成本失控、ROI不清或治理失效被取消31；2025年德勤澳大利亚及加拿大公司还因提交给政府的报告中含有AI编造的学术引文而遭遇退款与声誉打击28。\n透过这些跨文理的出清与反弹数据，AI时代的真正定价法则已经清晰。媒体引述麦肯锡2026年职场技能研究指出，**“AI工具使用能力”的重要性排名正在持续下滑**（正沦为像Word、Excel一样的无溢价标配），而“结果判断与风险核验能力”一年内从第20位飙升至第6位33。AI把“纯屏幕信息生成”的成本压向零，却同步推高了“承担最终后果（责任与信任门槛）”**和**“解决真实世界摩擦（跨文化、制度与线下博弈）”的稀缺溢价。我们可以按这两个正交维度，将985文科面临的就业生态划分为四个区间：\n\n| 战略生态位 | 责任门槛 × 现实摩擦特征 | 典型岗位与业态 | 985文科战略动作 |\n| :---- | :---- | :---- | :---- |\n| **硅基替代区（彻底逃离）** | 低责任（容错高、易标准化）× 低摩擦（纯屏幕信息处理） | 基础文案、纯文字翻译、低端数据标注、标准化客服、合同与数据初审1 | **坚决撤离。** 德意志银行2026年报告测算AI替代人力的ROI回收期平均仅8–14个月2，985学历在此毫无护城河。 |\n| **粗放内卷区（慎入低溢价）** | 低责任（无制度背书壁垒）× 高摩擦（线下体力/低毛利竞争） | 网红非标主理人小店、低毛利跨境铺货、传统地推与粗放代理14 | **警惕陷阱。** 虽不易被AI直接替代，但缺乏定价权与抗风险能力，极易陷入租金与流量绞杀。 |\n| **规则与治理区（AI主航道）** | 高责任（必须由人定边界与签字验收）× 中低摩擦（人机与制度衔接） | AI合规与三轨备案、大模型安全评测与红队策略、企业级Agent与AI+产品定义8 | **向上夺取定义权。** 把文科的逻辑思辨、规则理解与用户洞察挂载到AI业务闭环中，用AI放大个人杠杆。 |\n| **高信任稀缺区（非共识蓝海）** | 高责任（强信用抵押与风险兜底）× 高摩擦（跨国博弈、监管与线下算账） | 中企出海GR与劳工合规、上市公司董秘办与治理、硬科技B2B销售、真ESG审计、刚需康养与港新家办治理15 | **向右上方跨界套利。** 985文凭的信用筛选价值在此达到峰值，避开存量踩踏，赚制度与物理摩擦的钱。 |\n\n看懂这套双维重定价逻辑，就能明白过去两年许多985文科生陷入困局的根源：985文凭在“低责任、低摩擦”区一文不值，但在“高责任、高摩擦”区却是极强的初始杠杆28。 当涉及海外政府沟通、上市公司合规信披、百万元级工业品B2B订单或高净值家族信托时，交易成本的核心是“信任”。客户和老板愿意为985学历背后的筛选信号与认知上限买单，前提是你必须把学历挂载在“有真摩擦、需人兜底”的载体上，而不是拿它当脱离商业现实的护身符。\n\n## 二、先排雷：2026年正在收割985文科生的五大“伪出路”\n\n在谈“去哪”之前，必须先砍掉五条看似光鲜体面、实则正在批量消耗985文科生黄金三年和家庭积蓄的死胡同。在当前的就业水位下，**精准避坑本身就能让你跑赢同届多数竞争者。**\n**第一坑：掏空家底读无硬核实习的“英港澳一年制水硕”。** 2026年归国留学生预计突破65万人22。据澎湃新闻调研，英、美、澳、加等国1–2年制硕士学费通常在30万–60万元，叠加生活费后总成本普遍达50万至150万元7；但公开就业统计显示，海归期望月薪平均约2万元，首份工作实际平均月薪却仅约1.3万元38。更具警示意义的是新京报2026年9月报道的一项对照实验：三位学者虚构4500份简历投递2250个真实岗位，发现在其余条件一致的前提下，**海归硕士获得面试反馈的概率相对本土硕士低16.2%**5。其主因并非单纯的情绪排斥，而是“统计性偏见”——雇主对中等名气海外院校缺乏了解，叠加猎头调研显示一年制硕士平均实习时长仅为国内硕士的1/3，HR既怀疑实操能力又担忧留任成本5。需要客观看待的是，外资企业及部分新兴科技与跨境企业（如字节跳动2024年校招样本）对海外一年制硕士偏见显著更小，真正沦为负ROI重灾区的是“中等排名海外院校 + 零硬核实习 + 盲目回国挤传统内资企业”的组合5。\n**第二坑：毕业后盲目“裸辞脱产考公”赌小概率事件。** 猎聘数据显示，约30%的2024届人文社科毕业生涌向考公考编（理工科仅14%），直接推高了竞争烈度——2027年国考过审人数达345万人，平均报录比约97:1（最热岗位达6063:1），历史学在全国国考中甚至仅剩2个边疆岗位4。很多人把脱产考公当成“零成本避风港”，却算漏了最贵的隐性账：毕业前三年是职场技能定型的黄金窗口期39，一旦脱产两年未上岸，不仅消耗生活与培训支出，还彻底失去应届生身份，回流社招时连大厂门槛都够不到。985文科生走体制内，更务实的策略只有两条：要么在校期间精准冲刺985定向选调（近年整体报录比约8:1至15:1，显著优于普通国考），同时提前想清3–5年最低服务期约束与地方财政收入分化（年综合收入从6万到25万元跨度极大）；要么先入职积累可迁移技能，在职备考40。\n**第三坑：轻信“提示词工程师”和底层数据标注的“AI入门捷径”。** 2024年一度爆火的专职“提示词工程师”在2026年已明显边缘化——新一代模型推理与意图识别能力大幅增强，配合RAG管道及斯坦福DSPy等自动化提示优化框架，企业普遍将其内化为全员基础技能而不再专设高薪岗位43。而底层数据标注更是加速收缩的流水线：行业分析显示，数据标注自动化率已从三年前约30%跃升至60%以上，纯人工标注市场份额从2023年的68%预计骤降至2026年的29%，2024年行业约80%的融资流向自动标注与合成数据公司，传统劳动密集型企业拿到的融资不足5%34。虎嗅2026年6月对北京Boss直聘151份数据标注JD的拆解显示，84个日薪/兼职岗中位数仅185元/天，基础全职月薪仅4K–5K，且最残酷的是**AI公司HR明确反馈极少从基础标注员中晋升提拔高薪训练师**，底层标注几乎是一条锁死上升通道的死胡同34。\n**第四坑：受幸存者偏差诱导，裸辞做“AI科普卖课”或全职“独立开发微SaaS”。** 社交平台上高频刷屏的“文科生靠AI副业月入过万”，背后藏着严峻的行业账本。知识付费端，36氪2026年8月调研披露，2025年知识付费流量获取成本暴涨120%，用户整体完课率不足15%、复购率低于8%，叠加2026年主流AI平台迎来涨价潮（如Seedance 2.0生成一条15秒720P视频约消耗30.89万Token、成本约15元），缺乏私域信任池的普通人连算力与投流账单都难以覆盖47。独立开发端，MicroConf对1000余个独立SaaS的调查显示月收入中位数仅约500美元48；行业复盘文章估算，约92%的微型SaaS项目在18个月内失败，97.4%的独立产品月收入低于1000美元，许多爆款案例本质上是靠卖课、社群和咨询变现的“内容型开发者”49。据虎嗅引用数据，截至2025年6月全国一人有限责任公司（OPC）虽已突破1600万家，但SoloNest社区2500余个真实样本中仅20%跑通商业闭环，另有行业调研显示52%的OPC创业者最大卡点在于稳定获客50。\n**第五坑：追逐光鲜的线下与政策“伪风口”。** 典型陷阱包括三个：其一，用积蓄在网红街区开“非标主理人咖啡/买手店”——资产界2026年调研揭示，主理人真实月营业额普遍在3万–8万元，但月租加物业逼近2万元、人工再加1.5万元，免租期一过便难以为继，**主理人三年存活率不到15%**14；其二，轻信“花几万考碳排放管理师挂靠躺赚”——人社部《国家职业资格目录》中根本无此准入资格，且碳管理岗位均须在岗履职，不存在挂靠市场，正规的“碳排放管理员”职业技能等级培训费多在2000–6000元之间52；其三，误入披着“银发经济高端养老规划师”外衣的高压金融推销陷阱——部分险资代理人及HWP体系因“重业绩、轻合规”在2026年频遭监管处罚，甚至爆出青岛“全国销冠”任某敏涉案本金3亿–4亿元被立案侦查的恶性事件54。\n为了把“选对路”和“踩进坑”的真实财务代价量化，基于2025–2026年公开薪酬样本、英港一年制硕士典型投入（按50万元计）、脱产备考成本（按5万元/年计）以及目标路径职级涨幅假设，我们构建了985文科毕业后5年累计净现金流对比模型（逐年累加税前现金流并扣除直接现金投入，不含隐性时间贴现）57。\n\n![985文科的现实账本：传统路径拥挤失血，选对赛道5年累计净现金流相差超6倍](./images/specials/arts-ai-fig-1.png)\n\n这组账本揭示了一个冷酷的财务规律：**对于普通家庭的985文科生而言，最大的职业损失往往不是“第一份工作起薪低”，而是“花大钱或耗费黄金两年去买一个无法改变赛道属性的身份”。** 只要停留在传统低壁垒白领或高机会成本的脱产路径里，5年累计净现金流往往被锁死在20万–60万元区间57。想要跳出这个重力井，必须果断切换坐标。\n\n## 三、AI主航道内的“真出路”：别卷代码，抢占定义权与合规兜底权\n\n2026年春季招聘季，“顶级AI大厂抢夺文科生”一度刷屏，36氪等科技媒体引述公开数据称，2026年以来头部AI企业中文科类岗位占比已从约5%提升至20%–30%；脉脉平台2026年1–7月新发AI岗位量同比暴涨789.47%9。**但你必须先给这个热搜挤掉一半水分：** 首先，脉脉统计的新发AI岗位平均月薪63,160元（同比仅微增2.74%）是被稀缺的大模型算法与AI科学家（月薪中位数13.2万元）拉高的整体均值，绝不代表文科生入场即拿高薪9；其次，BOSS直聘《2026人才趋势报告》显示，AI标签本身的薪资溢价已从2022年的3.3倍回落至2025年的2.6倍，行业已进入“量在涨、价在剧烈分层”的理性期9。\n挤干泡沫后，AI行业留给985文科生的真实增量依然非常扎实，因为2026年的竞争重心正从“造模型”全面转向“用模型、做合规、跑通B端落地”60。下面这组来自一线招聘JD的交叉拆解，清晰展现了AI非纯算法岗位的真实能力权重与薪酬断崖。\n\n![AI主航道的真实分层：客户需求定义权重反超编程，底层标注与核心治理薪资差逾十倍](./images/specials/arts-ai-fig-2.png)\n\n在这片结构性分化的AI主航道里，985文科生只有**三条真正具备长期复利的切入路径**：\n\n### 1. AI安全治理、大模型“三轨制”备案与红队策略评估\n\n这是目前供需缺口极为显著、且与法学、政治学、社会学、哲学和新闻传播高度契合的刚性方向。2026年3月起，国内由“算法备案、大模型备案、AI应用登记”构成的三轨制合规框架全面落地11。国家网信办官方公告显示，截至2026年10月31日，全国累计已有1245款生成式AI服务完成备案、955款应用完成登记61；而截至2026年中，行业实务文章援引“清朗·整治AI应用乱象”专项行动统计称已处置违规AI产品1.4万余款11。据合规实务总结，企业备案通常需要满足明确的量化底线：生成测试题库≥2000条、风险拒答专项题库≥500条、拦截词库覆盖至少17类安全风险且建议不低于1万词、评估测试题集覆盖31类风险场景11。在海外，欧盟AI法案（EU AI Act）、NIST AI风险管理框架及多国数据出境监管同样构成出海AI产品的合规门槛35。\n据猎头报告《中国AI大模型人才报告2026》估算，全中国具备AI安全评估实战经验的专业人员不足3000人，而2026年市场需求预计超过1万人，AI安全工程师年薪中位数达**55万元**10。但这里必须给文科生划清技术边界：行业指南（2026年Q2数据）显示，国内0–2年经验的AI安全工程师月薪3万–5万元主要面向具备编程与系统安全背景的技术岗，非技术背景若强转底层安全工程往往需要18–24个月系统补课35。文科生切忌和计算机科班卷底层攻防，应当精准卡位三条非纯代码细分线：**AI治理与备案合规（对接国内外法规与审计）**、**大模型内容安全与风险治理运营（设计越狱测试集、检测幻觉与版权/伦理风险）**，以及**AI伦理与政策研究**35。\n**切实可行的抓手：** 目标是出海大厂、外企或涉外律所的文科同学，可重点考察国际隐私专业人士协会（IAPP）认证——**CIPP/E**（欧盟隐私保护，2026年考试费550美元）、**CIPP/CN**（中国个保法/数安法/网安法）与**AIGP（AI治理专家，2026年考试费649–799美元）**65。这组认证完全不限法学专业和学历，在读学生即可报考，是目前跨境数据与AI治理领域极具国际认可度的敲门砖65。同时务必补齐大模型基础技术术语（如SFT、DPO、RAG、Agent调用链与OWASP LLM Top 10常见风险），做到能与研发团队同频对齐风险边界35。\n\n### 2. “AI+产品经理”与“企业级Agent业务架构师”\n\n很多文科生看到AI产品经理JD里写着“熟悉LLM、RAG、Agent”便自我劝退。事实上，一份基于2025年5–6月中、新、美三地99个真实AI产品与运营岗位的社区开源调研显示，**93.9%的岗位对非技术背景友好，34.3%同时对零经验或1–3年新人友好**，字节、阿里、美团的实习与校招通道相对成熟70。36氪2026年对AI产品经理六大细分方向的拆解，为非技术背景画出了清晰的攻防边界：应当**坚决避开“大模型底层PM”和“AI平台与开发者PM”**（极度依赖算法、代码与API架构经验），集中火力主攻**AI+产品经理**（在成熟C端产品中嵌入AI、定义交互边界）、**企业级AI/Agent产品经理**（梳理B端金融、制造、供应链、客服等真实工作流并核算ROI），以及**垂直AI原生应用PM**（AI法律、教育、设计、陪伴等）9。\n对2026年爆火的FDE（前沿部署工程师）也需保持清醒。《中国FDE岗位白皮书2026》虽然证实客户沟通与需求挖掘（97.5%）和方案设计/PoC（82.5%）的重要性已超过编程（65%），且产品经理出身是可查证转型案例中占比最高的两类背景之一，但真实数据同样泼了冷水：国内FDE月薪中位数为2万–3万元（月薪5万以上仅占6%–7%），Boss直聘核心岗中58%要求3年以上经验（1–3年经验中位数仅1.3万元），且近7成需要频繁出差驻场，对应届生极不友好8。 因此，985文科应届生最稳健的阶梯是：**以大厂“AI内容/数据/用户运营”（头部大厂月薪参考1.1万–3万元）为第一站**，在实战中熟练运用Dify/Coze搭建业务流、构建RAG知识库并学会核算Token推理成本，1–2年后自然切入企业级Agent产品经理或B端解决方案架构师8。\n\n### 3. 大厂专家级领域数据策略与模型评测（只作跳板，警惕知识抽取悖论）\n\n低端拉框标注正在消亡，但高阶偏好对齐（RLHF）、复杂推理评测与多语种/美学数据构建却展现出极高人均产值——专攻高阶LLM数据的美国Surge AI以约110人团队在2024年创收约12亿美元，专家数据匹配平台Mercor估值已达100亿美元46。国内阿里给硕士学历AI训练师开出2万–3.5万元×16薪，字节开出2万–4万元×15薪，小红书“AI标注产品”开出2万–4万元×16薪；垂直领域中，金融标注专家时薪可达150–200元，法/德/荷等小语种专八及戏剧影视美学背景同样稀缺34。\n但这里必须点破一个反直觉的职业风险：**“人类知识被抽取后的自我替代悖论”**——已有学术编辑和资深内容从业者在帮大模型完成高阶训练与打分、将隐性品味沉淀进模型权重后，自己的纯评估需求反而被压缩（例如2025年马斯克旗下xAI便裁撤了约500名数据标注员）59。因此，985文科生切入专家级训练师的唯一正确策略是将其当成“进入头部大模型核心业务线的跳板”**：入职后迅速从“自己写题打分”升级为“制定评测集标准、管理外包数据质量、做Bad Case归因”，在1–2年内向**AI数据产品经理（头部通用Agent数据PM公开报价可达6.5万–9.5万元×15薪9）或产品策略岗跃迁。\n\n## 四、真正“不一样”的五条非共识出路：赚物理摩擦、制度红利与信任溢价的钱\n\n死盯北上广深互联网大厂和普通公务员考试，本质上是在最拥挤的存量池里互相踩踏。只要把视野拉开到2026年“十五五”开局的真实产业周期——**制造业全球化深耕、资本市场强监管治理、全球供应链碳与人权合规、人口深度老龄化及存量资产洗牌**13——你会发现五条多数文科同学尚未看懂、但极度依赖985文科底色且抗AI替代的非共识赛道。\n\n### 非共识出路一：中企“深水区出海”的本地摩擦解决者\n\n2026年的中国企业出海早已不是“深圳做亚马逊铺货”，而是全面进入**海外建厂、本地实体化经营与地缘合规博弈**的深水区。海关总署数据显示，2026年前8个月我国外贸同比大增17.6%，其中对东盟、拉美分别增长20.6%和18.5%74；第三方白皮书调研显示，约90%受访中企计划深耕中东（84%首选沙特、79%选阿联酋），2026年印尼、越南、泰国新增中资企业注册量同比增超60%75。\n然而，中企的海外合规与跨文化治理极其薄弱。《2025–2026年中企出海调研报告》显示，**68%的受访中企尚未建立海外业务风险管控机制或仅有基础方案**77，行业调研更指出跨国岗位12个月内的失败率高达34%78。2026年的惨痛案例接连上演：某头部新能源企业在新加坡设立1新元空壳控股公司持有印尼工厂股权，因缺乏商业实质被新加坡税务局追缴24%资本利得税及滞纳金，亏损逾200万新元（超千万元人民币）；某国内短视频企业在印尼以大米、食用油折抵法定开斋节现金补贴（THR），引发工会罢工及劳动、移民两部门联合惩处导致业务停滞36；在美国市场，联邦法院数据显示2024年中国企业涉美跨境电商案件1302起中TRO（临时限制令）占比达75.62%，2026年三大高发辖区批量立案量同比再增两成以上79；在欧美地缘侧，欧盟对中国电动车加征最高35.3%反补贴税并依据《外国补贴条例》调查金风科技，美国将比亚迪、蔚来、宁德时代纳入1260H清单77。\n**真实见解：** AI可以一秒翻译十种语言，但AI去不了沙特谈判Nitaqat本地化雇佣配额，安抚不了印尼工会，跑不通印尼PT PMA外资公司的银行反洗钱开户，也拿不下欧洲客户桌上的百万美元储能电站订单36。 985文科生在这里有三个高含金量切口：\n第一是**海外GR（政府关系）、用工与本地化合规**。多份2025–2027年出海人力资源白皮书预计，数据合规专家需求年增超200%，双文化背景管理者薪资溢价达40%–60%，阿拉伯语、西班牙语、葡萄牙语及东南亚小语种叠加目标国劳动法、税务与政府沟通能力极为抢手12。第二是**硬科技/制造业海外B2B商业化与大客户销售**。前程无忧《2026年出海人才市场洞察》显示，销售类岗位占整体出海招聘的41.7%（海外销售单岗占22.7%、平均月薪1.97万元），新能源行业出海均薪达23,683元，阳光电源、欣旺达等龙头企业的海外储能销售经理/总监月薪可达2.5万–5万元×14–20薪；更重要的是外派溢价，智乐聘汇总显示字节、小鹏外派员工总薪酬普遍提升30%–50%，宁德时代、小米上浮25%–45%并另附地区津贴与住房补助74。第三是**涉外知识产权与跨境争议协同**，绕开国内律所低价诉讼战，法学与外语背景可切入中美双团队协同的48小时TRO案情评估、供应链合规整改或进一步考取USBAR美国执业律师资格（需注意美国联邦法院正式出庭必须由美国持牌律师承担）65。唯一需要提前规划的门槛是，前程无忧数据显示出海招聘中无经验岗位占比已降至6.8%（3–4年经验占31.1%、5年以上占26.7%）74，因此应届生应优先瞄准新能源、车企、消费电子和央国企“一带一路”项目的**校招海外管培生与驻外销售/合规助理**，用2–3年海外现场流动性换取跨越国内论资排辈的超级杠杆。\n\n### 非共识出路二：上市公司“董秘办（证代→董秘）”与民企代际交接的核心幕僚\n\n大多数文科生看到“秘书”二字就本能联想到月薪四五千的行政打杂岗，却忽视了2026年资本市场刚刚出台的一项**直接利好高素养复合文科生的硬核制度红利**。\n2026年4月24日，中国证监会正式公布《上市公司董事会秘书监管规则》（5月24日起施行），这是我国资本市场首部专门针对董秘监管的部门规章84。新规强力推动了董秘岗位的专业化与实体化：强制要求上市公司聘请证券事务代表（证代）并设立由董秘分管的独立一级工作部门（董秘办），享有独立预算与信息调阅权；硬性规定董秘必须具备**5年以上财务、会计、审计、法律合规或金融从业经验（或持法考/CPA证书并具5年以上工作经验）**，禁止冲突兼任；并规定**董秘离职后空缺期不得超过3个月**，直接倒逼全市场上市公司及拟IPO科技制造企业建立正规内部梯队16。薪酬端，据公开财报统计，2025年A股董秘平均年薪创下**77.78万元**历史新高（同比增4.4%），科创板董秘均薪更达**91.29万元**86。\n与之共振的是**中国民营企业的集体“代际交接潮”**。创一代普遍步入60岁以上退休期，麦肯锡调研显示中国民企二代主动接班意愿仅30%–40%（远低于欧美60%以上）87。无论是引入职业经理人还是海归二代推动组织数字化与资本化，大量年营收数亿至数十亿的先进制造隐形冠军都极度缺乏“高信任复合幕僚”（总裁办、董事长助理、证券事务专员），招聘平台数据显示总裁/董事长秘书月薪普遍在1.5万–3万元，远高于普通行政岗位89。\n**为什么这是985文科的绝佳错位赛道？** 董秘办与总裁办的核心能力是“极致的制度文本严谨度 + 政商与机构投资者沟通情商 + 法律财税底线思维”——AI能草拟公告，但绝不可能替董秘去和交易所博弈、主持股东会或在合规追责书上签字16。985法学、中文、新闻、政治学与经管同学，只要放下对“去制造大厂/专精特新民企总部”的偏见，从证券事务专员、投资者关系（IR）或总裁办切入，同步在职拿下完全不限专业的CPA核心科目**或**法考（注：2018年4月28日后入学的全日制非法本需读法硕或从事法律工作满3年方可报法考，而CPA对所有文科零专业限制92），熬足3年晋升证代、满5年经董事会推荐考取董秘资格证（注意：董秘资格培训不接受个人报名，必须由上市公司或拟上市公司董事会出具推荐函94），这是一条反35岁危机、越老越吃香的稀缺通道。\n\n### 非共识出路三：从“写PPT的伪ESG”切入“全球供应链真合规与欧盟CBAM碳关税”\n\n过去几年不少机构把ESG包装成“帮大公司抄模板写公关年报”的泡沫行业，但2026年三大刚性铁拳同时落地，彻底把ESG洗牌为决定中国企业出口与上市生死的硬合规：\n首先是**欧盟碳边境调节机制（CBAM）于2026年1月1日正式进入实施期**，钢铁、铝、水泥、化肥、氢能及电力等出口欧盟商品的碳成本显性化（行业测算以钢铁为例，预计2026年出口成本增加300元/吨，2032年免费配额取消后将增至1050元/吨，CBAM凭证将于2027年开卖并首次清缴）13。其次是**资本市场强制披露与鉴证落地**：据中国上市公司协会统计，截至2026年6月底已有2718家A股公司披露2025年度可持续发展报告（披露率49.81%），《企业可持续披露准则》要求引入第三方鉴证且数据误差率低于5%；港交所亦将雇佣、劳工准则等关键指标转为强制披露15。第三是**跨国供应链劳工合规动真格**：2026年8月车灯龙头星宇股份粗暴劝退百余名校招应届生（107人离职），员工将材料提交至欧洲客户与港交所后，**大众汽车启动专项合规调查，梅赛德斯-奔驰合规机构（BPO）正式立案审查**，叠加德国《供应链尽职调查法》（LkSG）、欧盟《企业可持续尽职调查指令》（CSDDD）及21家车企联盟的SAQ评估问卷，公司股价腰斩并波及H股上市核查15。\n**真实见解与避坑法则：** 星宇股份案敲响了行业警钟——ESG里的“S（社会责任与劳工合规）”与“G（治理内控）”已成为与“E（碳核算）”同等硬核的准入红线，这恰恰是法学、社会学、公管、国际政治与外语专业985文科生的主场15。但入行必须严守现实认知：一方面，不要轻信培训机构“零基础拿证即年薪20万”的噱头（双碳市场调研显示零基础应届生起薪多在7K–10K，一线初级碳管理岗8K–15K53），也绝不要去50人以下中小企业做“平均编制2人、年预算不足50万”的纸面ESG专员100；另一方面，应当集中投递四大会计师事务所ESG咨询与鉴证组（资深高级经理年薪80万–120万元）、**TÜV莱茵/SGS/Intertek等国际第三方核查机构**，以及**车企、动力电池、光伏、消费电子等出海链主的可持续发展与供应链合规部**（行业招聘口径初级专员15万–25万元、经理30万–50万元）100。把英语读写、SAQ/CSDDD合规规则、ISO 14064标准与基础Python数据清洗结合起来，就能与只会写宣传文案的同行彻底拉开身位15。\n\n### 非共识出路四：物理世界的“高信任算账人”——刚需康养、港新家办与头部商管资产盘活\n\n线上流量通胀到极限、房地产旧周期落幕后，线下物理世界并非没有机会，而是从“靠地段和概念赚钱”彻底切换为“靠精细化算账和人性信任赚钱”14。985文科生下沉物理世界，切入点绝不是体力服务，而是三个高壁垒运营入口：\n**入口A：银发经济的“刚需算账运营”与品质银发文旅。** “十五五”（2026–2030年）是我国第二次婴儿潮步入深度老龄化的历史拐点，目前银发经济规模约7万亿元，不同权威与机构测算2035年将达19万亿至30万亿元；2025年老年旅游市场达7892亿元（+12.3%），携程50+银发旅游订单同比增26%72。但行业数据同时无比冷峻：全国4.17万家养老机构平均入住率仅约45%（低于60%–80%盈亏线），**全行业仅约4%实现稳定盈利**17。真正赚钱的不是远郊豪华养老盘，而是**城区嵌入式护理院/认知症照护中心（≤100床，上海50床案例常年入住率95%+，护理费3000–6000元/月）与100–300床城区公建民营医养结合项目**17。其壁垒本质是“算账科学”：严控人房比（1:4–6）、精细化失能护理分级定价、对接长护险与医保定点、吃透GB/T 35796评级补贴17。同时要警惕薪资两极分化：小型普通养老院行政院长月薪仅4K–6K，而大型集团级养老业务负责人或高端院长月薪可达5万–8万元×13薪106。社会学、公管、心理学与营销背景同学应避开小散机构与高压保险推销，锁定**头部连锁康养集团的运营管培与政企对接岗**，或切入面向具备独立支付能力的新银发人群的**错峰康养旅居与文化社交产品策划**108。\n**入口B：中国香港、新加坡及内地家族办公室（SFO/MFO）的非投资治理岗。** 德勤研究推算香港单一家办在本地直接聘用超1万名全职专业人员110；新加坡2026年8月起实施的新规收紧13O/13U税务优惠门槛（指定资产门槛分别达2000万及5000万新元），强制要求在首个获批年度基期末补足2或3名专业人员（至少1名非家族）并维持20万–100万新元年度本地最低支出，叠加Robert Half 2026调查指出新加坡家办对外部招聘的依赖度持续上升19。除核心投资与量化岗外，家办存在大量高度依赖人文信任与跨境统筹的非投资岗位：**家族治理与传承架构协调、全球身份与子女高端教育规划、慈善与影响力投资、跨境合规及家族办公室幕僚（Chief of Staff / 私人事务统筹）**112。需清醒看到家办极少直接招收零经验应届生，《全球家办薪酬基准报告》（585名专业人士样本）显示家办高度青睐**专业服务机构（四大/律所）与银行/投行背景**116。985文科生（尤其法学、外语、经管及人文涵养深厚者）最切实的跳板是先进入港、新、沪的**四大私企与家办服务组、头部家事信托律所或私人银行客户服务线**（如上海家办助理起薪参考1.2万–1.8万元/月117），积累2–3年高净值圈层信任背书后再切入家办核心席位。\n**入口C：头部商管与一线硬科技园区的“产品化资产运营”。** 2024–2026年全国新增的至少180个非标/策展型商业体中，具备差异化辨识度的不足15%，其余深陷“红砖墙+手冲咖啡+买手店”同质化与退铺潮14；受2025年地方土地出让收入较2021年峰值跌超50%冲击，大量三四线区县城投产业园沦为入驻率不足30%的“很新的废墟”118。但在行业大洗牌中，把“非标体验”做成可复制、可审计现金流的头部商管却逆势高盈利：华润万象生活2025年在营135座商场平均出租率97.2%、NOI利润率65.7%（深圳万象天地年租金10.82亿元）；百联ZX二次元商业矩阵场内品牌全国销冠占比超90%；一线城市聚焦生物医药、智能建造的“基金+招商+投后生态”市场化园区持续招人（猎聘样本显示上海生物医药招商年薪12万–24万元，央企商管与金融产业园运营高管月薪2.5万–5.5万元）14。985艺术史、中文、历史、社会学同学千万不要自己下场开脆弱的主理人小店，而是把你的审美（Taste）与内容策展力卖给华润、大悦城、百联、凯德等头部商管或一线硬科技产城平台，去做能扛住坪效考核与REITs退出审计的专业资产运营14。\n\n### 非共识出路五：“Vibe Coding + B2B确定性结果”的精品轻交付工作室\n\n如果你确实想脱离职场、借助AI工具做轻资产创业，请彻底绕开“开发C端微SaaS躺赚订阅费”的幻想。除了前述92%微SaaS阵亡率之外，更致命的是**AI自动化链路的“相乘衰减效应”**：虎嗅对一人公司（OPC）的拆解指出，若一条业务交付链路包含5个串联节点，即便AI在每个节点都能做到人类80%的合格度，全链路的最终合格率也不是80%，而是 0.8 × 0.8 × 0.8 × 0.8 × 0.8 \\= 32.8%51。这意味着任何想靠“纯AI全自动交付”赚快钱的轻项目，一旦链路拉长就会产出无法验收的残次品；唯有在关键节点嵌入懂业务的人类做架构定义与质检兜底，才具备真实商业定价权51。\n\n![轻创业的冷酷数学：长链路AI自动交付必然衰减，B2B精品工作室盈利能力碾压网红小店](./images/specials/arts-ai-fig-3.png)\n\n在这套冷酷的商业数学之下，具备1–3年行业积累或强执行力的985文科生，做轻创业最切实的切口是借助**Vibe Coding（Claude Code、Cursor、秒哒等自然语言构建工具）+ 业务理解**，开办**1–2人的“B2B精品轻交付工作室”**，不卖标价几十元的C端订阅，而是直接向有预算的企业卖“经过人工验收的确定性结果”18：\n其一是帮中小企业做“3万–8万元级AI业务诊断与PoC可行性验证”。营销与企业服务调研显示，2026年企业实际AI支出平均达上年4.7倍（中位数2.2倍）124，但大量外贸公司、中型律所和连锁机构不敢盲目砸几十万上马完整系统。根据AI定制交付服务商（如小火堆科技）公开的2026年参考报价体系，**3万–8万元、2–4周交付的PoC验证**已成标准起步档——核心交付物并非庞大底层代码，而是50–100条真实历史用例评测集、一个用Dify/Coze或Vibe Coding跑通的最小原型，以及帮老板决定“值不值得继续投钱”的架构评估报告18。你可以联合一名校友或前司工程师按项目分成，你负责B端商务拓展、业务边界梳理、验收标准定义与客户陪跑。\n其二是帮长三角、珠三角工贸制造企业做“海外LinkedIn信任资产 + GEO（生成式引擎优化）”精品B2B获客代运营。2026年全球B2B外贸买量严重通胀，Google Ads竞价失控且AI垃圾站泛滥，海外采购商越来越习惯直接在ChatGPT、Perplexity和LinkedIn上检索并背调供应商125。传统工厂老板极度缺乏能用专业英文撰写行业案例、经营真实高管领英人设、并让品牌进入AI搜索推荐答案的复合团队128。985外语、新传、商科生把AI当成70%的信息初稿杠杆，把精力押在差异化商业叙事和真实采购心理上，基于上述轻资产交付模型测算，单个客户按年或按项目收费5万–8万元，一年稳健服务6–10家企业即可实现约18万–54万元年净利57。\n必须死守一条铁律：**绝不裸辞空想，绝不先花三个月闭门做产品。** 务必在职或在校通过“一句话MVP测试”和校友网络先拿下前1–2个付费标杆单（哪怕首单折价收费），跑通收款与验收闭环后再考虑放大49。同时坦然接受个人交付“年营收约100万–120万元”的物理时间天花板，把它当成攒现金流、锤炼B2B销售力的超级跳板51。\n\n## 五、不讲空话的落地手册：赛道总览、分专业配对与90天行动清单\n\n下表将本文提出的所有高胜率出路浓缩为一张战略对照卡，直观对比各赛道的专业适配、真实薪酬分层、硬抓手与最大隐性坑点。\n\n| 出路方向 | 最适配985文科专业 | 起步年薪 → 3–5年参考区间 | 核心硬门槛与高ROI抓手 | 最大隐性坑点与避雷 |\n| :---- | :---- | :---- | :---- | :---- |\n| **1. AI安全治理 / 三轨备案合规** | 法学、政治学、社会学、哲学、新传 | 非技术合规/风控运营约18万–35万 → 45万–80万+（全行业AI安全工程师年薪中位约55万）10 | 吃透网信办三轨制量化指标；考IAPP **AIGP / CIPP/E / CIPP/CN**（不限专业）；懂LLM/RAG基础与OWASP Top 1011 | 别和计算机科班卷底层攻防代码（纯非技术转底层安全工程需18–24个月），聚焦治理、备案与评测策略35 |\n| **2. AI+产品经理 / 企业级Agent架构师** | 新传、经管、心理、社会学、中文 | AI运营/初级PM约15万–28万 → 36万–70万+9 | 避开大模型底层PM；用Dify/Coze/Vibe Coding做通2个真实业务Demo与评测报告；补齐Token成本与ROI测算逻辑9 | 零经验别硬冲FDE（58%卡3年经验且近7成频繁驻场），先借大厂AI运营或垂直实习搭跳板8 |\n| **3. 专家级领域数据策略与模型评测** | 外语（小语种专八）、法学、金融、中文、影视美学 | 头部大厂24万–48万 → 转AI数据PM可达60万+9 | 硕士学历或强垂直专业壁垒；具备“制定规则与Bad Case归因”而非机械打分的能力34 | 坚决远离日薪185元的外包画框标注；警惕知识被抽取后自我替代，1–2年内转产品/策略34 |\n| **4. 中企出海GR、合规与硬科技B2B销售** | 外语（阿/西/葡/东南亚语极佳）、法学、国关、经管 | 18万–28万（含外派上浮） → 40万–80万+74 | 接受驻外或高频出差；懂目标国劳动法/财税/清真准入规则或工业品B2B开发；外语可独立谈判36 | 避开低毛利纯铺货小外贸，优先进新能源、储能、车企、通信、消费电子出海龙头80 |\n| **5. 上市公司董秘办（证代→董秘）/ 民企幕僚** | 法学、经管、中文、政治学、新传 | 证专模型测算14万–20万（总裁秘书市场价18万–36万） → 证代30万–45万 → 5年后冲击A股董秘均薪77.78万57 | 在职考**CPA**（完全不限专业）或法考（法本/法硕/3年法务）；进入专精特新、拟上市或已上市科技制造企业16 | 董秘资格培训须由上市公司/拟上市公司董事会推荐，不可个人盲报；警惕无实质治理的家族草台班子16 |\n| **6. 全球供应链“真ESG”与CBAM碳合规** | 法学、社会学、外语、经管、公管 | 零基础碳核算8万–18万；四大/链主ESG专员15万–25万 → 经理30万–60万（四大高经80万–120万）53 | 进四大ESG组、国际核查机构（TÜV/SGS）或出海链主；掌握SAQ劳工审计、CSDDD、CBAM与ISO 1406413 | 绝不花数万考“山寨碳排放证挂靠”；不去预算不足50万的小微企业做纸面PPT53 |\n| **7. 物理世界资产运营（刚需康养/家办/头部商管）** | 社会学、公管、历史、艺术史、经管、外语 | 头部平台起步14万–24万（普通养老院基层偏低） → 商管/康养高管/港新家办35万–80万+106 | 只进头部平台（华润/大悦城/百联、连锁刚需康养集团、四大/私行跳板至港新家办）；建立坪效/人房比算账思维14 | 严防自己开非标主理人小店（三年存活<15%）；警惕披着养老外衣的高压保险销售骗局14 |\n| **8. B2B精品轻交付工作室（AI PoC / 出海GEO）** | 全文科（强烈建议具备1–3年职场或项目实战经验） | 轻资产模型测算起步期18万 → 成熟期50万–80万年净利18 | 懂Vibe Coding/工作流编排或B2B英文内容营销；先拿下1–2个付费标杆单再放大18 | 绝不裸辞空想；绝不做同质化C端微SaaS或低质AI卖课；坦然接受120万年营收个体天花板47 |\n\n### 分专业精准配对与硬门槛避雷\n\n不同文科专业的底牌差异很大，切忌盲目照搬同一模板。纯人文专业（中文、历史、哲学、艺术史）最忌讳陷入自我贬低或盲目挤学术独木桥（高校青年教师“非升即走”已极度内卷131）。你们的隐性武器是高密度文本抽象能力、审美判断（Taste）与伦理思辨，最顺手的组合是“大厂AI内容运营→AI+产品/叙事与评测策略”、“头部商管策展与存量商业运营”，以及“拟上市制造企业总裁办/董秘办 + 在职考CPA”。\n**新闻传播与外语专业**必须彻底告别“纯采编”和“纯翻译”的旧路径132。你们手握出海浪潮最直接的武器，首选“英语/小语种 + 出海新能源、消费电子、工业品B2B商业化或本地化合规”，次选“出海品牌独立站与LinkedIn+GEO增长运营”，或凭借小语种专八与海外社媒理解切入国际传播中心及多语言模型评估34。\n**法学、社会学、政治学与公共管理专业**最适配制度规则与复杂冲突赛道。法学本科/法硕手握法考通行证，应主动跳出国内传统诉讼价格战83，主攻AI治理与网信备案、跨境数据出境与涉外TRO协同、欧盟CSDDD供应链劳工合规以及上市公司董秘办；非法本的社科与公管同学则务必看清两个硬性准入壁垒——国家专利代理师资格考试明确限定理工科大专及以上学历135，而2018年4月28日后入学的全日制非法本不可直接裸考法考（需攻读法硕或从事法律工作满3年）92——因此非法本同学切入治理与合规，应果断绕开法考硬卡，改用CPA（完全不限专业）**或**IAPP（AIGP/CIPP，完全不限专业）完成资质破局65。\n**经管与商科专业**需认清头部投行公募极端“二八分化”与传统初级财会核算岗72.4%替代率的现实6。与其死磕券商中后台和普通银行柜员，不如立刻将财务建模和商业分析能力嫁接到产业端：担任企业级AI Agent的业务ROI架构师、四大或链主企业的CBAM碳成本与ESG鉴证分析、硬科技制造企业董秘办与海外财税合规，或借港新专业服务跳板切入家族办公室治理96。\n\n### 985高校最容易被浪费的核武器：跨学院“校友套利”\n\n几乎所有关于文科生出路的讨论都漏掉了一张985综合性大学独有的王牌——**你身边就坐着全中国最密集的硬科技、工科与AI科研人才。** 2026年10月国务院办公厅《关于适应人工智能技术发展助力构建就业友好型发展方式的意见》明确力推“科技成果+创业”与高校跨学科“微专业”建设137。本校计算机、微电子、自动化、新能源与生物医药学院走向产业化的科研团队，普遍存在三个硬伤：讲不好打动投资人与地方引导基金的商业故事、搞不定海外市场B2B获客与合规落地、缺乏懂公司治理与财税底线的早期运营合伙人。\n与其在文学院双选会上和几百名同专业同学挤寥寥数个银行客服名额4，不如直接跨过校园马路，去参加本校工科创新大赛、AI实验室开放日、校友硬科技沙龙，或辅修本校计算机/数据科学微专业137。**在文科池子里你是同质化的多数派，但在工科与硬科技创业圈里，一个听得懂技术边界、能扛商业化与合规的985文科搭档，恰恰是高溢价的绝对稀缺品。**\n\n### 未来90天可执行行动清单\n\n无论你正面临秋招/春招，还是已工作1–5年感到职业天花板逼近，都可以立刻按以下四个阶段跑通最小验证闭环：\n\n> 1. **第1–14天（止损与精准锚定）：** 对照本文第二部分，立刻叫停盲目报山寨证、买高价水课或无退路裸辞的冲动；结合专业底牌与家庭抗风险能力，从8条真出路中严格锁定1条主攻赛道和1条备选赛道。在Boss直聘、猎聘和LinkedIn上精读目标方向30份真实JD，逐条提取高频技能词、经验年限与真实薪资中枢，用一手岗位需求替代社交媒体二手焦虑。\n> 2. **第15–45天（打造硬核作品集或启动高ROI微能力）：** 瞄准AI应用、产品与运营方向的同学，不要只在简历上写“熟练使用ChatGPT”，而是亲手用Dify、Coze或Claude Code完成“3+1实战作品集”——3个解决真实业务痛点的AI工作流或原型（附完整报错复盘与Token成本测算）加1份针对具体垂直场景的竞品与评测分析报告9。瞄准AI合规、出海、董秘或ESG方向的同学，同步启动硬核抓手：如备考IAPP（AIGP/CIPP）、CPA核心科目、小语种商务口语，或系统精读5份头部新能源/车企的2025年度可持续发展报告及网信办备案细则。\n> 3. **第46–70天（借船破冰与内部转岗）：** 在校生切忌死盯传统海投网申，立刻通过985校友群、本校工科孵化器、LinkedIn与脉脉直连目标团队业务负责人，优先拿下薪资未必最高但业务极核心的垂直实习（如大厂AI数据/内容运营、出海新能源海外市场部、四大ESG鉴证组、拟上市公司董秘办实习）。在职1–5年的职场人，先在原公司内部主动认领AI工作流提效或出海/合规边缘项目——行业报告显示2025–2026年大量中小企业约70%的AI应用人才来自内部转型而非高价外招10，把老东家变成零试错成本攒项目履历的练兵场。\n> 4. **第71–90天（市场真实反馈与动态纠偏）：** 用“业务问题→个人方案→可量化结果”彻底重构简历（摒弃行政流水账）70，集中投递50个精准垂直岗位或向10位目标行业从业者/猎头做信息访谈；若计划探索B2B精品轻交付工作室，则通过落地页或校友网络完成首轮付费意向测试123。以90天后的真实面试邀约率或首笔付费反馈作为唯一裁判，验证有效即全力深耕，反馈冰冷则果断切换备选赛道。\n\nAI时代确实终结了985文科生凭一纸名校文凭轻松进入高薪白领的旧红利，但它并未封死向上通道。真正被时代甩下的，是那些一边依赖名校光环寻求心理安慰、一边拒绝走进真实商业摩擦与复杂责任现场的人。**脱下孔乙己的长衫，带上985的信用底牌与学习韧性，去到技术需要人定规矩的地方、去到中国企业出海撞墙的地方、去到实体资产与庞大财富需要人精细算账的地方——那里少有同质化内卷，才有真正的定价权。**\n\n## 核心参考来源与一手出处（精选）\n\n- [2025 年后AI、Agent 与企业级AI 浪潮：经济与行业重构全景、谁将](https://blog.csdn.net/heartforever2025/article/details/171112580)\n- [一夜裁掉8万人！AI替代潮席卷科技行业，程序员成了重灾区 - 凤凰网](https://i.ifeng.com/c/8sD5oK3nlvV)\n- [https://finance.sina.com.cn/stock/t/2026-07-06/doc-inifvqsf1875761.shtml](https://finance.sina.com.cn/stock/t/2026-07-06/doc-inifvqsf1875761.shtml)\n- [https://m.36kr.com/p/4075112170657673](https://m.36kr.com/p/4075112170657673)\n- [https://m.bjnews.com.cn/detail/1788827295169839.html](https://m.bjnews.com.cn/detail/1788827295169839.html)\n- [https://www.sina.cn/news/detail/5363662765425146.html](https://www.sina.cn/news/detail/5363662765425146.html)\n- [https://www.thepaper.cn/newsDetail_forward_31146517](https://www.thepaper.cn/newsDetail_forward_31146517)\n- [https://fdesky.com/whitepaper.html](https://fdesky.com/whitepaper.html)\n- [一文讲透AI产品经理：六大方向与转型指南](https://m.36kr.com/p/4056869551461507)\n- [中国AI大模型人才报告2026：月薪13万的塔尖与消失的底座](https://www.hendersonexecutive.com/news/179.html)\n- [大模型备案vs 大模型登记：2026年AI产品合规路径详解 - 腾讯云](https://cloud.tencent.com/developer/article/2736065)\n- [中企出海AI与合规人才需求增150%，EOR需求年增120% - 知识库](https://www.humancehr.com/knowledge-base/china-overseas-talent-demand-ai-compliance-150)\n- [CBAM碳关税服务 - Intertek 中国](https://www.intertek.com.cn/service/CBAM.html)\n- [非标商业的“能力定价”：头部商管的产品化实验与“伪非标”的资产陷阱](https://m.zichanjie.com/article/857113.html)\n- [https://www.huxiu.com/article/4888346.html](https://www.huxiu.com/article/4888346.html)\n- [https://www.huxiu.com/article/4823101.html](https://www.huxiu.com/article/4823101.html)\n- [http://www.e-nian.com/news/shownews.php?id=2815](http://www.e-nian.com/news/shownews.php?id=2815)\n- [https://www.xiaohuodui.cn/blog/detail/enterprise-ai-platform-custom-c…](https://www.xiaohuodui.cn/blog/detail/enterprise-ai-platform-custom-cost-and-timeline-guide-2026/)\n- [新加坡家族办公室2026｜13O／13U条件、费用与流程｜卓越移民](https://www.premiervisagroup.com/zh-cn/immigration-programmes/singapore-family-office)\n- [有人预测：明后年，中国的应届毕业生或面临这几个结局，太真实了](https://view.inews.qq.com/a/20260930A029Y500?uid%5B0%5D=516601340&uid%5B1%5D=516601340)\n- [2026年，1270万毕业生的天崩开局](https://news.creaders.net/china/2026/05/22/3006442.html)\n- [从“学历躺赢”到“能力说话”，职计划分享2026海归求职破局路径](https://finance.ifeng.com/c/8w94RImjzSf)\n- [存量时代下薪资重构：学历贬值、AI替代，年轻人该如何破局 - 网易](https://www.163.com/dy/article/L97TVFO80553K5ZV.html)\n- [被撤销的5345个专业点：老师找课上，学生忙转向 - 南方网](https://news.southcn.com/node_64549305f1/41b4ccfdd1.shtml)\n- [https://www.huxiu.com/article/4907244.html](https://www.huxiu.com/article/4907244.html)",
+      "origin_url": ""
+    },
     {
       "id": "5563dc71a3f83786",
       "title": "中国与全球矿业格局对比、智能化演进及未来薪资前景深度研判",
