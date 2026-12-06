@@ -2,170 +2,172 @@
   {
     "id": "3cd8e70171d1007f",
     "topic": "宏观与增长",
-    "headline": "宏观与增长：高盛、摩根大通 vs 央视经济 双视角聚焦",
-    "updated_at": "2026-11-30T02:53:33Z",
-    "wall_street_angle": "高盛、摩根大通近期在「宏观与增长」方向重点讨论：《European Stocks Are Forecast to Rise in 2027 Even as Earnings Growth Slows》；《The Outlook for Retail Stocks as Black Friday Approaches》。核心偏重全球资产定价、市场波动应对与跨区配置风险。",
-    "china_official_angle": "央视经济同期围绕「宏观与增长」重点释放：《中消协等三部门发布消费提示：警惕上门维修计价陷阱》；《国家统计局：11月份制造业采购经理指数有所回升》。核心偏重宏观基本面韧性、政策落地节奏与实体产业数据。",
+    "headline": "宏观与增长：高盛 vs 央视经济、央视财经 双视角聚焦",
+    "updated_at": "2026-12-06T01:27:48Z",
+    "wall_street_angle": "高盛近期在「宏观与增长」方向重点讨论：《Why Individual Investors Are Increasingly Seeking Out Alternative Assets》；《China’s GDP Is Expected to Increase 4.5% in 2027 as Export Growth Remains Solid》。核心偏重全球资产定价、市场波动应对与跨区配置风险。",
+    "china_official_angle": "央视经济、央视财经同期围绕「宏观与增长」重点释放：《APEC带动效应持续释放 企业迎新商机》；《[第一时间]推动经济持续向新向优向好 吉林：供热目标提至22℃ 告警机制守护万家暖》。核心偏重宏观基本面韧性、政策落地节奏与实体产业数据。",
     "divergence_note": "外资机构侧重市场预期交易与全球传导链条，国内权威口径侧重中长期政策落地与实体经济指标；建议结合下方两方一手原文交叉核对时间差与数据基数。",
     "watch_points": [
-      "核对双方最新引用的量化指标：49.4%",
+      "核对双方最新引用的量化指标：4.5%",
       "对比 高盛 原文假设与 央视经济 政策表述是否存在预期差",
       "如需深度研判，可将相关原文导出 Google Docs 后由本地 Antigravity 生成深度专刊"
     ],
     "wall_street_item_ids": [
-      "3ba73ccfc48572c0",
-      "a150c70ae643a2fc",
-      "70182180f4a1b14d"
+      "29a30ae68666e7bb",
+      "5a1cfc13f6b8f4a8",
+      "3ba73ccfc48572c0"
     ],
     "china_official_item_ids": [
-      "63a3a1e2d89030d8",
-      "08b9061eddc89185",
-      "58783b52cc0cf927"
+      "e9378c5d6c52c3da",
+      "03c1a52250dede9d",
+      "e013953a5c509742"
     ],
     "is_ai_generated": false
   },
   {
     "id": "21b400ab949c5a77",
     "topic": "智能矿山",
-    "headline": "智能矿山：全球矿业 vs 中国矿山、矿山政策 全球与中国双视角",
-    "updated_at": "2026-11-30T02:53:33Z",
-    "wall_street_angle": "全球矿业前沿与国际研报（全球矿业）近期聚焦：《EACON ORCASTRA upgrades and mining AI agent: deployment and planning notes for engineers - Geomechanics.io》；《EACON announces significant ORCASTRA upgrades plus new mining AI agent - International Mining》。核心偏重矿山 AI 安全与降本、自动化采运装备（AHS）、关键矿产与 IT/OT 融合。",
-    "china_official_angle": "中国矿山政策与产业一线（中国矿山、矿山政策）同期聚焦：《中国智慧矿山建设有望带动超3000亿元市场 - 维度网》；《兰花集团伯方煤矿系统化推进智慧矿山建设》。核心偏重国家矿山安监局智能化标准落地、露天矿无人驾驶矿卡集群与井下减人增安。",
+    "headline": "智能矿山：全球矿业、国际矿业研报 vs 矿山政策、中国矿山 全球与中国双视角",
+    "updated_at": "2026-12-06T01:27:48Z",
+    "wall_street_angle": "全球矿业前沿与国际研报（全球矿业、国际矿业研报）近期聚焦：《The Digital Mining Pulse Issue 3: Turning Africa’s mining potential into lasting value - Mining Review Africa》；《Mining crafts smarter, safer operations through AI》。核心偏重矿山 AI 安全与降本、自动化采运装备（AHS）、关键矿产与 IT/OT 融合。",
+    "china_official_angle": "中国矿山政策与产业一线（矿山政策、中国矿山）同期聚焦：《青海省能源发展（集团）有限责任公司智慧矿山综合管控平台三期项目标段一 - qhdzzbfw.gov.cn》；《从“论吨卖”到“论克算” 贵州铜仁锰矿精开赋能产业蝶变》。核心偏重国家矿山安监局智能化标准落地、露天矿无人驾驶矿卡集群与井下减人增安。",
     "divergence_note": "海外巨头与国际咨询（McKinsey/Deloitte/PwC/IEA）偏重存量大型矿山单点 ROI、AI 选矿与预测性维护及脱碳；中国路径在顶层安全政策强牵引下，露天矿新能源无人矿卡集群与智能化煤矿规模化落地节奏领先全球。",
     "watch_points": [
-      "核对全球与中国矿山最新引用指标：3000亿元",
+      "重点跟踪全球无人矿卡（AHS）出货量与中国煤矿/非煤矿山智能化常态化运行率",
       "对照《金属非金属矿山智能化建设指南（2025年版）》与中国露天矿无人矿卡商业化进展",
       "点击顶部/底部「智能矿山」专栏，可一键查阅全球与中国动态流及精选权威研报专刊"
     ],
     "wall_street_item_ids": [
-      "f46337d5a4e4d445",
-      "3781a3de55521355",
-      "13ec2e46e9d26871"
+      "fea14469fd2bfeca",
+      "72498da8538a9320",
+      "f65f4e812cd572b5"
     ],
     "china_official_item_ids": [
-      "1ed04faf053dfea6",
-      "7a4ea994d00bd3f5",
-      "f4a1693cde6c247e"
+      "7d20e6edb5fd74d1",
+      "08aa7295a5e75fa4",
+      "0766c8995fe31a2d"
     ],
     "is_ai_generated": false
   },
   {
     "id": "6cef72fec3cd54c0",
     "topic": "AI与科技",
-    "headline": "AI与科技：高盛、摩根士丹利 vs 央视经济 双视角聚焦",
-    "updated_at": "2026-11-30T02:53:33Z",
-    "wall_street_angle": "高盛、摩根士丹利近期在「AI与科技」方向重点讨论：《What Will Determine the Durability of the AI Investment Cycle?》；《Is the AI Investment Cycle Durable?》。核心偏重全球资产定价、市场波动应对与跨区配置风险。",
-    "china_official_angle": "央视经济同期围绕「AI与科技」重点释放：《蓄势聚能阔步行——11月全国各地经济社会发展观察》；《中国经济大讲堂 | 剖析具身智能产业新机遇》。核心偏重宏观基本面韧性、政策落地节奏与实体产业数据。",
+    "headline": "AI与科技：高盛 vs 央视经济、央视财经 双视角聚焦",
+    "updated_at": "2026-12-06T01:27:48Z",
+    "wall_street_angle": "高盛近期在「AI与科技」方向重点讨论：《Why AI Capex Will Impact Markets Beyond Tech in 2027》；《How AI Is Reshaping the Workplace at Goldman Sachs》。核心偏重全球资产定价、市场波动应对与跨区配置风险。",
+    "china_official_angle": "央视经济、央视财经同期围绕「AI与科技」重点释放：《发展新质生产力地方实践 | 点绿成金，青海聚势前行》；《【数说经济】从两个“50.9%”看中国经济动能向新》。核心偏重宏观基本面韧性、政策落地节奏与实体产业数据。",
     "divergence_note": "外资机构侧重市场预期交易与全球传导链条，国内权威口径侧重中长期政策落地与实体经济指标；建议结合下方两方一手原文交叉核对时间差与数据基数。",
     "watch_points": [
-      "重点跟踪「AI与科技」后续官方月度数据与投行下一次展望修正",
+      "核对双方最新引用的量化指标：50.9%, 34.9个百分点, 22个月",
       "对比 高盛 原文假设与 央视经济 政策表述是否存在预期差",
       "如需深度研判，可将相关原文导出 Google Docs 后由本地 Antigravity 生成深度专刊"
     ],
     "wall_street_item_ids": [
-      "0aded9a106b17a98",
-      "15a9a982c90d9c76",
-      "19a464a697db5b6a"
+      "f5bfe30b7ca8f4d1",
+      "ae720b40fb9a5131",
+      "0aded9a106b17a98"
     ],
     "china_official_item_ids": [
-      "c6f55de918f57ec3",
-      "e07ce75c9e5d6c2c",
-      "bbee87d58392897f"
-    ],
-    "is_ai_generated": false
-  },
-  {
-    "id": "7ca321248b23afce",
-    "topic": "股市与资产配置",
-    "headline": "股市与资产配置：高盛 vs 央视财经、央视经济 双视角聚焦",
-    "updated_at": "2026-11-30T02:53:33Z",
-    "wall_street_angle": "高盛近期在「股市与资产配置」方向重点讨论：《How Hedge Funds Are Navigating Stock Market Volatility》；《Japanese Stocks Are Projected to Rally Again in the Coming Year》。核心偏重全球资产定价、市场波动应对与跨区配置风险。",
-    "china_official_angle": "央视财经、央视经济同期围绕「股市与资产配置」重点释放：《[朝闻天下]财经老王 A股重要调整今起实施 “稳股市”还有招》；《A股重要调整 明起实施》。核心偏重宏观基本面韧性、政策落地节奏与实体产业数据。",
-    "divergence_note": "外资机构侧重市场预期交易与全球传导链条，国内权威口径侧重中长期政策落地与实体经济指标；建议结合下方两方一手原文交叉核对时间差与数据基数。",
-    "watch_points": [
-      "重点跟踪「股市与资产配置」后续官方月度数据与投行下一次展望修正",
-      "对比 高盛 原文假设与 央视财经 政策表述是否存在预期差",
-      "如需深度研判，可将相关原文导出 Google Docs 后由本地 Antigravity 生成深度专刊"
-    ],
-    "wall_street_item_ids": [
-      "59ece10ed2e6bdab",
-      "3eb845cba1b2f1fe",
-      "3ba73ccfc48572c0"
-    ],
-    "china_official_item_ids": [
-      "78f0ed052b602bba",
-      "c435fcf5846389af"
+      "bc21e58d88425b63",
+      "edd4a39a87a6533f",
+      "be15aab11ecbd2e1"
     ],
     "is_ai_generated": false
   },
   {
     "id": "560b57953c1de9e5",
     "topic": "地缘与贸易",
-    "headline": "地缘与贸易：摩根士丹利、贝莱德、摩根大通 vs 央视经济、央视财经 双视角聚焦",
-    "updated_at": "2026-11-30T02:53:33Z",
-    "wall_street_angle": "摩根士丹利、贝莱德、摩根大通近期在「地缘与贸易」方向重点讨论：《AI Investing After the Midterms Dip》；《U.S. midterms: what they mean for investors》。核心偏重全球资产定价、市场波动应对与跨区配置风险。",
-    "china_official_angle": "央视经济、央视财经同期围绕「地缘与贸易」重点释放：《蓄势聚能阔步行——11月全国各地经济社会发展观察》；《黄河流域9省区进出口总值连续20个月超5000亿元》。核心偏重宏观基本面韧性、政策落地节奏与实体产业数据。",
+    "headline": "地缘与贸易：高盛、摩根士丹利 vs 央视经济 双视角聚焦",
+    "updated_at": "2026-12-06T01:27:48Z",
+    "wall_street_angle": "高盛、摩根士丹利近期在「地缘与贸易」方向重点讨论：《China’s GDP Is Expected to Increase 4.5% in 2027 as Export Growth Remains Solid》；《AI Investing After the Midterms Dip》。核心偏重全球资产定价、市场波动应对与跨区配置风险。",
+    "china_official_angle": "央视经济同期围绕「地缘与贸易」重点释放：《【感知中国活力】外贸跑出订单“加速度”》；《从产地标签到“小时级”出海：义乌市场如何通联全球》。核心偏重宏观基本面韧性、政策落地节奏与实体产业数据。",
     "divergence_note": "外资机构侧重市场预期交易与全球传导链条，国内权威口径侧重中长期政策落地与实体经济指标；建议结合下方两方一手原文交叉核对时间差与数据基数。",
     "watch_points": [
-      "核对双方最新引用的量化指标：20个月, 5000亿元, 10个月, 6.26万亿元",
-      "对比 摩根士丹利 原文假设与 央视经济 政策表述是否存在预期差",
+      "核对双方最新引用的量化指标：4.5%",
+      "对比 高盛 原文假设与 央视经济 政策表述是否存在预期差",
       "如需深度研判，可将相关原文导出 Google Docs 后由本地 Antigravity 生成深度专刊"
     ],
     "wall_street_item_ids": [
+      "5a1cfc13f6b8f4a8",
       "043d66ae702eb5db",
-      "af55d53b6e85ce38",
-      "f9652c9610c1871e"
+      "7f922590ddd9ff10"
     ],
     "china_official_item_ids": [
-      "c6f55de918f57ec3",
-      "62e4a4a26aac39e6",
-      "f9d36e754a8ccf3e"
+      "3b7880ba89c77923",
+      "e013953a5c509742",
+      "5f25df69f10b81dd"
+    ],
+    "is_ai_generated": false
+  },
+  {
+    "id": "7ca321248b23afce",
+    "topic": "股市与资产配置",
+    "headline": "股市与资产配置：高盛、摩根士丹利 vs 央视经济 双视角聚焦",
+    "updated_at": "2026-12-06T01:27:48Z",
+    "wall_street_angle": "高盛、摩根士丹利近期在「股市与资产配置」方向重点讨论：《The Importance of Staying Invested Through Market Cycles》；《Why AI Capex Will Impact Markets Beyond Tech in 2027》。核心偏重全球资产定价、市场波动应对与跨区配置风险。",
+    "china_official_angle": "央视经济同期围绕「股市与资产配置」重点释放：《APEC带动效应持续释放 企业迎新商机》；《央行：将进一步完善人工智能企业融资支持体系》。核心偏重宏观基本面韧性、政策落地节奏与实体产业数据。",
+    "divergence_note": "外资机构侧重市场预期交易与全球传导链条，国内权威口径侧重中长期政策落地与实体经济指标；建议结合下方两方一手原文交叉核对时间差与数据基数。",
+    "watch_points": [
+      "重点跟踪「股市与资产配置」后续官方月度数据与投行下一次展望修正",
+      "对比 高盛 原文假设与 央视经济 政策表述是否存在预期差",
+      "如需深度研判，可将相关原文导出 Google Docs 后由本地 Antigravity 生成深度专刊"
+    ],
+    "wall_street_item_ids": [
+      "dc1319adbf04f87d",
+      "f5bfe30b7ca8f4d1",
+      "c1b8d1b785dbfe1b"
+    ],
+    "china_official_item_ids": [
+      "e9378c5d6c52c3da",
+      "7b87732735759a7f"
     ],
     "is_ai_generated": false
   },
   {
     "id": "ddb95aaf68fb8803",
     "topic": "能源与大宗",
-    "headline": "能源与大宗：摩根大通、高盛 vs 央视经济、统计局/央行 双视角聚焦",
-    "updated_at": "2026-11-30T02:53:33Z",
-    "wall_street_angle": "摩根大通、高盛近期在「能源与大宗」方向重点讨论：《What El Niño Means for Markets, Businesses and Investors》；《Oil Is Estimated to Ease in 2027 as Suppliers Adapt to Hormuz Disruption》。核心偏重全球资产定价、市场波动应对与跨区配置风险。",
-    "china_official_angle": "央视经济、统计局/央行同期围绕「能源与大宗」重点释放：《国家统计局：1—10月份规模以上工业企业利润保持较快增长》；《2026年11月中旬流通领域重要生产资料市场价格变动情况》。核心偏重宏观基本面韧性、政策落地节奏与实体产业数据。",
+    "headline": "能源与大宗：高盛、桥水 vs 央视经济 双视角聚焦",
+    "updated_at": "2026-12-06T01:27:48Z",
+    "wall_street_angle": "高盛、桥水近期在「能源与大宗」方向重点讨论：《The Global Economy Is Forecast to Grow 2.8% in 2027 as Oil Prices Decline》；《Pulitzer Prize Winner Dan Yergin on How the Iran War Is Reshaping the Energy Map, and the Race to Power AI - Bridgewater Associates》。核心偏重全球资产定价、市场波动应对与跨区配置风险。",
+    "china_official_angle": "央视经济同期围绕「能源与大宗」重点释放：《发展新质生产力地方实践 | 点绿成金，青海聚势前行》；《当前中国经济问答⑤｜国际“油荒”下，中国为何不慌？》。核心偏重宏观基本面韧性、政策落地节奏与实体产业数据。",
     "divergence_note": "外资机构侧重市场预期交易与全球传导链条，国内权威口径侧重中长期政策落地与实体经济指标；建议结合下方两方一手原文交叉核对时间差与数据基数。",
     "watch_points": [
-      "核对双方最新引用的量化指标：2.8%, 16.0%, 0.5个百分点, 38.8%",
-      "对比 摩根大通 原文假设与 央视经济 政策表述是否存在预期差",
+      "核对双方最新引用的量化指标：2.8%",
+      "对比 高盛 原文假设与 央视经济 政策表述是否存在预期差",
       "如需深度研判，可将相关原文导出 Google Docs 后由本地 Antigravity 生成深度专刊"
     ],
     "wall_street_item_ids": [
-      "cd118dc3fd0bb86e",
-      "825ec69b6c841c0d",
-      "bb4b4f8c90a2ea4a"
+      "bb4b4f8c90a2ea4a",
+      "d1693e4de8bb7ea1"
     ],
     "china_official_item_ids": [
-      "8fb48445031f5cea",
-      "e2021b3c0a930ed6"
+      "bc21e58d88425b63",
+      "56cbcec3c3180163",
+      "6f4db244cd3766c5"
     ],
     "is_ai_generated": false
   },
   {
     "id": "44d383bb145b989b",
     "topic": "利率与央行",
-    "headline": "利率与央行：桥水 vs 央视经济 双视角聚焦",
-    "updated_at": "2026-11-30T02:53:33Z",
-    "wall_street_angle": "桥水近期在「利率与央行」方向重点讨论：《Tracking and Assessing Monetary Policy 3 Around the World - Bridgewater Associates》；《Yield Curve Control: What It Is, Who Is Doing It, and What It Means - Bridgewater Associates》。核心偏重全球资产定价、市场波动应对与跨区配置风险。",
-    "china_official_angle": "央视经济同期围绕「利率与央行」重点释放：《事关存贷款利率，央行最新发布！》。核心偏重宏观基本面韧性、政策落地节奏与实体产业数据。",
+    "headline": "利率与央行：高盛、桥水 vs 央视经济 双视角聚焦",
+    "updated_at": "2026-12-06T01:27:48Z",
+    "wall_street_angle": "高盛、桥水近期在「利率与央行」方向重点讨论：《US Economics Outlook: The End of the Inflation Shocks》；《Tracking and Assessing Monetary Policy 3 Around the World - Bridgewater Associates》。核心偏重全球资产定价、市场波动应对与跨区配置风险。",
+    "china_official_angle": "央视经济同期围绕「利率与央行」重点释放：《国内航线燃油附加费今起上调》；《央行：将进一步完善人工智能企业融资支持体系》。核心偏重宏观基本面韧性、政策落地节奏与实体产业数据。",
     "divergence_note": "外资机构侧重市场预期交易与全球传导链条，国内权威口径侧重中长期政策落地与实体经济指标；建议结合下方两方一手原文交叉核对时间差与数据基数。",
     "watch_points": [
       "重点跟踪「利率与央行」后续官方月度数据与投行下一次展望修正",
-      "对比 桥水 原文假设与 央视经济 政策表述是否存在预期差",
+      "对比 高盛 原文假设与 央视经济 政策表述是否存在预期差",
       "如需深度研判，可将相关原文导出 Google Docs 后由本地 Antigravity 生成深度专刊"
     ],
     "wall_street_item_ids": [
+      "7f8f8f4f311dfb66",
       "3637ca4bdd46108a",
       "73204bdbc17b6391"
     ],
     "china_official_item_ids": [
-      "ef2bf7f8fa54d5bb"
+      "4902d2fc89ae4483",
+      "7b87732735759a7f"
     ],
     "is_ai_generated": false
   }
